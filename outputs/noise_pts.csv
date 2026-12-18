@@ -1,0 +1,386 @@
+pt,n,is_noise,is_intended_effect,is_indication_related
+Off label use,362431,True,False,False
+Drug ineffective,321781,True,False,False
+Product dose omission issue,183386,True,False,False
+Condition aggravated,103405,True,False,False
+Product use in unapproved indication,101828,True,False,False
+Inappropriate schedule of product administration,95612,True,False,False
+Incorrect dose administered,90389,True,False,False
+No adverse event,70712,True,False,False
+Illness,67749,True,False,False
+Wrong technique in product usage process,65541,True,False,False
+Drug dose omission by device,64529,True,False,False
+Product use issue,54538,True,False,False
+Accidental exposure to product,50792,True,False,False
+Product storage error,48481,True,False,False
+Therapy interrupted,46810,True,False,False
+Overdose,45971,True,False,False
+Device difficult to use,39950,True,False,False
+Drug interaction,34542,True,False,False
+Intentional product use issue,33088,True,False,False
+Device issue,32559,True,False,False
+Maternal exposure during pregnancy,31662,True,False,False
+Therapeutic product effect incomplete,30037,True,False,False
+Adverse drug reaction,29514,True,False,False
+Drug intolerance,27842,True,False,False
+Treatment failure,26327,True,False,False
+Device malfunction,25769,True,False,False
+Exposure via skin contact,23671,True,False,False
+Device leakage,23322,True,False,False
+Product dose omission in error,22061,True,False,False
+Intentional product misuse,21806,True,False,False
+Wrong technique in device usage process,21602,True,False,False
+Therapeutic response shortened,21034,True,False,False
+Device delivery system issue,20785,True,False,False
+Device breakage,20689,True,False,False
+Adverse event,20017,True,False,False
+Extra dose administered,19378,True,False,False
+Intentional dose omission,19282,True,False,False
+Drug ineffective for unapproved indication,18408,True,False,False
+Intentional overdose,17981,True,False,False
+Therapeutic product effect decreased,17498,True,False,False
+Product quality issue,17346,True,False,False
+Treatment noncompliance,17135,True,False,False
+Underdose,16903,True,False,False
+Drug effective for unapproved indication,16798,True,False,False
+Exposure during pregnancy,16678,True,False,False
+Therapeutic response decreased,16508,True,False,False
+Product prescribing issue,15388,True,False,False
+Product availability issue,14685,True,False,False
+Therapy cessation,14393,True,False,False
+Incorrect dose administered by device,14206,True,False,False
+Unevaluable event,13036,True,False,False
+Needle issue,12901,True,False,False
+Device defective,12555,True,False,False
+Product complaint,12045,True,False,False
+Device mechanical issue,11938,True,False,False
+Medication error,11833,True,False,False
+Drug effect less than expected,11615,True,False,False
+Device use error,11451,True,False,False
+Product substitution issue,10997,True,False,False
+Insurance issue,10610,True,False,False
+Product adhesion issue,10355,True,False,False
+Product preparation error,10198,True,False,False
+Accidental overdose,9968,True,False,False
+Product prescribing error,9948,True,False,False
+Contraindicated product administered,9702,True,False,False
+Device dislocation,9667,True,False,False
+Device expulsion,9584,True,False,False
+Product dispensing error,9499,True,False,False
+Device use issue,8861,True,False,False
+Therapeutic response unexpected,8707,True,False,False
+Product administration error,8707,True,False,False
+Product administered at inappropriate site,8411,True,False,False
+Accidental underdose,8082,True,False,False
+Incorrect product administration duration,8073,True,False,False
+Product use complaint,7864,True,False,False
+Expired product administered,7850,True,False,False
+Incorrect route of product administration,7529,True,False,False
+Injury associated with device,7435,True,False,False
+Intercepted product preparation error,7170,True,False,False
+Product communication issue,6964,True,False,False
+Product distribution issue,6872,True,False,False
+Intercepted product administration error,6525,True,False,False
+Device adhesion issue,6284,True,False,False
+Product physical issue,6126,True,False,False
+Device occlusion,5991,True,False,False
+Device deployment issue,5867,True,False,False
+Device information output issue,5844,True,False,False
+Poor quality product administered,5776,True,False,False
+Prescribed underdose,5753,True,False,False
+Product administration interrupted,5434,True,False,False
+Product packaging quantity issue,5296,True,False,False
+Drug use disorder,4598,True,False,False
+Device physical property issue,4554,True,False,False
+Prescribed overdose,4460,True,False,False
+Complication associated with device,4432,True,False,False
+Poor quality device used,4336,True,False,False
+Device failure,4246,True,False,False
+Product delivery mechanism issue,4150,True,False,False
+Therapy change,3997,True,False,False
+Liquid product physical issue,3963,True,False,False
+Product storage issue,3784,True,False,False
+Product temperature excursion issue,3740,True,False,False
+Therapeutic response changed,3724,True,False,False
+Product preparation issue,3631,True,False,False
+Product supply issue,3517,True,False,False
+Product dispensing issue,3378,True,False,False
+Product taste abnormal,3367,True,False,False
+Product odour abnormal,3204,True,False,False
+Product administered to patient of inappropriate age,3034,True,False,False
+Product packaging issue,2913,True,False,False
+Product leakage,2887,True,False,False
+Wrong product administered,2816,True,False,False
+Product container issue,2795,True,False,False
+Product ineffective for unapproved use,2655,True,False,False
+Weight loss poor,2639,True,False,False
+Reproductive complication associated with device,2604,True,False,False
+Product residue present,2345,True,False,False
+Therapeutic product effect delayed,2136,True,False,False
+Product physical consistency issue,2086,True,False,False
+Product label issue,2045,True,False,False
+Device placement issue,2015,True,False,False
+Intercepted product storage error,1950,True,False,False
+Product label confusion,1916,True,False,False
+Expired device used,1886,True,False,False
+Device operational issue,1833,True,False,False
+Device deposit issue,1814,True,False,False
+Device power source issue,1804,True,False,False
+Drug delivery system malfunction,1789,True,False,False
+Product colour issue,1781,True,False,False
+Incorrect disposal of product,1777,True,False,False
+Exposure via breast milk,1770,True,False,False
+Therapeutic product effect variable,1729,True,False,False
+Exposure to toxic agent,1716,True,False,False
+Circumstance or information capable of leading to device use error,1644,True,False,False
+Incorrect drug administration rate,1643,True,False,False
+Product size issue,1606,True,False,False
+Product contamination,1545,True,False,False
+Exposure to chemical pollution,1540,True,False,False
+Product packaging difficult to open,1509,True,False,False
+Device material issue,1398,True,False,False
+Wrong patient received product,1378,True,False,False
+Accidental exposure to product by child,1371,True,False,False
+Product solubility abnormal,1370,True,False,False
+Incorrect dosage administered,1343,True,False,False
+Product formulation issue,1282,True,False,False
+Device infusion issue,1158,True,False,False
+Product contamination physical,1110,True,False,False
+Device connection issue,1109,True,False,False
+Drug titration error,991,True,False,False
+Drug delivery system issue,989,True,False,False
+Intercepted product dispensing error,987,True,False,False
+Wrong dose,940,True,False,False
+Product container seal issue,902,True,False,False
+Device safety feature issue,883,True,False,False
+Incorrect dose administered by product,860,True,False,False
+Product tampering,829,True,False,False
+Contraindicated product prescribed,818,True,False,False
+Product use in unapproved therapeutic environment,789,True,False,False
+Product ineffective,786,True,False,False
+Product knowledge deficit,780,True,False,False
+Intercepted product selection error,715,True,False,False
+Device kink,714,True,False,False
+Product after taste,705,True,False,False
+Product lot number issue,704,True,False,False
+Drug dose titration not performed,685,True,False,False
+Exposure to SARS-CoV-2,675,True,False,False
+Intercepted product prescribing error,661,True,False,False
+Product package associated injury,660,True,False,False
+Device dispensing error,659,True,False,False
+Product deposit,650,True,False,False
+Therapeutic response delayed,626,True,False,False
+Wrong technique in product usage process performed in error,615,True,False,False
+Product counterfeit,599,True,False,False
+Product packaging confusion,579,True,False,False
+Device alarm issue,539,True,False,False
+Device related sepsis,527,True,False,False
+Intentional device use issue,493,True,False,False
+Product reconstitution quality issue,490,True,False,False
+Intercepted medication error,467,True,False,False
+Device maintenance issue,451,True,False,False
+Therapeutic product effect increased,444,True,False,False
+Product with quality issue administered,444,True,False,False
+Product closure removal difficult,425,True,False,False
+Product cleaning inadequate,420,True,False,False
+Paternal exposure during pregnancy,420,True,False,False
+Intentional device misuse,419,True,False,False
+Device loosening,419,True,False,False
+Product design issue,411,True,False,False
+Product expiration date issue,390,True,False,False
+Wrong patient,384,True,False,False
+Product confusion,368,True,False,False
+Product contamination microbial,363,True,False,False
+Device related thrombosis,363,True,False,False
+Device use confusion,360,True,False,False
+Device electrical finding,343,True,False,False
+Product used for unknown indication,343,True,False,False
+Product selection error,342,True,False,False
+Product outer packaging issue,316,True,False,False
+Product dose confusion,301,True,False,False
+Incorrect product formulation administered,287,True,False,False
+Wrong device used,286,True,False,False
+Device ineffective,280,True,False,False
+Product information content complaint,279,True,False,False
+Product blister packaging issue,279,True,False,False
+Product administered by wrong person,276,True,False,False
+Product appearance confusion,265,True,False,False
+Therapeutic product effect prolonged,262,True,False,False
+Product commingling,259,True,False,False
+Product name confusion,252,True,False,False
+Product coating issue,249,True,False,False
+Wrong schedule,245,True,False,False
+Dose calculation error,231,True,False,False
+Device wireless communication issue,230,True,False,False
+Product monitoring error,224,True,False,False
+Product closure issue,224,True,False,False
+Inappropriate affect,221,True,False,False
+Product administration issue,209,True,False,False
+Exposure to allergen,202,True,False,False
+Product shape issue,199,True,False,False
+Device related bacteraemia,193,True,False,False
+Incorrect product dosage form administered,187,True,False,False
+Drug titration issue,183,True,False,False
+Wrong drug,178,True,False,False
+Product substitution,176,True,False,False
+Exposure to communicable disease,171,True,False,False
+Exposure via eye contact,169,True,False,False
+Product advertising issue,158,True,False,False
+Exposure to fungus,152,True,False,False
+Device colour issue,146,True,False,False
+Exposure via direct contact,146,True,False,False
+Drug effect faster than expected,144,True,False,False
+Therapeutic product effective for unapproved indication,144,True,False,False
+Device programming error,133,True,False,False
+Wrong strength,132,True,False,False
+Therapeutic response increased,127,True,False,False
+Product dosage form issue,112,True,False,False
+Product sterility issue,109,True,False,False
+Eye complication associated with device,109,True,False,False
+Product measured potency issue,104,True,False,False
+Product administered from unauthorised provider,98,True,False,False
+Product label on wrong product,96,True,False,False
+Device embolisation,95,True,False,False
+Product barcode issue,95,True,False,False
+Device audio issue,94,True,False,False
+Intentional product misuse to child,90,True,False,False
+Product intolerance,90,True,False,False
+Drug titration,88,True,False,False
+Exposure to extreme temperature,87,True,False,False
+Wrong product stored,85,True,False,False
+Device implantation error,85,True,False,False
+Exposure via body fluid,85,True,False,False
+Contraindicated device used,83,True,False,False
+Product impurity,81,True,False,False
+Product compounding quality issue,79,True,False,False
+Device allergy,73,True,False,False
+Exposure via ingestion,71,True,False,False
+Accidental exposure to product packaging,70,True,False,False
+Unevaluable device issue,65,True,False,False
+Cardiac assistance device user,65,True,False,False
+Product contamination with body fluid,64,True,False,False
+Device dispensing issue,63,True,False,False
+Drug delivery system removal,59,True,False,False
+Device computer issue,58,True,False,False
+Device chemical property issue,57,True,False,False
+Device intolerance,57,True,False,False
+Product contamination chemical,56,True,False,False
+Product primary packaging issue,55,True,False,False
+Exposure to radiation,54,True,False,False
+Product identification number issue,54,True,False,False
+Product gel formation,54,True,False,False
+No device malfunction,52,True,False,False
+Exposure via partner,52,True,False,False
+Product regimen confusion,52,True,False,False
+Wrong dosage formulation,51,True,False,False
+Product design confusion,49,True,False,False
+Device temperature issue,48,True,False,False
+Device calibration failure,47,True,False,False
+Exposure via inhalation,47,True,False,False
+Device monitoring procedure not performed,47,True,False,False
+Device fastener issue,46,True,False,False
+Wrong product procured,45,True,False,False
+Device extrusion,43,True,False,False
+Wrong rate,43,True,False,False
+Air in device issue,43,True,False,False
+Product selection issue,42,True,False,False
+Intentional misuse of drug delivery system,40,True,False,False
+Exposure via mucosa,39,True,False,False
+Exposure to contaminated device,39,True,False,False
+Product substitution error,36,True,False,False
+Device user interface issue,35,True,False,False
+Product desiccant issue,34,True,False,False
+Wrong dosage form,32,True,False,False
+Device dependence,30,True,False,False
+Exposure to unspecified agent,28,True,False,False
+Device pacing issue,27,True,False,False
+Device inappropriate shock delivery,26,True,False,False
+Device end of service,25,True,False,False
+Product quality control issue,25,True,False,False
+Intentional removal of drug delivery system by patient,25,True,False,False
+Product origin unknown,25,True,False,False
+Product label counterfeit,24,True,False,False
+Exposure to household chemicals,22,True,False,False
+Therapeutic response prolonged,21,True,False,False
+Exposure via father,20,True,False,False
+Product strength confusion,20,True,False,False
+Vascular device user,19,True,False,False
+Device effect decreased,18,True,False,False
+Wrong route,17,True,False,False
+Device material opacification,17,True,False,False
+Accidental exposure to product by elderly person,15,True,False,False
+Intercepted wrong patient selected,14,True,False,False
+Product dosage form confusion,14,True,False,False
+Device electrical impedance issue,14,True,False,False
+Device lead damage,13,True,False,False
+Device priming,12,True,False,False
+Product packaging counterfeit,11,True,False,False
+Device placement error,11,True,False,False
+Device capturing issue,11,True,False,False
+Product caught fire,11,True,False,False
+Product dispensed by unauthorised provider,11,True,False,False
+Device interaction,11,True,False,False
+Exposure to contaminated air,11,True,False,False
+Cardiac complication associated with device,11,True,False,False
+Exposure to contaminated water,10,True,False,False
+Device effect incomplete,10,True,False,False
+Device related fungaemia,10,True,False,False
+Breast complication associated with device,9,True,False,False
+Drug effect more than expected,8,True,False,False
+Exposure via contaminated device,8,True,False,False
+Vascular complication associated with device,7,True,False,False
+Exposure to tobacco,7,True,False,False
+Device environmental compatibility issue,7,True,False,False
+Device inversion,6,True,False,False
+Device optical issue,6,True,False,False
+Device output issue,6,True,False,False
+Device toxicity,6,True,False,False
+Exposure via unknown route,5,True,False,False
+Wrong device,5,True,False,False
+Product administered in inappropriate setting,5,True,False,False
+Neurological complication associated with device,5,True,False,False
+Exposure to body fluid,5,True,False,False
+Exposure to noise,5,True,False,False
+Device incompatibility issue,5,True,False,False
+Device signal detection issue,5,True,False,False
+Device data issue,5,True,False,False
+Gastrointestinal complication associated with device,4,True,False,False
+Respiratory complication associated with device,4,True,False,False
+Exposure via blood,4,True,False,False
+Accidental exposure to product packaging by child,4,True,False,False
+Wrong device selected,4,True,False,False
+Device programming issue,4,True,False,False
+Product use in country where product is unapproved,3,True,False,False
+Device effect delayed,3,True,False,False
+Device lead issue,3,True,False,False
+Intercepted accidental exposure to product by child,3,True,False,False
+Exposure to lead,3,True,False,False
+Device extension damage,3,True,False,False
+Exposure via transplant,2,True,False,False
+Exposure via grandfather,2,True,False,False
+Product process control issue,2,True,False,False
+Musculoskeletal complication associated with device,2,True,False,False
+Product prescribed by unauthorised provider,2,True,False,False
+Device effect increased,2,True,False,False
+Device signal transmission issue,2,True,False,False
+Device effect variable,2,True,False,False
+Device ineffective shock delivery,2,True,False,False
+Device stimulation issue,2,True,False,False
+Device telemetry issue,2,True,False,False
+Exposure to violent event,2,True,False,False
+Exposure via grandmother,2,True,False,False
+Intercepted product monitoring error,2,True,False,False
+Device mechanical parts lubrication issue,1,True,False,False
+Exposure to vaccinated person,1,True,False,False
+Complication of drug delivery system removal,1,True,False,False
+Exposure to polluted soil,1,True,False,False
+Absorbable device issue,1,True,False,False
+Device battery explosion,1,True,False,False
+Artificial heart device user,1,True,False,False
+Device catching fire,1,True,False,False
+Urinary assistance device user,1,True,False,False
+Device electromagnetic compatibility issue,1,True,False,False
+Device filtration issue,1,True,False,False
+Device temperature production issue,1,True,False,False
+Device position test,1,True,False,False
+Device function test,1,True,False,False

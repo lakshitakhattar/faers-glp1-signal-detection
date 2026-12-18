@@ -1,0 +1,1989 @@
+drug,pt,a,ror,active_comparator,exclude_lawyer,hcp_only,main,us_only,survives_all
+DULAGLUTIDE,Injection site pain,2986,8.622,True,True,True,True,True,True
+DULAGLUTIDE,Nausea,2790,3.976,True,True,True,True,True,True
+DULAGLUTIDE,Vomiting,2137,4.926,True,True,True,True,True,True
+DULAGLUTIDE,Blood glucose increased,2061,17.34,True,True,True,True,True,True
+DULAGLUTIDE,Diarrhoea,1855,2.715,True,True,True,True,True,True
+DULAGLUTIDE,Impaired gastric emptying,1697,70.75,True,True,True,True,True,True
+DULAGLUTIDE,Abdominal pain,1230,5.607,True,True,False,True,True,False
+DULAGLUTIDE,Constipation,1200,4.831,True,True,True,True,True,True
+DULAGLUTIDE,Glycosylated haemoglobin increased,887,38.05,True,True,True,True,True,True
+DULAGLUTIDE,Injection site haemorrhage,762,8.61,True,True,True,True,True,True
+DULAGLUTIDE,Abdominal pain upper,761,3.713,True,True,True,True,True,True
+DULAGLUTIDE,Decreased appetite,747,2.935,True,True,False,True,True,False
+DULAGLUTIDE,Dyspepsia,563,5.842,True,True,False,True,True,False
+DULAGLUTIDE,Gastrointestinal hypomotility,545,238.8,True,True,False,True,True,False
+DULAGLUTIDE,Injection site bruising,500,5.529,True,True,True,True,True,True
+DULAGLUTIDE,Dehydration,489,4.367,False,True,True,True,True,False
+DULAGLUTIDE,Weight decreased,487,1.72,False,True,True,True,True,False
+DULAGLUTIDE,Weight increased,420,1.764,True,True,True,True,True,True
+DULAGLUTIDE,Injection site erythema,414,3.603,True,True,True,True,True,True
+DULAGLUTIDE,Injection site mass,409,9.814,True,True,True,True,True,True
+DULAGLUTIDE,Visual impairment,385,2.668,True,True,False,True,True,False
+DULAGLUTIDE,Abdominal distension,377,3.435,True,True,False,True,True,False
+DULAGLUTIDE,Intestinal obstruction,339,7.619,True,True,False,True,True,False
+DULAGLUTIDE,Abdominal discomfort,335,1.838,False,True,True,True,True,False
+DULAGLUTIDE,Blood glucose decreased,334,10.4,True,True,True,True,True,True
+DULAGLUTIDE,Blood glucose abnormal,305,19.65,True,True,True,True,True,True
+DULAGLUTIDE,Injection site pruritus,249,3.758,True,True,True,True,True,True
+DULAGLUTIDE,Gastrointestinal disorder,235,1.723,True,True,True,True,True,True
+DULAGLUTIDE,Feeling abnormal,222,1.217,False,True,False,True,False,False
+DULAGLUTIDE,Depression,222,1.349,True,False,False,True,True,False
+DULAGLUTIDE,Pancreatitis,221,5.083,True,True,True,True,True,True
+DULAGLUTIDE,Ileus,216,17.68,True,True,False,True,True,False
+DULAGLUTIDE,Hypoacusis,209,3.865,True,True,True,True,True,True
+DULAGLUTIDE,Eructation,205,7.357,True,True,True,True,True,True
+DULAGLUTIDE,Gastrooesophageal reflux disease,193,2.4,True,True,False,True,True,False
+DULAGLUTIDE,Injection site swelling,188,2.059,True,True,False,True,True,False
+DULAGLUTIDE,Flatulence,178,3.071,True,True,True,True,True,True
+DULAGLUTIDE,Cerebrovascular accident,173,1.479,False,True,True,True,True,False
+DULAGLUTIDE,Memory impairment,158,1.215,False,True,True,True,True,False
+DULAGLUTIDE,Cholelithiasis,135,4.826,True,True,True,True,True,True
+DULAGLUTIDE,Cataract,123,1.742,False,True,False,True,True,False
+DULAGLUTIDE,Hypoglycaemia,120,3.121,False,True,True,True,True,False
+DULAGLUTIDE,Feeding disorder,120,3.709,True,True,True,True,True,True
+DULAGLUTIDE,Injection site injury,109,10.31,True,True,True,True,True,True
+DULAGLUTIDE,Injection site urticaria,106,3.377,True,True,True,True,True,True
+DULAGLUTIDE,Hunger,102,4.18,True,True,False,True,True,False
+DULAGLUTIDE,Cardiac disorder,102,1.369,False,True,False,True,True,False
+DULAGLUTIDE,Malnutrition,91,7.393,True,True,False,True,True,False
+DULAGLUTIDE,Injection site rash,88,2.25,True,True,True,True,True,True
+DULAGLUTIDE,Diabetes mellitus inadequate control,87,5.897,False,True,True,True,True,False
+DULAGLUTIDE,Pancreatitis acute,85,3.7,False,True,True,True,True,False
+DULAGLUTIDE,Gastric hypomotility,84,204.8,True,True,False,True,True,False
+DULAGLUTIDE,Blindness,80,1.822,False,True,False,True,True,False
+DULAGLUTIDE,Cholecystitis,79,7.217,True,True,True,True,True,True
+DULAGLUTIDE,Glycosylated haemoglobin abnormal,78,36.7,True,True,True,True,True,True
+DULAGLUTIDE,Blood glucose fluctuation,77,9.913,True,True,True,True,True,True
+DULAGLUTIDE,Increased appetite,71,2.659,True,True,True,True,True,True
+DULAGLUTIDE,Diabetic ketoacidosis,71,3.417,False,True,True,True,True,False
+DULAGLUTIDE,Lactic acidosis,65,1.557,False,True,True,True,False,False
+DULAGLUTIDE,Injection site discomfort,59,3.822,True,True,False,True,True,False
+DULAGLUTIDE,Pancreatic carcinoma,58,3.448,False,True,True,True,True,False
+DULAGLUTIDE,Fungal infection,55,1.589,False,True,False,True,True,False
+DULAGLUTIDE,Dementia,53,1.548,False,True,False,True,True,False
+DULAGLUTIDE,Gallbladder injury,52,67.04,True,True,False,True,True,False
+DULAGLUTIDE,Gastrointestinal pain,47,3.646,True,True,False,True,True,False
+DULAGLUTIDE,Early satiety,46,26.27,True,True,False,True,True,False
+DULAGLUTIDE,Euglycaemic diabetic ketoacidosis,44,5.364,False,True,True,True,True,False
+DULAGLUTIDE,Food craving,41,4.094,True,True,False,True,True,False
+DULAGLUTIDE,Optic ischaemic neuropathy,40,5.56,True,True,True,True,True,True
+DULAGLUTIDE,Gallbladder disorder,39,3.113,True,True,False,True,True,False
+DULAGLUTIDE,Retching,39,1.844,True,True,False,True,True,False
+DULAGLUTIDE,Gastritis,38,1.645,True,False,False,True,True,False
+DULAGLUTIDE,Small intestinal obstruction,34,2.677,True,False,False,True,True,False
+DULAGLUTIDE,Ketoacidosis,32,5.203,False,True,True,True,True,False
+DULAGLUTIDE,Cyclic vomiting syndrome,31,13.93,True,True,False,True,True,False
+DULAGLUTIDE,Injection site coldness,30,16.88,True,True,False,True,True,False
+DULAGLUTIDE,Injection site induration,30,3.292,True,True,True,True,True,True
+DULAGLUTIDE,Diabetic retinopathy,30,10.86,True,True,True,True,True,True
+DULAGLUTIDE,Injection site warmth,29,2.209,True,True,False,True,True,False
+DULAGLUTIDE,Injection site irritation,29,2.473,True,True,False,True,True,False
+DULAGLUTIDE,Ischaemic stroke,28,1.977,False,True,True,True,False,False
+DULAGLUTIDE,Muscle atrophy,28,1.793,False,True,True,True,True,False
+DULAGLUTIDE,Back disorder,26,1.739,True,True,True,True,False,False
+DULAGLUTIDE,Blindness unilateral,26,1.92,False,True,False,True,True,False
+DULAGLUTIDE,Injection site vesicles,26,3.053,True,True,False,True,True,False
+DULAGLUTIDE,Injection site hypersensitivity,26,4.612,True,True,False,True,True,False
+DULAGLUTIDE,Glycosylated haemoglobin decreased,25,11.46,False,True,True,True,True,False
+DULAGLUTIDE,Dementia Alzheimer's type,25,2.647,False,True,False,True,True,False
+DULAGLUTIDE,Macular degeneration,24,1.821,False,True,True,True,True,False
+DULAGLUTIDE,Blood triglycerides increased,24,1.84,False,True,True,True,False,False
+DULAGLUTIDE,Pancreatic disorder,23,4.047,True,True,False,True,True,False
+DULAGLUTIDE,Injection site paraesthesia,23,9.596,True,True,False,True,True,False
+DULAGLUTIDE,Thyroid cancer,22,3.652,True,True,False,True,True,False
+DULAGLUTIDE,Bowel movement irregularity,22,2.06,True,True,False,True,True,False
+DULAGLUTIDE,Colitis ischaemic,22,3.427,True,True,True,True,True,True
+DULAGLUTIDE,"Sleep disorder due to general medical condition, insomnia type",22,1.807,True,True,False,True,True,False
+DULAGLUTIDE,Eye haemorrhage,21,1.982,True,True,False,True,True,False
+DULAGLUTIDE,Intestinal ischaemia,21,4.037,True,True,True,True,False,False
+DULAGLUTIDE,Post-traumatic stress disorder,20,2.592,True,True,False,True,True,False
+DULAGLUTIDE,Lipase increased,20,3.016,False,True,False,True,True,False
+DULAGLUTIDE,Gastrointestinal sounds abnormal,19,2.783,True,True,False,True,True,False
+DULAGLUTIDE,Retinal detachment,19,2.025,True,True,False,True,True,False
+DULAGLUTIDE,Faecaloma,18,2.925,False,True,True,True,False,False
+DULAGLUTIDE,Thyroid mass,18,3.314,True,True,False,True,True,False
+DULAGLUTIDE,Vomiting projectile,17,4.576,True,True,False,True,True,False
+DULAGLUTIDE,Injection site hypoaesthesia,17,8.742,True,True,False,True,True,False
+DULAGLUTIDE,Cholecystitis acute,16,3.535,False,True,False,True,True,False
+DULAGLUTIDE,Hiccups,16,1.888,False,False,True,True,False,False
+DULAGLUTIDE,Injection site scar,15,4.478,True,True,False,True,True,False
+DULAGLUTIDE,Hyperphagia,14,3.013,True,True,True,True,True,True
+DULAGLUTIDE,Diabetic neuropathy,14,4.904,False,True,True,True,True,False
+DULAGLUTIDE,Functional gastrointestinal disorder,14,4.381,True,False,False,True,True,False
+DULAGLUTIDE,Insulin resistance,13,5.719,False,True,False,True,True,False
+DULAGLUTIDE,Gastrointestinal injury,13,7.014,True,False,False,True,True,False
+DULAGLUTIDE,Renal ischaemia,12,19.12,True,True,True,True,False,False
+DULAGLUTIDE,Pancreatitis necrotising,12,3.259,False,True,True,True,True,False
+DULAGLUTIDE,Retinopathy,11,3.733,False,True,True,True,True,False
+DULAGLUTIDE,Hypoglycaemic coma,11,5.119,False,True,True,True,False,False
+DULAGLUTIDE,Intestinal pseudo-obstruction,11,6.667,True,True,True,True,False,False
+DULAGLUTIDE,Pancreatitis chronic,11,4.865,False,True,False,True,True,False
+DULAGLUTIDE,Macular oedema,11,2.039,True,True,True,True,True,True
+DULAGLUTIDE,Epigastric discomfort,10,2.92,True,False,False,True,True,False
+DULAGLUTIDE,Gangrene,10,2.781,False,True,False,True,False,False
+DULAGLUTIDE,Adenocarcinoma pancreas,10,13.44,True,True,True,True,False,False
+DULAGLUTIDE,Diabetic coma,10,8.655,False,True,False,True,True,False
+DULAGLUTIDE,Diabetic metabolic decompensation,10,6.994,False,True,True,True,False,False
+DULAGLUTIDE,Regurgitation,10,2.801,True,True,False,True,True,False
+DULAGLUTIDE,Patent ductus arteriosus,10,5.811,True,True,True,True,False,False
+DULAGLUTIDE,Respiratory alkalosis,10,5.48,False,True,True,True,False,False
+DULAGLUTIDE,Food aversion,9,3.352,True,True,False,True,True,False
+DULAGLUTIDE,Bile duct stone,9,3.016,True,True,False,True,False,False
+DULAGLUTIDE,Anterograde amnesia,9,18.04,True,True,True,True,False,False
+DULAGLUTIDE,Retrograde amnesia,9,24.33,True,True,True,True,False,False
+DULAGLUTIDE,Body mass index increased,8,4.404,False,True,True,True,True,False
+DULAGLUTIDE,Diabetic foot,8,3.928,False,True,False,True,True,False
+DULAGLUTIDE,Dyschromatopsia,8,6.849,True,True,True,True,False,False
+DULAGLUTIDE,Starvation,8,5.515,False,True,False,True,True,False
+DULAGLUTIDE,Pancreatic carcinoma metastatic,8,4.465,False,True,True,True,True,False
+DULAGLUTIDE,Wound secretion,8,2.894,True,True,True,True,False,False
+DULAGLUTIDE,Abdominal rigidity,8,2.765,True,True,False,True,True,False
+DULAGLUTIDE,Salmonellosis,8,3.449,True,True,True,True,False,False
+DULAGLUTIDE,Injection site haematoma,7,2.525,True,True,False,True,True,False
+DULAGLUTIDE,Polyhydramnios,7,9.202,True,True,True,True,False,False
+DULAGLUTIDE,Soft tissue necrosis,7,11.15,False,True,True,True,False,False
+DULAGLUTIDE,Pancreatic enzymes increased,7,4.307,False,True,False,True,True,False
+DULAGLUTIDE,Neck mass,7,2.465,False,True,False,True,True,False
+DULAGLUTIDE,Hypoglycaemic unconsciousness,7,8.42,True,True,False,True,True,False
+DULAGLUTIDE,Abscess oral,7,5.166,True,True,True,True,False,False
+DULAGLUTIDE,Paraplegia,7,2.928,True,True,True,True,False,False
+DULAGLUTIDE,Acute cholecystitis necrotic,6,7.44,False,True,False,True,True,False
+DULAGLUTIDE,Shock hypoglycaemic,6,24.89,False,True,False,True,True,False
+DULAGLUTIDE,Pancreatic cyst,6,2.624,False,True,False,True,False,False
+DULAGLUTIDE,Glucose urine present,6,4.482,False,True,True,True,False,False
+DULAGLUTIDE,Vocal cord disorder,5,3.148,True,True,False,True,False,False
+DULAGLUTIDE,Medullary thyroid cancer,5,9.397,True,True,False,True,True,False
+DULAGLUTIDE,Pancreatic mass,5,4.455,False,True,True,True,True,False
+DULAGLUTIDE,Injection site pustule,5,11.45,True,True,False,True,True,False
+DULAGLUTIDE,Diabetic complication,5,4.83,False,True,False,True,True,False
+DULAGLUTIDE,Oesophageal motility disorder,5,9.94,True,True,False,True,True,False
+DULAGLUTIDE,Clear cell papillary renal cell carcinoma,5,240.6,True,True,False,True,False,False
+DULAGLUTIDE,Injection site laceration,4,8.668,True,True,False,True,True,False
+DULAGLUTIDE,Nephrocalcinosis,4,3.55,True,True,False,True,True,False
+DULAGLUTIDE,Thirst decreased,4,4.693,False,True,False,True,False,False
+DULAGLUTIDE,Pancreatic neuroendocrine tumour,4,4.763,True,True,True,True,False,False
+DULAGLUTIDE,Prescription form tampering,4,5.287,True,True,True,True,False,False
+DULAGLUTIDE,Dyslexia,4,3.412,False,True,False,True,False,False
+DULAGLUTIDE,Congenital musculoskeletal disorder of limbs,4,11.73,True,True,True,True,False,False
+DULAGLUTIDE,Morning sickness,4,3.631,True,True,False,True,True,False
+DULAGLUTIDE,Diabetic ketoacidotic hyperglycaemic coma,4,26,False,True,True,True,False,False
+DULAGLUTIDE,Injection site scab,4,3.849,True,True,False,True,True,False
+DULAGLUTIDE,Intraductal papillary mucinous neoplasm,4,7.759,False,True,False,True,False,False
+DULAGLUTIDE,Diabetic eye disease,4,15.52,False,True,False,True,True,False
+DULAGLUTIDE,Thyroid neoplasm,4,5.258,True,True,False,True,True,False
+DULAGLUTIDE,Lymphoid tissue hyperplasia,4,16.88,True,True,True,True,True,True
+DULAGLUTIDE,Portal venous gas,4,8.827,False,True,False,True,False,False
+DULAGLUTIDE,Glycosylated haemoglobin,4,24.67,False,True,False,True,True,False
+DULAGLUTIDE,Macular hole,4,3.295,True,True,False,True,False,False
+DULAGLUTIDE,Non-alcoholic fatty liver,4,6.372,True,True,False,True,True,False
+DULAGLUTIDE,Vitamin D abnormal,3,6.744,False,True,False,True,True,False
+DULAGLUTIDE,Latent autoimmune diabetes in adults,3,14.73,False,True,False,True,False,False
+DULAGLUTIDE,Colour blindness,3,4.077,False,True,False,True,True,False
+DULAGLUTIDE,Blood insulin increased,3,4.686,False,True,False,True,True,False
+DULAGLUTIDE,Administration site reaction,3,5.508,False,True,False,True,False,False
+DULAGLUTIDE,Gastrointestinal hypermotility,3,6.386,False,False,False,True,True,False
+DULAGLUTIDE,Blood viscosity increased,3,5.819,False,True,False,True,True,False
+DULAGLUTIDE,Milk-alkali syndrome,3,5.551,False,True,False,True,True,False
+DULAGLUTIDE,Central vision loss,3,6.62,False,True,False,True,True,False
+DULAGLUTIDE,Pancreatolithiasis,3,6.013,False,True,False,True,False,False
+DULAGLUTIDE,Oedematous pancreatitis,3,4.596,False,True,False,True,False,False
+DULAGLUTIDE,Internal hernia,3,16.04,False,False,False,True,True,False
+EXENATIDE,Injection site haemorrhage,688,78.46,True,True,True,True,True,True
+EXENATIDE,Injection site pain,333,7.237,True,True,True,True,True,True
+EXENATIDE,Blood glucose increased,200,12.23,True,True,True,True,True,True
+EXENATIDE,Injection site mass,161,31,True,True,True,True,True,True
+EXENATIDE,Weight decreased,136,3.878,True,True,False,True,True,False
+EXENATIDE,Visual impairment,100,5.527,True,True,True,True,True,True
+EXENATIDE,Memory impairment,96,5.977,True,True,True,True,True,True
+EXENATIDE,Injection site bruising,87,7.517,True,True,True,True,True,True
+EXENATIDE,Injection site discharge,77,35.27,True,True,True,True,True,True
+EXENATIDE,Glycosylated haemoglobin increased,74,21.67,True,True,True,True,True,True
+EXENATIDE,Blood glucose abnormal,65,31.37,True,True,False,True,True,False
+EXENATIDE,Injection site indentation,61,110.7,True,True,True,True,True,True
+EXENATIDE,Injection site nodule,57,58.52,True,True,True,True,True,True
+EXENATIDE,Hypoacusis,55,8.017,True,True,True,True,True,True
+EXENATIDE,Injection site injury,54,40.04,True,True,True,True,True,True
+EXENATIDE,Diabetes mellitus,41,5.468,False,True,False,True,True,False
+EXENATIDE,Haemorrhage,39,2.848,True,True,False,True,True,False
+EXENATIDE,Feeling abnormal,39,1.686,False,True,False,True,True,False
+EXENATIDE,Blood glucose decreased,38,8.985,True,True,True,True,True,True
+EXENATIDE,Injection site pruritus,36,4.239,True,True,True,True,True,True
+EXENATIDE,Cerebrovascular accident,32,2.156,False,True,False,True,True,False
+EXENATIDE,Injection site erythema,32,2.152,True,True,True,True,True,True
+EXENATIDE,Glycosylated haemoglobin abnormal,27,91.75,True,True,True,True,True,True
+EXENATIDE,Myocardial infarction,26,2.556,False,True,False,True,True,False
+EXENATIDE,Cataract,26,2.901,True,True,False,True,True,False
+EXENATIDE,Contusion,24,1.949,True,True,True,True,True,True
+EXENATIDE,Diabetes mellitus inadequate control,22,11.6,False,True,True,True,True,False
+EXENATIDE,Nervousness,22,5.362,True,True,False,True,True,False
+EXENATIDE,Impaired gastric emptying,21,5.061,True,True,False,True,True,False
+EXENATIDE,Blindness,21,3.767,False,True,False,True,True,False
+EXENATIDE,Blood glucose fluctuation,19,18.79,True,True,False,True,True,False
+EXENATIDE,Road traffic accident,16,3.237,True,True,True,True,True,True
+EXENATIDE,Eye disorder,15,3.399,True,True,False,True,True,False
+EXENATIDE,Macular degeneration,15,8.993,True,True,True,True,True,True
+EXENATIDE,Glycosylated haemoglobin decreased,14,49.82,True,True,False,True,True,False
+EXENATIDE,Injection site discomfort,14,7.089,True,True,False,True,True,False
+EXENATIDE,Inability to afford medication,14,5.093,False,True,False,True,True,False
+EXENATIDE,Multiple use of single-use product,13,13.62,True,True,True,True,True,True
+EXENATIDE,Injection site discolouration,13,7.767,True,True,False,True,True,False
+EXENATIDE,Body height decreased,13,18.85,True,True,False,True,True,False
+EXENATIDE,Type 2 diabetes mellitus,13,3.501,False,True,True,True,True,False
+EXENATIDE,Chronic obstructive pulmonary disease,13,2.207,True,True,True,True,True,True
+EXENATIDE,Hypothyroidism,11,2.251,True,True,True,True,True,True
+EXENATIDE,Nodule,11,6.259,True,True,False,True,True,False
+EXENATIDE,Hyperglycaemia,10,2.53,False,True,True,True,True,False
+EXENATIDE,Hunger,10,3.181,True,True,False,True,True,False
+EXENATIDE,Thrombophlebitis,10,34.76,True,True,True,True,True,True
+EXENATIDE,Dementia,10,2.295,False,True,False,True,True,False
+EXENATIDE,Injection site urticaria,10,2.48,True,True,False,True,False,False
+EXENATIDE,Coronary artery disease,9,6.008,False,True,True,True,True,False
+EXENATIDE,Gallbladder disorder,8,4.993,True,True,False,True,True,False
+EXENATIDE,Retinopathy,8,21.39,True,True,True,True,True,True
+EXENATIDE,Weight fluctuation,8,4.161,True,True,False,True,True,False
+EXENATIDE,Skin mass,8,7.404,True,True,False,True,True,False
+EXENATIDE,Weight abnormal,8,19.93,True,True,False,True,True,False
+EXENATIDE,Cerebral disorder,8,6.976,True,True,False,True,True,False
+EXENATIDE,Mass,8,5.168,True,True,False,True,True,False
+EXENATIDE,Thyroid disorder,7,3.368,True,True,False,True,True,False
+EXENATIDE,Gastritis,7,2.381,True,True,True,True,False,False
+EXENATIDE,Hepatic steatosis,7,2.876,False,True,True,True,False,False
+EXENATIDE,Appetite disorder,7,6.184,True,True,False,True,True,False
+EXENATIDE,Fear of injection,7,4.446,True,True,False,True,True,False
+EXENATIDE,Frustration tolerance decreased,7,4.962,True,True,False,True,True,False
+EXENATIDE,Injection site scar,6,14,True,True,False,True,True,False
+EXENATIDE,Body temperature,6,193.4,True,True,False,True,True,False
+EXENATIDE,Fear,6,3.454,True,True,False,True,True,False
+EXENATIDE,Gastrointestinal hypomotility,6,10.35,True,True,False,True,True,False
+EXENATIDE,Decreased activity,6,3.275,False,True,False,True,True,False
+EXENATIDE,Scar,6,3.302,True,True,False,True,True,False
+EXENATIDE,Carpal tunnel syndrome,5,2.868,True,True,False,True,True,False
+EXENATIDE,Spinal disorder,5,4.418,True,True,False,True,True,False
+EXENATIDE,Injection site cyst,5,141.9,True,True,False,True,True,False
+EXENATIDE,Injection site induration,5,4.283,True,True,False,True,True,False
+EXENATIDE,Concussion,5,4.523,True,True,False,True,True,False
+EXENATIDE,Overweight,5,6.823,True,True,False,True,True,False
+EXENATIDE,Glucose tolerance impaired,5,5.785,True,True,False,True,True,False
+EXENATIDE,Fat tissue increased,4,19.3,True,True,False,True,True,False
+EXENATIDE,Nerve injury,4,3.363,False,True,False,True,True,False
+EXENATIDE,Dementia Alzheimer's type,4,3.313,False,True,False,True,True,False
+EXENATIDE,Puncture site haemorrhage,4,55.9,True,True,False,True,True,False
+EXENATIDE,Pancreatic atrophy,4,57.6,True,True,False,True,True,False
+EXENATIDE,Astigmatism,4,20.44,True,True,False,True,True,False
+EXENATIDE,Abdominal mass,3,7.196,True,True,False,True,True,False
+EXENATIDE,Goitre,3,7.949,True,True,False,True,False,False
+EXENATIDE,Injection site haematoma,3,8.494,True,True,False,True,True,False
+EXENATIDE,Needle track marks,3,35.4,True,True,False,True,True,False
+EXENATIDE,Craniofacial fracture,3,6.785,False,True,False,True,False,False
+EXENATIDE,Blood cholesterol abnormal,3,4.834,False,True,False,True,True,False
+GLP-1 RA (class),Nausea,31646,4.017,True,True,True,True,True,True
+GLP-1 RA (class),Injection site pain,18051,4.364,True,True,True,True,True,True
+GLP-1 RA (class),Diarrhoea,17782,2.135,True,True,True,True,True,True
+GLP-1 RA (class),Vomiting,17681,3.471,True,True,True,True,True,True
+GLP-1 RA (class),Constipation,12955,4.853,True,True,True,True,True,True
+GLP-1 RA (class),Decreased appetite,8294,2.808,True,True,True,True,True,True
+GLP-1 RA (class),Weight increased,8140,3.037,True,True,True,True,True,True
+GLP-1 RA (class),Abdominal pain upper,7564,3.22,True,True,True,True,True,True
+GLP-1 RA (class),Blood glucose increased,7372,5.285,False,True,True,True,True,False
+GLP-1 RA (class),Injection site haemorrhage,7253,8.777,True,True,True,True,True,True
+GLP-1 RA (class),Weight decreased,6611,1.954,False,True,True,True,True,False
+GLP-1 RA (class),Dizziness,6202,1.061,False,True,True,True,False,False
+GLP-1 RA (class),Impaired gastric emptying,6098,61.72,True,True,True,True,True,True
+GLP-1 RA (class),Injection site erythema,6066,5.048,True,True,True,True,True,True
+GLP-1 RA (class),Abdominal pain,5409,1.953,True,True,True,True,True,True
+GLP-1 RA (class),Dyspepsia,4912,4.711,True,True,True,True,True,True
+GLP-1 RA (class),Injection site bruising,4739,4.901,True,True,True,True,True,True
+GLP-1 RA (class),Eructation,4445,32.82,True,True,True,True,True,True
+GLP-1 RA (class),Dehydration,4443,3.504,False,True,True,True,True,False
+GLP-1 RA (class),Abdominal discomfort,4410,2.029,False,True,True,True,True,False
+GLP-1 RA (class),Alopecia,3871,1.908,True,True,False,True,True,False
+GLP-1 RA (class),Hunger,3797,32.07,True,True,True,True,True,True
+GLP-1 RA (class),Abdominal distension,3747,2.96,True,True,True,True,True,True
+GLP-1 RA (class),Gastrointestinal disorder,3462,2.144,True,True,True,True,True,True
+GLP-1 RA (class),Injection site pruritus,3446,4.945,True,True,True,True,True,True
+GLP-1 RA (class),Visual impairment,3343,1.913,False,True,True,True,True,False
+GLP-1 RA (class),Gastrooesophageal reflux disease,2854,3.131,True,True,True,True,True,True
+GLP-1 RA (class),Increased appetite,2831,14.23,True,True,True,True,True,True
+GLP-1 RA (class),Flatulence,2823,4.576,True,True,True,True,True,True
+GLP-1 RA (class),Pancreatitis,2813,6.526,True,True,True,True,True,True
+GLP-1 RA (class),Feeling abnormal,2728,1.205,False,True,False,True,True,False
+GLP-1 RA (class),Injection site mass,2680,6.235,True,True,True,True,True,True
+GLP-1 RA (class),Glycosylated haemoglobin increased,2613,11.72,False,True,True,True,True,False
+GLP-1 RA (class),Blood glucose decreased,2436,7.837,True,True,True,True,True,True
+GLP-1 RA (class),Injection site reaction,2344,3.33,True,True,True,True,True,True
+GLP-1 RA (class),Depression,2332,1.136,False,True,True,True,False,False
+GLP-1 RA (class),Injection site swelling,2138,1.952,True,True,False,True,True,False
+GLP-1 RA (class),Vision blurred,2129,1.247,True,True,True,True,False,False
+GLP-1 RA (class),Intestinal obstruction,2016,4.042,True,True,True,True,True,True
+GLP-1 RA (class),Injection site rash,1937,4.698,True,True,True,True,True,True
+GLP-1 RA (class),Feeding disorder,1805,5.416,True,True,True,True,True,True
+GLP-1 RA (class),Injection site injury,1697,32.31,True,True,True,True,True,True
+GLP-1 RA (class),Food craving,1679,39.9,True,True,True,True,True,True
+GLP-1 RA (class),Cholelithiasis,1661,5.831,True,True,True,True,True,True
+GLP-1 RA (class),Emotional distress,1581,2.291,True,True,True,True,True,True
+GLP-1 RA (class),Injection site urticaria,1416,4.149,True,True,True,True,True,True
+GLP-1 RA (class),Hypoglycaemia,1412,3.243,False,True,True,True,True,False
+GLP-1 RA (class),Depressed mood,1403,2.079,True,True,True,True,False,False
+GLP-1 RA (class),Optic ischaemic neuropathy,1327,54.66,True,True,True,True,True,True
+GLP-1 RA (class),Suicidal ideation,1216,1.257,True,True,True,True,False,False
+GLP-1 RA (class),Ileus,1058,9.139,True,True,True,True,True,True
+GLP-1 RA (class),Hypoacusis,931,1.377,False,True,True,True,True,False
+GLP-1 RA (class),Blood glucose abnormal,903,5.196,False,True,True,True,True,False
+GLP-1 RA (class),Gastrointestinal hypomotility,839,57.2,True,True,True,True,True,True
+GLP-1 RA (class),Pancreatitis acute,817,3.113,False,True,True,True,True,False
+GLP-1 RA (class),Hypophagia,814,2.554,False,True,True,True,True,False
+GLP-1 RA (class),Lethargy,769,1.297,False,True,False,True,True,False
+GLP-1 RA (class),Injection site discharge,734,3.733,True,True,True,True,True,True
+GLP-1 RA (class),Blindness,723,1.331,False,True,True,True,True,False
+GLP-1 RA (class),Taste disorder,723,1.363,True,True,False,True,True,False
+GLP-1 RA (class),Diabetes mellitus inadequate control,653,3.995,False,True,True,True,True,False
+GLP-1 RA (class),Cholecystitis,647,5.718,True,True,True,True,True,True
+GLP-1 RA (class),Panic attack,632,1.609,True,True,True,True,True,True
+GLP-1 RA (class),Injection site hypersensitivity,623,15.02,True,True,True,True,True,True
+GLP-1 RA (class),Retching,612,2.48,True,True,True,True,True,True
+GLP-1 RA (class),Injection site irritation,607,4.955,True,True,True,True,True,True
+GLP-1 RA (class),Muscle atrophy,600,3.45,False,True,True,True,True,False
+GLP-1 RA (class),Diabetic ketoacidosis,585,2.383,False,True,True,True,True,False
+GLP-1 RA (class),Sensitive skin,567,3.88,True,True,True,True,True,True
+GLP-1 RA (class),Gastritis,563,2.047,True,True,True,True,True,True
+GLP-1 RA (class),Gallbladder disorder,537,3.903,True,True,True,True,True,True
+GLP-1 RA (class),Injection site discomfort,535,3.019,True,True,False,True,True,False
+GLP-1 RA (class),Appetite disorder,512,5.689,True,True,True,True,True,True
+GLP-1 RA (class),Cyclic vomiting syndrome,498,132.2,True,True,True,True,True,True
+GLP-1 RA (class),Injection site vesicles,497,5.764,True,True,True,True,True,True
+GLP-1 RA (class),Nervousness,477,1.182,False,True,False,True,True,False
+GLP-1 RA (class),Gastroenteritis viral,476,1.774,True,True,True,True,True,True
+GLP-1 RA (class),Gastrointestinal sounds abnormal,458,6.965,True,True,True,True,True,True
+GLP-1 RA (class),Lipase increased,456,7.198,True,True,True,True,True,True
+GLP-1 RA (class),Allodynia,452,45.99,True,True,True,True,True,True
+GLP-1 RA (class),Malnutrition,449,3.145,True,True,True,True,True,True
+GLP-1 RA (class),Diverticulitis,449,1.257,True,True,True,True,False,False
+GLP-1 RA (class),Pancreatic carcinoma,442,2.205,False,True,True,True,False,False
+GLP-1 RA (class),Pain of skin,441,1.598,False,True,True,True,True,False
+GLP-1 RA (class),Blood glucose fluctuation,430,5.176,False,True,True,True,True,False
+GLP-1 RA (class),Disability,415,1.81,False,True,False,True,True,False
+GLP-1 RA (class),Feeling cold,412,1.295,True,True,False,True,True,False
+GLP-1 RA (class),"Sleep disorder due to general medical condition, insomnia type",406,2.919,True,True,False,True,True,False
+GLP-1 RA (class),Small intestinal obstruction,399,2.711,True,True,True,True,True,True
+GLP-1 RA (class),Weight fluctuation,395,2.21,False,True,False,True,True,False
+GLP-1 RA (class),Abnormal loss of weight,386,6.253,False,True,True,True,True,False
+GLP-1 RA (class),Gastrointestinal pain,383,2.531,True,True,True,True,True,True
+GLP-1 RA (class),Injection site warmth,376,2.447,True,True,True,True,True,True
+GLP-1 RA (class),Thirst,374,1.756,False,True,True,True,True,False
+GLP-1 RA (class),Presyncope,366,1.217,False,True,True,True,True,False
+GLP-1 RA (class),Injection site coldness,352,60.79,True,True,True,True,True,True
+GLP-1 RA (class),Biliary colic,341,10.74,True,True,True,True,True,True
+GLP-1 RA (class),Appendicitis,341,2.613,True,True,True,True,True,True
+GLP-1 RA (class),Bowel movement irregularity,338,2.744,True,True,True,True,True,True
+GLP-1 RA (class),Haematemesis,335,1.411,False,True,True,True,False,False
+GLP-1 RA (class),Counterfeit product administered,335,11.19,True,True,True,True,True,True
+GLP-1 RA (class),Blindness unilateral,331,2.051,False,True,True,True,True,False
+GLP-1 RA (class),Corrective lens user,321,33.77,True,True,True,True,True,True
+GLP-1 RA (class),Fluid intake reduced,315,5.138,True,True,True,True,True,True
+GLP-1 RA (class),Cholecystectomy,315,2.33,True,True,True,True,True,True
+GLP-1 RA (class),Euglycaemic diabetic ketoacidosis,309,3.305,False,True,True,True,True,False
+GLP-1 RA (class),Hiccups,308,3.226,True,True,True,True,True,True
+GLP-1 RA (class),Vomiting projectile,305,9.211,True,True,True,True,True,True
+GLP-1 RA (class),Injection site indentation,298,6.555,True,True,True,True,True,True
+GLP-1 RA (class),Hepatic steatosis,295,1.243,False,True,True,True,True,False
+GLP-1 RA (class),Eating disorder,292,1.197,False,True,False,True,True,False
+GLP-1 RA (class),Suspected counterfeit product,290,4.659,True,True,True,True,True,True
+GLP-1 RA (class),Gastroenteritis,289,1.632,False,True,True,True,True,False
+GLP-1 RA (class),Injection site discolouration,287,1.8,True,True,False,True,True,False
+GLP-1 RA (class),Thyroid mass,284,4.992,True,True,True,True,True,True
+GLP-1 RA (class),Glycosylated haemoglobin decreased,271,17.78,False,True,True,True,True,False
+GLP-1 RA (class),Colitis ischaemic,271,3.826,True,True,True,True,True,True
+GLP-1 RA (class),Cold sweat,269,1.472,False,True,True,True,True,False
+GLP-1 RA (class),Sleep apnoea syndrome,268,1.369,False,True,False,True,True,False
+GLP-1 RA (class),Ketoacidosis,266,3.903,False,True,True,True,True,False
+GLP-1 RA (class),Hyperphagia,257,5.374,True,True,True,True,True,True
+GLP-1 RA (class),Cataract operation,255,4.23,True,True,True,True,True,True
+GLP-1 RA (class),Food poisoning,252,2.864,True,True,True,True,True,True
+GLP-1 RA (class),Feeling jittery,247,1.516,True,True,False,True,True,False
+GLP-1 RA (class),Obstructive pancreatitis,243,24.3,True,True,True,True,True,True
+GLP-1 RA (class),Food aversion,234,10.17,True,True,True,True,True,True
+GLP-1 RA (class),Glycosylated haemoglobin abnormal,232,11.82,False,True,True,True,True,False
+GLP-1 RA (class),Thyroid cancer,228,3.353,True,True,True,True,True,True
+GLP-1 RA (class),Injection site induration,218,1.988,True,True,False,True,True,False
+GLP-1 RA (class),Diabetic retinopathy,209,7.868,False,True,True,True,True,False
+GLP-1 RA (class),Cholecystitis acute,208,4.242,False,True,True,True,True,False
+GLP-1 RA (class),Pancreatic disorder,206,3.18,False,True,True,True,True,False
+GLP-1 RA (class),Injection site paraesthesia,203,9.355,True,True,True,True,True,True
+GLP-1 RA (class),Prescription drug used without a prescription,199,1.431,False,True,True,True,False,False
+GLP-1 RA (class),Gallbladder injury,199,91.03,True,True,True,True,True,True
+GLP-1 RA (class),Renal pain,196,1.514,False,True,True,True,False,False
+GLP-1 RA (class),Postmenopausal haemorrhage,196,6.037,True,True,True,True,True,True
+GLP-1 RA (class),Vitreous floaters,185,1.217,True,True,True,True,False,False
+GLP-1 RA (class),Pancreatitis necrotising,182,4.65,False,True,True,True,True,False
+GLP-1 RA (class),Injection site inflammation,181,2.674,True,True,False,True,True,False
+GLP-1 RA (class),Amylase increased,178,3.872,True,True,True,True,True,True
+GLP-1 RA (class),Retinal detachment,178,1.551,False,True,True,True,True,False
+GLP-1 RA (class),Sluggishness,176,1.524,False,True,False,True,True,False
+GLP-1 RA (class),Hyperaesthesia,176,2.634,True,True,True,True,True,True
+GLP-1 RA (class),Dysaesthesia,167,5.058,True,True,True,True,True,True
+GLP-1 RA (class),Early satiety,166,10.06,True,True,True,True,True,True
+GLP-1 RA (class),Hiatus hernia,159,1.316,False,True,True,True,True,False
+GLP-1 RA (class),Parosmia,157,1.792,False,True,True,True,True,False
+GLP-1 RA (class),Faecaloma,153,2.079,False,True,True,True,True,False
+GLP-1 RA (class),Intestinal ischaemia,152,2.48,True,True,True,True,True,True
+GLP-1 RA (class),Sunburn,151,2.381,True,True,True,True,True,True
+GLP-1 RA (class),Bile duct stone,143,4.479,True,True,True,True,True,True
+GLP-1 RA (class),Regurgitation,141,3.543,True,True,True,True,True,True
+GLP-1 RA (class),Ileus paralytic,139,2.725,True,True,True,True,True,True
+GLP-1 RA (class),Papillary thyroid cancer,139,8.072,True,True,True,True,True,True
+GLP-1 RA (class),Retinopathy,139,4.376,True,True,True,True,True,True
+GLP-1 RA (class),Gastrointestinal motility disorder,135,1.733,False,True,True,True,True,False
+GLP-1 RA (class),Gastric hypomotility,134,50.02,True,True,True,True,True,True
+GLP-1 RA (class),Cholangitis,131,1.308,False,True,True,True,False,False
+GLP-1 RA (class),Neck mass,131,4.286,True,True,True,True,True,True
+GLP-1 RA (class),Arteriosclerosis,130,1.552,False,True,True,True,False,False
+GLP-1 RA (class),Pancreatic enzymes increased,128,8.671,True,True,True,True,True,True
+GLP-1 RA (class),Faeces hard,128,1.967,True,True,True,True,True,True
+GLP-1 RA (class),Skin laxity,126,17.33,True,True,True,True,True,True
+GLP-1 RA (class),Neurological symptom,125,1.776,True,True,True,True,False,False
+GLP-1 RA (class),Off label use of device,125,5.788,True,True,True,True,True,True
+GLP-1 RA (class),Neuritis,123,7.575,True,True,True,True,False,False
+GLP-1 RA (class),Optic neuritis,123,1.413,True,True,True,True,False,False
+GLP-1 RA (class),Blindness transient,117,1.399,True,True,True,True,False,False
+GLP-1 RA (class),Infrequent bowel movements,117,4.107,True,True,True,True,True,True
+GLP-1 RA (class),Respiratory symptom,114,1.687,True,True,True,True,False,False
+GLP-1 RA (class),Depression suicidal,113,3.291,True,True,True,True,True,True
+GLP-1 RA (class),Arteriosclerosis coronary artery,112,1.545,False,True,True,True,False,False
+GLP-1 RA (class),Pulmonary alveolar haemorrhage,112,1.297,True,True,True,True,False,False
+GLP-1 RA (class),Pulmonary vasculitis,111,12.08,True,True,True,True,False,False
+GLP-1 RA (class),Injection site hypoaesthesia,108,5.239,True,True,True,True,True,True
+GLP-1 RA (class),Near death experience,107,1.348,False,True,True,True,False,False
+GLP-1 RA (class),Injection site scar,106,2.711,True,True,False,True,True,False
+GLP-1 RA (class),Eosinophilic granulomatosis with polyangiitis,104,1.935,True,True,True,True,False,False
+GLP-1 RA (class),Cholecystitis infective,103,3.038,False,True,True,True,True,False
+GLP-1 RA (class),Retinal haemorrhage,101,1.327,True,True,True,True,False,False
+GLP-1 RA (class),Medullary thyroid cancer,101,57.73,True,True,True,True,True,True
+GLP-1 RA (class),Ketosis,97,4.914,False,True,True,True,False,False
+GLP-1 RA (class),Food intolerance,97,1.817,False,True,True,True,True,False
+GLP-1 RA (class),Breath odour,90,4.156,True,True,True,True,True,True
+GLP-1 RA (class),Lack of satiety,90,35.02,True,True,True,True,True,True
+GLP-1 RA (class),Pancreatic cyst,89,3.485,True,True,True,True,True,True
+GLP-1 RA (class),Dust allergy,89,4.364,True,True,True,True,False,False
+GLP-1 RA (class),Starvation ketoacidosis,89,30.14,False,True,True,True,True,False
+GLP-1 RA (class),Biliary obstruction,86,2.072,True,True,True,True,True,True
+GLP-1 RA (class),Pancreatitis chronic,86,3.353,False,True,True,True,False,False
+GLP-1 RA (class),Forced expiratory volume decreased,85,1.71,True,True,True,True,False,False
+GLP-1 RA (class),Mycotic allergy,85,6.072,True,True,True,True,False,False
+GLP-1 RA (class),Total lung capacity abnormal,84,13.02,True,True,True,True,False,False
+GLP-1 RA (class),Conjunctivitis allergic,84,3.523,True,True,True,True,False,False
+GLP-1 RA (class),Goitre,83,2.383,True,True,True,True,True,True
+GLP-1 RA (class),Normochromic normocytic anaemia,83,3.216,True,True,True,True,False,False
+GLP-1 RA (class),Appendicitis perforated,83,2.672,False,True,True,True,True,False
+GLP-1 RA (class),Starvation,81,5.367,False,True,True,True,True,False
+GLP-1 RA (class),Diabetic neuropathy,81,2.389,False,True,True,True,True,False
+GLP-1 RA (class),Mite allergy,81,5.764,True,True,True,True,False,False
+GLP-1 RA (class),Hypoglycaemic unconsciousness,80,11.52,True,True,True,True,True,True
+GLP-1 RA (class),Spirometry abnormal,80,8.814,True,True,True,True,False,False
+GLP-1 RA (class),Abdominal rigidity,78,2.279,True,True,True,True,True,True
+GLP-1 RA (class),Self-injurious ideation,76,1.56,True,True,True,True,False,False
+GLP-1 RA (class),Colonoscopy,75,2.535,True,True,True,True,True,True
+GLP-1 RA (class),Antineutrophil cytoplasmic antibody positive,75,6.724,True,True,True,True,False,False
+GLP-1 RA (class),Papilloedema,74,1.482,True,True,True,True,False,False
+GLP-1 RA (class),Polycystic ovarian syndrome,72,4.247,True,True,True,True,True,True
+GLP-1 RA (class),Pancreatic carcinoma metastatic,71,3.528,False,True,True,True,True,False
+GLP-1 RA (class),Functional gastrointestinal disorder,69,1.767,False,False,True,True,True,False
+GLP-1 RA (class),Volvulus,68,1.837,True,True,True,True,True,True
+GLP-1 RA (class),Injection site haematoma,68,2.052,True,True,False,True,True,False
+GLP-1 RA (class),Injection site infection,68,1.916,True,True,True,True,True,True
+GLP-1 RA (class),Thirst decreased,67,8.629,True,True,True,True,True,True
+GLP-1 RA (class),Epigastric discomfort,65,1.546,False,True,True,True,True,False
+GLP-1 RA (class),Insulin resistance,64,2.36,False,True,True,True,True,False
+GLP-1 RA (class),Skin sensitisation,63,7.785,True,True,True,True,True,True
+GLP-1 RA (class),Acute cholecystitis necrotic,63,8.41,False,True,True,True,True,False
+GLP-1 RA (class),Skin odour abnormal,62,1.506,False,True,True,True,False,False
+GLP-1 RA (class),Skin wrinkling,62,1.66,False,True,False,True,True,False
+GLP-1 RA (class),Vitreous detachment,60,2.139,True,True,True,True,False,False
+GLP-1 RA (class),Gastrointestinal necrosis,60,2.126,True,True,True,True,True,True
+GLP-1 RA (class),Lymph node pain,59,2.774,True,True,False,True,True,False
+GLP-1 RA (class),Discoloured vomit,59,3.048,True,True,True,True,True,True
+GLP-1 RA (class),Large intestinal obstruction,58,1.73,True,True,True,True,True,True
+GLP-1 RA (class),Binge eating,56,3.483,True,True,True,True,True,True
+GLP-1 RA (class),Body mass index increased,55,2.579,False,True,True,True,True,False
+GLP-1 RA (class),Metabolic surgery,55,2.361,True,True,True,True,False,False
+GLP-1 RA (class),Gastric dilatation,51,2.97,False,True,True,True,True,False
+GLP-1 RA (class),Gallbladder enlargement,51,3.319,True,True,True,True,True,True
+GLP-1 RA (class),Intrusive thoughts,51,1.57,True,True,True,True,False,False
+GLP-1 RA (class),Hernia repair,50,1.552,True,True,False,True,False,False
+GLP-1 RA (class),Adenocarcinoma pancreas,50,6.578,False,True,True,True,True,False
+GLP-1 RA (class),Diabetic metabolic decompensation,50,3.008,False,True,True,True,False,False
+GLP-1 RA (class),Skin pressure mark,48,10.33,True,True,False,True,True,False
+GLP-1 RA (class),Motion sickness,48,2.051,True,True,False,True,True,False
+GLP-1 RA (class),Thyroid neoplasm,48,6.315,True,True,True,True,True,True
+GLP-1 RA (class),Hyperchlorhydria,48,1.675,False,True,False,True,False,False
+GLP-1 RA (class),Capillaritis,47,11.31,True,True,True,True,False,False
+GLP-1 RA (class),Cholecystitis chronic,45,5.45,True,True,True,True,True,True
+GLP-1 RA (class),Dysentery,45,2.148,False,True,True,True,False,False
+GLP-1 RA (class),Acute abdomen,43,4.032,False,True,True,True,False,False
+GLP-1 RA (class),Ophthalmic migraine,43,1.605,False,True,True,True,False,False
+GLP-1 RA (class),Optic neuropathy,42,1.48,True,True,True,True,False,False
+GLP-1 RA (class),Intussusception,42,3.122,True,True,True,True,True,True
+GLP-1 RA (class),Gastrointestinal injury,42,1.842,False,False,False,True,True,False
+GLP-1 RA (class),Wernicke's encephalopathy,42,4.129,False,True,True,True,True,False
+GLP-1 RA (class),Blood insulin increased,41,6.463,True,True,True,True,True,True
+GLP-1 RA (class),Obstruction gastric,41,2.35,True,True,True,True,True,True
+GLP-1 RA (class),Optic nerve disorder,40,2.813,True,True,True,True,True,True
+GLP-1 RA (class),Neuroendocrine tumour,40,2.151,True,True,True,True,True,True
+GLP-1 RA (class),Gastric pH decreased,40,4.086,False,True,False,True,True,False
+GLP-1 RA (class),Oesophageal spasm,40,2.344,True,True,True,True,True,True
+GLP-1 RA (class),Needle track marks,39,5.705,False,True,False,True,True,False
+GLP-1 RA (class),Gastric bypass,39,1.651,False,True,True,True,False,False
+GLP-1 RA (class),Diabetic ketosis,38,4.289,False,True,True,True,False,False
+GLP-1 RA (class),Pancreatic mass,38,2.932,False,True,True,True,True,False
+GLP-1 RA (class),Ocular stroke,38,6.88,True,True,True,True,True,True
+GLP-1 RA (class),Oligomenorrhoea,36,2.278,False,True,True,True,True,False
+GLP-1 RA (class),Injection site streaking,36,19.36,False,True,False,True,True,False
+GLP-1 RA (class),Injection site cellulitis,35,1.798,False,True,True,True,False,False
+GLP-1 RA (class),Hearing aid user,35,3.787,False,True,False,True,True,False
+GLP-1 RA (class),Injection site scab,34,2.826,False,True,False,True,True,False
+GLP-1 RA (class),Diabetic coma,34,2.448,False,True,True,True,True,False
+GLP-1 RA (class),Injection site laceration,32,7.05,False,True,False,True,True,False
+GLP-1 RA (class),Gallbladder rupture,32,2.533,False,True,True,True,False,False
+GLP-1 RA (class),Cortisol increased,32,1.95,False,True,False,True,True,False
+GLP-1 RA (class),Blood ketone body increased,32,3.163,False,True,True,True,False,False
+GLP-1 RA (class),Pancreatic neoplasm,32,2.268,False,True,True,True,False,False
+GLP-1 RA (class),Prerenal failure,31,1.749,False,True,True,True,True,False
+GLP-1 RA (class),Biliary dilatation,31,2.003,False,True,True,True,False,False
+GLP-1 RA (class),Sarcopenia,31,2.686,False,True,True,True,True,False
+GLP-1 RA (class),Fear of eating,31,9.773,False,True,False,True,True,False
+GLP-1 RA (class),Metabolic dysfunction-associated steatohepatitis,30,2.449,False,True,True,True,True,False
+GLP-1 RA (class),Dyslexia,30,2.143,False,True,False,True,True,False
+GLP-1 RA (class),Injection site pustule,30,6.857,False,True,False,True,True,False
+GLP-1 RA (class),Reflux laryngitis,30,3.657,False,True,True,True,False,False
+GLP-1 RA (class),Benign neoplasm of thyroid gland,30,4.252,False,True,True,True,True,False
+GLP-1 RA (class),Mesenteric panniculitis,29,6.467,False,True,True,True,True,False
+GLP-1 RA (class),Intraductal papillary mucinous neoplasm,28,5.12,False,True,True,True,True,False
+GLP-1 RA (class),Gallbladder polyp,27,3.048,False,True,True,True,False,False
+GLP-1 RA (class),Optic disc oedema,27,5.547,False,True,True,True,True,False
+GLP-1 RA (class),Duodenogastric reflux,27,4.047,False,True,False,True,True,False
+GLP-1 RA (class),Macular hole,27,1.835,False,True,True,True,True,False
+GLP-1 RA (class),Piloerection,26,1.872,False,True,False,True,True,False
+GLP-1 RA (class),Oedematous pancreatitis,26,3.548,False,True,True,True,False,False
+GLP-1 RA (class),Prolonged expiration,25,7.373,False,True,True,True,False,False
+GLP-1 RA (class),Renal stone removal,25,3.131,False,True,False,True,True,False
+GLP-1 RA (class),Biliary tract disorder,25,1.706,False,True,True,True,False,False
+GLP-1 RA (class),Cholangitis acute,25,2.116,False,True,True,True,False,False
+GLP-1 RA (class),Heart sounds,25,26.89,False,True,True,True,False,False
+GLP-1 RA (class),Morning sickness,24,1.791,False,True,True,True,True,False
+GLP-1 RA (class),Metabolic dysfunction-associated liver disease,24,2.398,False,True,True,True,True,False
+GLP-1 RA (class),Blood calcitonin increased,24,14.63,False,True,True,True,True,False
+GLP-1 RA (class),Body mass index decreased,24,3.325,False,True,True,True,True,False
+GLP-1 RA (class),Bile acid malabsorption,23,3.21,False,True,True,True,False,False
+GLP-1 RA (class),Menstrual clots,23,1.965,False,True,True,True,False,False
+GLP-1 RA (class),Oesophageal rupture,23,2.767,False,True,True,True,False,False
+GLP-1 RA (class),Diabetic complication,23,1.821,False,True,True,True,True,False
+GLP-1 RA (class),Anorexia nervosa,23,7.009,False,True,True,True,True,False
+GLP-1 RA (class),Facial wasting,23,8.246,False,True,True,True,True,False
+GLP-1 RA (class),Pregnancy on contraceptive,22,2.453,False,True,True,True,False,False
+GLP-1 RA (class),Sympathomimetic effect,22,2.629,False,True,False,True,True,False
+GLP-1 RA (class),Excessive skin,22,6.095,False,True,False,True,True,False
+GLP-1 RA (class),Dumping syndrome,22,4.624,False,True,False,True,True,False
+GLP-1 RA (class),Pancreatic neuroendocrine tumour,21,2.076,False,True,True,True,True,False
+GLP-1 RA (class),Hyperlipasaemia,21,3.254,False,True,True,True,False,False
+GLP-1 RA (class),Carbohydrate antigen 19-9 increased,20,2.54,False,True,True,True,False,False
+GLP-1 RA (class),Mallory-Weiss syndrome,20,2.126,False,True,True,True,False,False
+GLP-1 RA (class),Stomach mass,20,1.966,False,True,False,True,False,False
+GLP-1 RA (class),Pancreatic enlargement,19,3.993,False,True,True,True,True,False
+GLP-1 RA (class),Ketonuria,19,2.824,False,True,True,True,True,False
+GLP-1 RA (class),Eye infarction,19,8.685,False,True,True,True,False,False
+GLP-1 RA (class),Follicular thyroid cancer,19,12.87,False,True,True,True,True,False
+GLP-1 RA (class),Postprandial hypoglycaemia,19,5.109,False,True,True,True,True,False
+GLP-1 RA (class),Shock hypoglycaemic,19,7.72,False,True,False,True,True,False
+GLP-1 RA (class),Hypoglycaemic seizure,18,3.324,False,True,True,True,False,False
+GLP-1 RA (class),Pancreatic atrophy,18,2.789,False,True,True,True,True,False
+GLP-1 RA (class),Stressed eating,18,15.67,False,True,False,True,True,False
+GLP-1 RA (class),Oesophageal injury,18,3.827,False,True,False,True,True,False
+GLP-1 RA (class),Pancreatic pseudocyst,18,2.913,False,True,True,True,True,False
+GLP-1 RA (class),Electrolyte depletion,17,2.569,False,True,True,True,False,False
+GLP-1 RA (class),Pancreatolithiasis,17,2.932,False,True,True,True,False,False
+GLP-1 RA (class),Pancreas infection,16,2.76,False,True,True,True,True,False
+GLP-1 RA (class),Complicated appendicitis,16,7.136,False,True,True,True,True,False
+GLP-1 RA (class),Thyroid cyst,16,2.76,False,True,True,True,True,False
+GLP-1 RA (class),Pancreatic carcinoma stage IV,16,2.84,False,True,True,True,False,False
+GLP-1 RA (class),Faecal vomiting,16,2.479,False,True,True,True,True,False
+GLP-1 RA (class),High frequency ablation,15,4.094,False,True,True,True,False,False
+GLP-1 RA (class),Abdominoplasty,15,2.471,False,True,False,True,True,False
+GLP-1 RA (class),Diabetic eye disease,15,5.378,False,True,True,True,True,False
+GLP-1 RA (class),Biliary dyskinesia,14,9.142,False,True,False,True,True,False
+GLP-1 RA (class),Steroid therapy,14,3.71,False,True,False,True,True,False
+GLP-1 RA (class),Injection site thrombosis,14,3.368,False,True,False,True,True,False
+GLP-1 RA (class),Pancreatic duct dilatation,14,4.196,False,True,True,True,True,False
+GLP-1 RA (class),Injection site cyst,14,4.414,False,True,False,True,True,False
+GLP-1 RA (class),Cellulitis gangrenous,14,9.481,False,True,True,True,False,False
+GLP-1 RA (class),Microsporidia infection,14,2.392,False,True,False,True,False,False
+GLP-1 RA (class),Body dysmorphic disorder,14,2.306,False,True,True,True,False,False
+GLP-1 RA (class),Foreign body,13,2.377,False,True,False,True,True,False
+GLP-1 RA (class),Gastrointestinal hypermotility,13,2.308,False,False,False,True,True,False
+GLP-1 RA (class),Gallbladder obstruction,13,4.952,False,True,False,True,True,False
+GLP-1 RA (class),Superior mesenteric artery syndrome,13,4.571,False,True,True,True,True,False
+GLP-1 RA (class),Cholelithiasis obstructive,12,4.668,False,True,True,True,False,False
+GLP-1 RA (class),Diabetic retinal oedema,12,2.07,False,True,True,True,True,False
+GLP-1 RA (class),Epiploic appendagitis,12,4.571,False,True,False,True,True,False
+GLP-1 RA (class),Lack of concomitant drug effect,12,4.987,False,True,False,True,False,False
+GLP-1 RA (class),Gallbladder hypofunction,12,3.918,False,True,True,True,True,False
+GLP-1 RA (class),Central vision loss,12,2.194,False,True,True,True,False,False
+GLP-1 RA (class),Umbilical hernia repair,12,4.302,False,True,True,True,False,False
+GLP-1 RA (class),Splenic vein thrombosis,12,2.385,False,True,True,True,True,False
+GLP-1 RA (class),Salt craving,11,6.285,False,True,False,True,True,False
+GLP-1 RA (class),Lipase abnormal,11,5.747,False,True,True,True,True,False
+GLP-1 RA (class),Thyroid pain,11,5.747,False,True,False,True,True,False
+GLP-1 RA (class),Oligodipsia,11,3.002,False,True,False,True,True,False
+GLP-1 RA (class),Mesenteric lymphadenitis,11,5.293,False,True,False,True,True,False
+GLP-1 RA (class),Pseudopapilloedema,11,2.915,False,True,True,True,True,False
+GLP-1 RA (class),Lumbosacral radiculoplexus neuropathy,11,8.745,False,True,True,True,True,False
+GLP-1 RA (class),Glycosylated haemoglobin,11,6.285,False,True,False,True,True,False
+GLP-1 RA (class),Tobacco abuse,10,3.324,False,True,True,True,False,False
+GLP-1 RA (class),Hyperactive pharyngeal reflex,10,3.324,False,True,False,True,True,False
+GLP-1 RA (class),Pelvic haemorrhage,10,3.657,False,True,False,True,False,False
+GLP-1 RA (class),Unwanted pregnancy,10,6.53,False,True,True,True,False,False
+GLP-1 RA (class),Pituitary-dependent Cushing's syndrome,10,2.406,False,True,False,True,True,False
+GLP-1 RA (class),Blood insulin abnormal,10,3.657,False,True,False,True,False,False
+GLP-1 RA (class),Sudden visual loss,10,2.902,False,True,True,True,False,False
+GLP-1 RA (class),Concomitant drug effect decreased,10,5.541,False,True,True,True,False,False
+GLP-1 RA (class),Retrograde amnesia,10,2.078,False,True,True,True,False,False
+GLP-1 RA (class),Vitamin B1 decreased,10,2.406,False,False,True,True,True,False
+GLP-1 RA (class),Gastrointestinal neuroendocrine tumour,10,3.324,False,True,True,True,True,False
+GLP-1 RA (class),Diabetic gastroparesis,10,4.353,False,True,True,True,True,False
+GLP-1 RA (class),Cholelithotomy,10,4.571,False,True,True,True,False,False
+GLP-1 RA (class),Internal hernia,10,4.812,False,True,True,True,True,False
+GLP-1 RA (class),Haemorrhoids thrombosed,9,2.194,False,True,True,True,False,False
+GLP-1 RA (class),Insulinoma,9,3.918,False,True,True,True,True,False
+GLP-1 RA (class),Filariasis lymphatic,9,347.4,False,True,True,True,False,False
+GLP-1 RA (class),Retinal vascular thrombosis,9,2.887,False,True,True,True,False,False
+GLP-1 RA (class),Vagus nerve disorder,9,2.456,False,True,False,True,False,False
+GLP-1 RA (class),Strangulated hernia,9,3.358,False,True,True,True,False,False
+GLP-1 RA (class),Thyroid cancer metastatic,8,2.438,False,True,True,True,True,False
+GLP-1 RA (class),Anaplastic thyroid cancer,8,3.112,False,True,True,True,True,False
+GLP-1 RA (class),Gallbladder oedema,8,3.751,False,True,True,True,False,False
+GLP-1 RA (class),Injection site dermatitis,8,5.851,False,True,False,True,True,False
+GLP-1 RA (class),Cyclosporidium infection,7,3.764,False,True,False,True,True,False
+GLP-1 RA (class),Breast atrophy,7,3.764,False,True,False,True,True,False
+GLP-1 RA (class),Pancreatic duct obstruction,7,2.51,False,True,False,True,False,False
+GLP-1 RA (class),Pancreatic enzymes decreased,7,2.782,False,True,False,True,False,False
+GLP-1 RA (class),Retinopathy proliferative,7,5.12,False,True,True,True,False,False
+GLP-1 RA (class),Mycobacterium ulcerans infection,6,6.857,False,True,True,True,False,False
+GLP-1 RA (class),Impaired insulin secretion,6,3.324,False,True,False,True,True,False
+GLP-1 RA (class),Diabetic ketoacidotic hyperglycaemic coma,6,3.134,False,True,True,True,False,False
+GLP-1 RA (class),Wernicke-Korsakoff syndrome,6,9.973,False,True,False,True,True,False
+GLP-1 RA (class),Injection site deformation,6,4.388,False,True,False,True,True,False
+GLP-1 RA (class),Binocular visual dysfunction,6,4.219,False,True,False,True,True,False
+GLP-1 RA (class),Idiopathic pancreatitis,6,3.657,False,True,True,True,True,False
+GLP-1 RA (class),Amylase abnormal,6,3.918,False,True,True,True,True,False
+GLP-1 RA (class),Cardiac monitoring,6,4.219,False,True,False,True,False,False
+GLP-1 RA (class),Idiopathic angioedema,6,3.539,False,True,True,True,False,False
+GLP-1 RA (class),Alcoholic ketoacidosis,6,4.571,False,True,False,True,False,False
+GLP-1 RA (class),Diffuse idiopathic skeletal hyperostosis,6,3.657,False,True,False,True,False,False
+GLP-1 RA (class),Benign pancreatic neoplasm,6,4.571,False,True,True,True,True,False
+GLP-1 RA (class),Eustachian tube patulous,5,6.53,False,True,False,True,False,False
+GLP-1 RA (class),Lipoprotein increased,5,3.047,False,True,False,True,True,False
+GLP-1 RA (class),Tissue rupture,5,4.812,False,True,False,True,False,False
+GLP-1 RA (class),Optic nerve infarction,5,9.142,False,True,False,True,False,False
+GLP-1 RA (class),Hydrocholecystis,5,3.152,False,True,True,True,False,False
+GLP-1 RA (class),Congenital arachnoid cyst,5,10.16,False,True,True,True,False,False
+GLP-1 RA (class),Cholelithiasis migration,5,15.24,False,True,True,True,False,False
+GLP-1 RA (class),Dolichocolon,5,3.386,False,True,False,True,False,False
+GLP-1 RA (class),Gallbladder necrosis,5,10.16,False,True,True,True,True,False
+GLP-1 RA (class),Skin cosmetic procedure,5,4.571,False,True,False,True,False,False
+GLP-1 RA (class),Thyroiditis acute,5,3.386,False,True,True,True,False,False
+GLP-1 RA (class),Metabolic cardiomyopathy,5,45.71,False,True,False,True,False,False
+GLP-1 RA (class),Pancreatic enzyme abnormality,5,3.265,False,True,True,True,False,False
+GLP-1 RA (class),Stomach scan abnormal,5,22.86,False,True,False,True,True,False
+GLP-1 RA (class),Inner ear operation,5,91.42,False,True,True,True,False,False
+GLP-1 RA (class),Omental infarction,5,7.032,False,True,False,True,False,False
+GLP-1 RA (class),Clear cell papillary renal cell carcinoma,5,18.28,False,True,False,True,False,False
+GLP-1 RA (class),Diabetic vascular disorder,5,3.809,False,True,False,True,False,False
+GLP-1 RA (class),Anal prolapse,5,3.152,False,True,False,True,True,False
+GLP-1 RA (class),Glaucoma surgery,5,3.152,False,True,False,True,True,False
+GLP-1 RA (class),Dawn phenomenon,5,7.618,False,True,False,True,False,False
+GLP-1 RA (class),Anaesthetic complication pulmonary,5,5.378,False,True,True,True,False,False
+GLP-1 RA (class),Fear of weight gain,5,6.095,False,True,False,True,True,False
+GLP-1 RA (class),Huerthle cell carcinoma,4,18.28,False,True,False,True,True,False
+GLP-1 RA (class),Face lift,4,5.224,False,True,False,True,True,False
+GLP-1 RA (class),Gallbladder empyema,4,5.626,False,True,False,True,False,False
+GLP-1 RA (class),Pancreatic islets hyperplasia,4,18.28,False,True,True,True,False,False
+GLP-1 RA (class),Abdominal panniculectomy,4,4.876,False,True,False,True,True,False
+GLP-1 RA (class),Pancreatic calcification,4,3.657,False,True,False,True,False,False
+GLP-1 RA (class),Weight control,4,5.626,False,True,False,True,True,False
+GLP-1 RA (class),Abstains from alcohol,4,18.28,False,True,False,True,True,False
+GLP-1 RA (class),Transient lingual papillitis,4,6.095,False,True,True,True,True,False
+GLP-1 RA (class),Gallbladder cholesterolosis,4,6.649,False,True,False,True,True,False
+GLP-1 RA (class),Postcolectomy panenteritis,4,12.19,False,True,True,True,False,False
+GLP-1 RA (class),Acquired mixed hyperlipidaemia,4,4.571,False,True,True,True,False,False
+GLP-1 RA (class),Vulval haemorrhage,4,3.657,False,True,False,True,False,False
+GLP-1 RA (class),Pancreatic fibrosis,4,6.095,False,True,False,True,True,False
+GLP-1 RA (class),Multiple endocrine neoplasia Type 2,4,164.6,False,True,False,True,True,False
+GLP-1 RA (class),Scar excision,4,4.063,False,True,False,True,True,False
+GLP-1 RA (class),Insulin resistant diabetes,4,6.649,False,True,False,True,True,False
+GLP-1 RA (class),Omental necrosis,4,18.28,False,True,True,True,False,False
+GLP-1 RA (class),Gastric banding reversal,4,8.126,False,True,False,True,True,False
+GLP-1 RA (class),Gallbladder mass,4,4.571,False,True,False,True,False,False
+GLP-1 RA (class),Haemorrhagic necrotic pancreatitis,4,7.314,False,True,True,True,False,False
+GLP-1 RA (class),Non-proliferative retinopathy,4,12.19,False,True,False,True,False,False
+GLP-1 RA (class),Hepatobiliary cancer,4,4.571,False,True,False,True,True,False
+GLP-1 RA (class),Ophthalmic artery aneurysm,3,13.71,False,True,False,True,True,False
+GLP-1 RA (class),Microvascular cranial nerve palsy,3,10.97,False,True,False,True,False,False
+GLP-1 RA (class),Biopsy thyroid gland,3,18.28,False,True,False,True,True,False
+GLP-1 RA (class),Gastric residual increased,3,9.142,False,False,False,True,False,False
+GLP-1 RA (class),Trematode infection,3,9.142,False,True,False,True,True,False
+GLP-1 RA (class),Gallbladder adhesion,3,10.97,False,True,False,True,False,False
+GLP-1 RA (class),Neonatal hypoacusis,3,4.987,False,True,False,True,False,False
+GLP-1 RA (class),Mucinous breast carcinoma,3,10.97,False,True,False,True,False,False
+GLP-1 RA (class),Pregnancy with advanced maternal age,3,18.28,False,True,False,True,False,False
+GLP-1 RA (class),Blood ketone body decreased,3,6.095,False,True,False,True,False,False
+GLP-1 RA (class),Cholesterosis,3,7.836,False,True,False,True,False,False
+GLP-1 RA (class),Pseudohypoglycaemia,3,10.97,False,True,False,True,False,False
+GLP-1 RA (class),Fertility increased,3,54.85,False,True,False,True,False,False
+GLP-1 RA (class),Dehydroepiandrosterone decreased,3,6.095,False,True,False,True,False,False
+GLP-1 RA (class),Stress polycythaemia,3,54.85,False,True,False,True,False,False
+GLP-1 RA (class),Hepatobiliary scan abnormal,3,9.142,False,True,False,True,True,False
+GLP-1 RA (class),Unhealthy lifestyle,3,4.987,False,True,False,True,True,False
+GLP-1 RA (class),Rotator cuff tear arthropathy,3,4.571,False,True,True,True,False,False
+LIRAGLUTIDE,Nausea,799,3.891,True,True,True,True,True,True
+LIRAGLUTIDE,Vomiting,615,4.836,True,True,True,True,True,True
+LIRAGLUTIDE,Impaired gastric emptying,498,60.33,True,True,True,True,True,True
+LIRAGLUTIDE,Diarrhoea,468,2.323,True,True,True,True,True,True
+LIRAGLUTIDE,Constipation,340,4.665,True,True,True,True,True,True
+LIRAGLUTIDE,Abdominal pain,280,4.287,True,True,True,True,True,True
+LIRAGLUTIDE,Decreased appetite,250,3.391,True,True,True,True,True,True
+LIRAGLUTIDE,Blood glucose increased,248,6.431,False,True,True,True,True,False
+LIRAGLUTIDE,Anxiety,226,3.263,True,True,True,True,True,True
+LIRAGLUTIDE,Weight increased,224,3.3,True,True,False,True,True,False
+LIRAGLUTIDE,Abdominal pain upper,218,3.64,True,True,True,True,True,True
+LIRAGLUTIDE,Dizziness,210,1.565,False,True,True,True,False,False
+LIRAGLUTIDE,Dyspnoea,189,1.206,False,True,True,True,False,False
+LIRAGLUTIDE,Emotional distress,170,10.31,True,True,False,True,True,False
+LIRAGLUTIDE,Abdominal distension,155,4.883,True,True,True,True,True,True
+LIRAGLUTIDE,Pain in extremity,144,1.972,True,True,True,True,False,False
+LIRAGLUTIDE,Dehydration,139,4.239,False,True,True,True,True,False
+LIRAGLUTIDE,Weight decreased,134,1.628,False,True,False,True,True,False
+LIRAGLUTIDE,Asthma,133,2.798,True,True,True,True,False,False
+LIRAGLUTIDE,Cholelithiasis,131,16.44,True,True,True,True,True,True
+LIRAGLUTIDE,Hypothyroidism,126,11.64,True,True,True,True,False,False
+LIRAGLUTIDE,Obstructive airways disorder,125,36.47,True,True,True,True,False,False
+LIRAGLUTIDE,Dyspepsia,124,4.344,True,True,True,True,True,True
+LIRAGLUTIDE,Pancreatitis,121,9.628,True,True,True,True,True,True
+LIRAGLUTIDE,Wheezing,117,5.326,True,True,True,True,False,False
+LIRAGLUTIDE,Abdominal discomfort,115,2.179,False,True,True,True,True,False
+LIRAGLUTIDE,Pulmonary fibrosis,115,18.17,True,True,True,True,False,False
+LIRAGLUTIDE,Lung disorder,115,7.726,True,True,True,True,False,False
+LIRAGLUTIDE,Gastrointestinal hypomotility,114,97.19,True,True,True,True,True,True
+LIRAGLUTIDE,Full blood count abnormal,112,17.99,True,True,True,True,False,False
+LIRAGLUTIDE,Loss of personal independence in daily activities,112,4.825,True,True,True,True,False,False
+LIRAGLUTIDE,Haemoptysis,112,17.49,True,True,True,True,False,False
+LIRAGLUTIDE,Neurological symptom,112,72.98,True,True,True,True,False,False
+LIRAGLUTIDE,Pulmonary alveolar haemorrhage,112,60.08,True,True,True,True,False,False
+LIRAGLUTIDE,Neuritis,112,308.1,True,True,True,True,False,False
+LIRAGLUTIDE,Vasculitis,111,30.74,True,True,True,True,False,False
+LIRAGLUTIDE,Pulmonary vasculitis,111,559.7,True,True,True,True,False,False
+LIRAGLUTIDE,Respiratory symptom,109,74.37,True,True,True,True,False,False
+LIRAGLUTIDE,Intestinal obstruction,107,8.159,True,True,True,True,True,True
+LIRAGLUTIDE,Hospitalisation,104,1.692,True,True,True,True,False,False
+LIRAGLUTIDE,Sleep disorder due to a general medical condition,104,8.309,True,True,True,True,False,False
+LIRAGLUTIDE,Depression,104,2.195,True,True,False,True,True,False
+LIRAGLUTIDE,Eosinophilic granulomatosis with polyangiitis,103,88.55,True,True,True,True,False,False
+LIRAGLUTIDE,Visual impairment,97,2.301,False,True,False,True,True,False
+LIRAGLUTIDE,Thrombosis,96,4.991,True,True,True,True,False,False
+LIRAGLUTIDE,Pulmonary embolism,92,4.988,True,True,True,True,False,False
+LIRAGLUTIDE,Gastrointestinal disorder,92,2.333,True,True,True,True,True,True
+LIRAGLUTIDE,Productive cough,87,4.678,True,True,True,True,False,False
+LIRAGLUTIDE,Acute kidney injury,87,1.645,False,True,True,True,False,False
+LIRAGLUTIDE,Nodule,86,22.16,True,True,True,True,False,False
+LIRAGLUTIDE,Arteriosclerosis coronary artery,86,53.66,True,True,True,True,False,False
+LIRAGLUTIDE,Forced expiratory volume decreased,85,78.88,True,True,True,True,False,False
+LIRAGLUTIDE,Total lung capacity abnormal,84,600.5,True,True,True,True,False,False
+LIRAGLUTIDE,Arteriosclerosis,84,44.89,True,True,True,True,False,False
+LIRAGLUTIDE,Hypoxia,83,7.867,True,True,True,True,False,False
+LIRAGLUTIDE,Normochromic normocytic anaemia,83,148.3,True,True,True,True,False,False
+LIRAGLUTIDE,Conjunctivitis allergic,82,157.9,True,True,True,True,False,False
+LIRAGLUTIDE,Dust allergy,81,179.2,True,True,True,True,False,False
+LIRAGLUTIDE,Mite allergy,81,265.7,True,True,True,True,False,False
+LIRAGLUTIDE,Mycotic allergy,81,262.6,True,True,True,True,False,False
+LIRAGLUTIDE,Spirometry abnormal,80,406.2,True,True,True,True,False,False
+LIRAGLUTIDE,Syncope,79,3.227,True,True,True,True,False,False
+LIRAGLUTIDE,Recalled product administered,78,12.29,True,True,True,True,True,True
+LIRAGLUTIDE,Hypoglycaemia,75,6.761,False,True,True,True,True,False
+LIRAGLUTIDE,Antineutrophil cytoplasmic antibody positive,71,287.3,True,True,True,True,False,False
+LIRAGLUTIDE,Gastrooesophageal reflux disease,70,3,True,True,True,True,True,True
+LIRAGLUTIDE,Blood glucose decreased,70,7.268,True,True,True,True,True,True
+LIRAGLUTIDE,Eructation,67,8.165,True,True,True,True,True,True
+LIRAGLUTIDE,Hyperhidrosis,65,2.151,False,True,True,True,False,False
+LIRAGLUTIDE,Ileus,63,16.97,True,True,False,True,True,False
+LIRAGLUTIDE,Diabetes mellitus inadequate control,62,14.53,False,True,True,True,True,False
+LIRAGLUTIDE,Sleep disorder,61,2.385,True,True,True,True,False,False
+LIRAGLUTIDE,Cerebrovascular accident,61,1.801,False,True,False,True,True,False
+LIRAGLUTIDE,Increased appetite,61,7.946,True,True,False,True,True,False
+LIRAGLUTIDE,Glycosylated haemoglobin increased,61,7.684,False,True,True,True,True,False
+LIRAGLUTIDE,Loss of consciousness,57,1.814,True,True,False,True,False,False
+LIRAGLUTIDE,Cholecystitis,56,17.64,True,True,True,True,True,True
+LIRAGLUTIDE,Suicidal ideation,55,2.439,True,True,True,True,False,False
+LIRAGLUTIDE,Palpitations,53,1.64,False,True,True,True,False,False
+LIRAGLUTIDE,Flatulence,52,3.077,True,True,True,True,True,True
+LIRAGLUTIDE,Hunger,49,6.909,True,True,True,True,True,True
+LIRAGLUTIDE,Cholecystectomy,49,14.99,True,True,True,True,True,True
+LIRAGLUTIDE,Migraine,46,1.416,False,True,True,True,False,False
+LIRAGLUTIDE,Capillaritis,45,483.6,True,True,True,True,False,False
+LIRAGLUTIDE,Cataract,45,2.199,False,True,False,True,True,False
+LIRAGLUTIDE,Injection site bruising,44,1.623,True,True,False,True,True,False
+LIRAGLUTIDE,Cardiac disorder,43,1.994,False,True,False,True,False,False
+LIRAGLUTIDE,Myocardial infarction,41,1.764,False,True,False,True,True,False
+LIRAGLUTIDE,Lactic acidosis,41,3.402,False,True,True,True,False,False
+LIRAGLUTIDE,Gallbladder injury,40,168.4,True,True,False,True,True,False
+LIRAGLUTIDE,Cyclic vomiting syndrome,38,60.14,True,True,False,True,True,False
+LIRAGLUTIDE,Discomfort,37,1.505,True,True,True,True,False,False
+LIRAGLUTIDE,Surgery,36,1.504,True,True,False,True,False,False
+LIRAGLUTIDE,Gastritis,33,4.958,True,True,False,True,False,False
+LIRAGLUTIDE,Hypoacusis,33,2.075,False,True,False,True,True,False
+LIRAGLUTIDE,Diabetic ketoacidosis,32,5.298,False,True,True,True,True,False
+LIRAGLUTIDE,Biliary colic,32,30.07,True,True,True,True,True,True
+LIRAGLUTIDE,Pancreatitis acute,31,4.629,False,True,True,True,True,False
+LIRAGLUTIDE,Food craving,30,10.35,True,True,False,True,True,False
+LIRAGLUTIDE,Hyperglycaemia,29,3.229,False,True,True,True,True,False
+LIRAGLUTIDE,Malnutrition,29,7.99,True,True,False,True,True,False
+LIRAGLUTIDE,Pancreatic carcinoma,26,5.315,True,True,True,True,False,False
+LIRAGLUTIDE,Disability,26,4.735,True,True,False,True,True,False
+LIRAGLUTIDE,Hepatic steatosis,25,4.529,True,True,True,True,False,False
+LIRAGLUTIDE,Renal disorder,25,1.984,False,True,False,True,False,False
+LIRAGLUTIDE,Optic ischaemic neuropathy,24,11.46,True,True,True,True,True,True
+LIRAGLUTIDE,Arrhythmia,23,2.187,False,True,True,True,False,False
+LIRAGLUTIDE,Thyroid cancer,23,13.26,True,True,True,True,True,True
+LIRAGLUTIDE,Taste disorder,23,1.842,True,True,False,True,True,False
+LIRAGLUTIDE,Lipase increased,22,11.52,True,True,True,True,True,True
+LIRAGLUTIDE,Early satiety,22,41.2,True,True,True,True,True,True
+LIRAGLUTIDE,Breast cancer,22,2.375,True,True,False,True,True,False
+LIRAGLUTIDE,Transient ischaemic attack,21,3.008,False,True,True,True,False,False
+LIRAGLUTIDE,Diabetic metabolic decompensation,20,49.99,True,True,True,True,False,False
+LIRAGLUTIDE,Diabetic retinopathy,20,24.74,True,True,True,True,True,True
+LIRAGLUTIDE,Sleep apnoea syndrome,19,4.139,True,True,True,True,True,True
+LIRAGLUTIDE,Haematemesis,19,3.401,True,True,True,True,True,True
+LIRAGLUTIDE,Type 2 diabetes mellitus,19,2.242,False,True,False,True,False,False
+LIRAGLUTIDE,Coronary artery disease,18,5.284,False,True,True,True,True,False
+LIRAGLUTIDE,Cataract operation,18,11.21,True,True,True,True,True,True
+LIRAGLUTIDE,Blood glucose abnormal,18,3.688,False,True,False,True,True,False
+LIRAGLUTIDE,Abortion spontaneous,18,2.041,True,True,True,True,False,False
+LIRAGLUTIDE,Blood glucose fluctuation,18,7.77,False,True,True,True,True,False
+LIRAGLUTIDE,Blindness unilateral,17,4.34,True,True,True,True,True,True
+LIRAGLUTIDE,Irritable bowel syndrome,17,2.203,True,True,False,True,True,False
+LIRAGLUTIDE,Abnormal loss of weight,17,9.462,True,True,True,True,True,True
+LIRAGLUTIDE,Gastrointestinal pain,16,4.255,True,True,False,True,True,False
+LIRAGLUTIDE,Cardiac operation,16,5.517,False,True,False,True,True,False
+LIRAGLUTIDE,Diverticulitis,16,1.914,True,False,True,True,False,False
+LIRAGLUTIDE,Thirst,15,2.938,False,True,True,True,True,False
+LIRAGLUTIDE,Gastric hypomotility,15,74.49,True,True,False,True,True,False
+LIRAGLUTIDE,Corrective lens user,15,26.07,True,True,False,True,True,False
+LIRAGLUTIDE,Foot fracture,15,2.937,True,True,False,True,True,False
+LIRAGLUTIDE,Gallbladder disorder,15,4.113,True,True,False,True,True,False
+LIRAGLUTIDE,Iron deficiency,15,7.918,True,True,False,True,True,False
+LIRAGLUTIDE,Small intestinal obstruction,15,4.065,True,True,True,True,True,True
+LIRAGLUTIDE,Spinal operation,14,2.162,True,True,False,True,True,False
+LIRAGLUTIDE,Thyroid disorder,14,2.958,True,True,False,True,True,False
+LIRAGLUTIDE,Pyelonephritis,14,5.225,False,True,True,True,False,False
+LIRAGLUTIDE,Glaucoma,14,2.714,False,True,False,True,True,False
+LIRAGLUTIDE,Retching,13,2.117,True,True,True,True,False,False
+LIRAGLUTIDE,Appetite disorder,13,5.048,True,True,True,True,True,True
+LIRAGLUTIDE,Cold sweat,13,3.011,True,True,True,True,False,False
+LIRAGLUTIDE,Intervertebral disc protrusion,13,2.482,True,True,False,True,True,False
+LIRAGLUTIDE,Thyroid mass,13,8.262,True,True,True,True,True,True
+LIRAGLUTIDE,Hiccups,12,4.896,True,True,True,True,True,True
+LIRAGLUTIDE,Weight fluctuation,12,2.737,True,True,False,True,True,False
+LIRAGLUTIDE,Appendicitis,12,3.681,True,True,True,True,False,False
+LIRAGLUTIDE,Knee operation,12,2.695,True,True,False,True,False,False
+LIRAGLUTIDE,Uterine leiomyoma,12,6.81,True,True,False,True,False,False
+LIRAGLUTIDE,Pancreatitis chronic,12,18.43,True,True,True,True,True,True
+LIRAGLUTIDE,Retinal detachment,12,4.416,True,True,False,True,True,False
+LIRAGLUTIDE,Listless,11,13.57,True,True,False,True,False,False
+LIRAGLUTIDE,Haematocrit increased,11,13.87,False,True,True,True,False,False
+LIRAGLUTIDE,Sudden death,11,6.54,True,True,True,True,False,False
+LIRAGLUTIDE,Ulcer,11,2.557,True,True,True,True,False,False
+LIRAGLUTIDE,Prostatic specific antigen increased,11,2.862,True,True,False,True,False,False
+LIRAGLUTIDE,Hypoglycaemic unconsciousness,11,46.79,True,True,False,True,False,False
+LIRAGLUTIDE,Obesity,11,2.039,False,True,False,True,False,False
+LIRAGLUTIDE,Hysterectomy,11,3.871,True,True,False,True,True,False
+LIRAGLUTIDE,Pancreatitis necrotising,11,10.34,True,True,True,True,False,False
+LIRAGLUTIDE,Diabetic neuropathy,11,13.29,False,True,True,True,True,False
+LIRAGLUTIDE,Functional gastrointestinal disorder,11,11.88,True,True,True,True,True,True
+LIRAGLUTIDE,Cerebral disorder,11,4.207,True,True,False,True,False,False
+LIRAGLUTIDE,Carotid arteriosclerosis,11,30.98,True,True,False,True,False,False
+LIRAGLUTIDE,Hiatus hernia,10,3.532,True,True,True,True,False,False
+LIRAGLUTIDE,Food aversion,10,12.92,True,True,False,True,False,False
+LIRAGLUTIDE,Cholangitis,10,4.267,True,True,True,True,False,False
+LIRAGLUTIDE,Coronary artery occlusion,10,4.527,True,True,False,True,True,False
+LIRAGLUTIDE,Peripheral arterial occlusive disease,10,9.852,False,True,False,True,False,False
+LIRAGLUTIDE,Accident,10,2.547,True,True,False,True,False,False
+LIRAGLUTIDE,Amylase increased,9,7.426,True,True,True,True,False,False
+LIRAGLUTIDE,Macular degeneration,9,2.352,False,True,False,True,True,False
+LIRAGLUTIDE,Ventricular fibrillation,9,3.605,False,True,True,True,False,False
+LIRAGLUTIDE,Filariasis lymphatic,9,1.584e+04,True,True,True,True,False,False
+LIRAGLUTIDE,Osteomyelitis,9,2.362,False,True,True,True,False,False
+LIRAGLUTIDE,Supraventricular extrasystoles,9,12.56,True,True,True,True,False,False
+LIRAGLUTIDE,Extrasystoles,9,6.499,True,True,True,True,False,False
+LIRAGLUTIDE,Tobacco abuse,9,134,True,True,True,True,False,False
+LIRAGLUTIDE,Insulin resistance,9,13.61,True,True,False,True,True,False
+LIRAGLUTIDE,Injection site discolouration,9,2.347,True,True,False,True,True,False
+LIRAGLUTIDE,Bone marrow failure,9,3.576,True,True,True,True,False,False
+LIRAGLUTIDE,Gallbladder operation,9,6.787,True,True,False,True,False,False
+LIRAGLUTIDE,Hypophysitis,9,12.98,True,True,True,True,False,False
+LIRAGLUTIDE,Diabetes insipidus,9,11.98,True,True,True,True,False,False
+LIRAGLUTIDE,Uterine haemorrhage,9,8.26,True,True,False,True,False,False
+LIRAGLUTIDE,Muscle rupture,9,7.353,True,True,True,True,False,False
+LIRAGLUTIDE,Polycythaemia,9,10.79,False,True,True,True,False,False
+LIRAGLUTIDE,Arthritis bacterial,8,6.774,True,True,True,True,False,False
+LIRAGLUTIDE,Pancreatic carcinoma metastatic,8,15.47,True,True,True,True,True,True
+LIRAGLUTIDE,Prescription drug used without a prescription,8,2.437,False,True,False,True,False,False
+LIRAGLUTIDE,Pancreatic disorder,8,4.819,True,True,False,True,True,False
+LIRAGLUTIDE,Bile acid malabsorption,8,45.66,True,True,True,True,False,False
+LIRAGLUTIDE,Sluggishness,8,2.923,True,True,False,True,True,False
+LIRAGLUTIDE,Clostridium difficile colitis,8,2.605,True,True,True,True,False,False
+LIRAGLUTIDE,Lack of concomitant drug effect,8,138.9,True,True,False,True,False,False
+LIRAGLUTIDE,Paralysis,8,2.269,False,True,False,True,False,False
+LIRAGLUTIDE,Near death experience,8,4.3,False,True,False,True,False,False
+LIRAGLUTIDE,Low density lipoprotein decreased,8,16.92,True,True,False,True,False,False
+LIRAGLUTIDE,Labelled drug-drug interaction issue,8,6.149,True,True,False,True,False,False
+LIRAGLUTIDE,Joint abscess,8,80.32,True,True,True,True,False,False
+LIRAGLUTIDE,Bile duct stone,7,8.1,True,True,True,True,False,False
+LIRAGLUTIDE,Discouragement,7,4.577,True,True,False,True,False,False
+LIRAGLUTIDE,Histamine level increased,7,69.43,True,True,False,True,False,False
+LIRAGLUTIDE,Neck mass,7,8.539,True,True,False,True,True,False
+LIRAGLUTIDE,Spinal stenosis,7,2.957,True,True,False,True,False,False
+LIRAGLUTIDE,Renal cancer,7,3.502,False,True,True,True,True,False
+LIRAGLUTIDE,Euglycaemic diabetic ketoacidosis,7,2.896,False,True,True,True,False,False
+LIRAGLUTIDE,Papillary thyroid cancer,7,13.05,True,True,True,True,True,True
+LIRAGLUTIDE,Polycystic ovarian syndrome,7,15.55,True,True,False,True,True,False
+LIRAGLUTIDE,Metabolic surgery,7,12.3,True,True,False,True,True,False
+LIRAGLUTIDE,Obstructive pancreatitis,7,13.92,True,True,True,True,False,False
+LIRAGLUTIDE,Bipolar disorder,6,2.762,True,False,False,True,False,False
+LIRAGLUTIDE,Medullary thyroid cancer,6,39.36,True,True,True,True,False,False
+LIRAGLUTIDE,Ketoacidosis,6,3.316,False,True,False,True,False,False
+LIRAGLUTIDE,Thyroid neoplasm,6,27.62,True,True,True,True,False,False
+LIRAGLUTIDE,Lack of injection site rotation,6,4.968,True,True,False,True,False,False
+LIRAGLUTIDE,Skin laxity,6,19.76,True,True,True,True,False,False
+LIRAGLUTIDE,Myocardial ischaemia,6,3.735,False,True,False,True,True,False
+LIRAGLUTIDE,Hypertriglyceridaemia,6,3.228,False,True,True,True,False,False
+LIRAGLUTIDE,Anticoagulation drug level above therapeutic,6,14.32,True,True,False,True,False,False
+LIRAGLUTIDE,Anuria,6,3.502,False,True,True,True,False,False
+LIRAGLUTIDE,Stent placement,6,3.507,False,True,False,True,True,False
+LIRAGLUTIDE,Colitis ischaemic,6,3.201,True,False,False,True,True,False
+LIRAGLUTIDE,Retinal haemorrhage,6,3.361,True,True,False,True,False,False
+LIRAGLUTIDE,Type 1 diabetes mellitus,6,2.905,False,True,False,True,True,False
+LIRAGLUTIDE,Self-injurious ideation,6,5.201,True,True,False,True,False,False
+LIRAGLUTIDE,Sleeve gastrectomy,6,20.91,True,True,False,True,True,False
+LIRAGLUTIDE,Eye operation,6,2.714,True,True,False,True,False,False
+LIRAGLUTIDE,Ketosis,6,11.06,False,True,True,True,False,False
+LIRAGLUTIDE,Embolism,6,3.199,True,True,False,True,False,False
+LIRAGLUTIDE,Intestinal ischaemia,6,3.944,True,False,False,True,True,False
+LIRAGLUTIDE,Optic neuritis,6,2.924,True,True,True,True,False,False
+LIRAGLUTIDE,Cholecystitis acute,5,3.785,False,False,True,True,False,False
+LIRAGLUTIDE,Biliary obstruction,5,4.957,True,True,False,True,False,False
+LIRAGLUTIDE,Graves' disease,5,4.743,True,True,False,True,False,False
+LIRAGLUTIDE,Depression suicidal,5,5.658,True,True,True,True,True,True
+LIRAGLUTIDE,Gastrointestinal necrosis,5,7.293,True,True,False,True,False,False
+LIRAGLUTIDE,Hypovolaemic shock,5,3.675,False,True,True,True,False,False
+LIRAGLUTIDE,Post-acute COVID-19 syndrome,5,4.406,True,True,False,True,True,False
+LIRAGLUTIDE,Food intolerance,5,3.899,True,False,False,True,False,False
+LIRAGLUTIDE,Suspected counterfeit product,5,2.924,False,True,False,True,False,False
+LIRAGLUTIDE,Coronary artery bypass,5,5.53,False,True,False,True,True,False
+LIRAGLUTIDE,Urine ketone body present,5,14.31,False,True,True,True,False,False
+LIRAGLUTIDE,Vascular graft,5,9.379,False,True,False,True,True,False
+LIRAGLUTIDE,Pancreatic cyst,5,7.558,True,True,False,True,False,False
+LIRAGLUTIDE,Papilloedema,5,4.24,True,True,True,True,False,False
+LIRAGLUTIDE,Spinal fusion surgery,5,3.223,True,True,False,True,True,False
+LIRAGLUTIDE,Energy increased,5,3.848,True,True,False,True,True,False
+LIRAGLUTIDE,Subcutaneous abscess,5,4.07,False,True,True,True,False,False
+LIRAGLUTIDE,Angina unstable,5,7.332,False,True,False,True,False,False
+LIRAGLUTIDE,Regurgitation,5,4.82,True,True,True,True,False,False
+LIRAGLUTIDE,Cholecystitis infective,5,5.8,True,True,False,True,False,False
+LIRAGLUTIDE,Injection site hypersensitivity,5,3.022,True,True,False,True,False,False
+LIRAGLUTIDE,Procedural complication,4,3.337,True,True,False,True,False,False
+LIRAGLUTIDE,Cholecystitis chronic,4,17.35,True,True,False,True,False,False
+LIRAGLUTIDE,Toe amputation,4,4.972,False,True,False,True,True,False
+LIRAGLUTIDE,Breath odour,4,6.911,True,True,False,True,True,False
+LIRAGLUTIDE,Epigastric discomfort,4,4.013,True,False,False,True,False,False
+LIRAGLUTIDE,Hernia repair,4,5.246,True,True,False,True,False,False
+LIRAGLUTIDE,Coronary arterial stent insertion,4,4.195,False,True,False,True,True,False
+LIRAGLUTIDE,Ligament rupture,4,3.253,True,True,False,True,False,False
+LIRAGLUTIDE,Colonoscopy,4,5.443,True,True,False,True,False,False
+LIRAGLUTIDE,Chronic gastritis,4,4.018,False,True,False,True,False,False
+LIRAGLUTIDE,Intervertebral disc operation,4,9.914,True,True,False,True,True,False
+LIRAGLUTIDE,Groin abscess,4,8.789,False,True,True,True,False,False
+LIRAGLUTIDE,Ketonuria,4,24.14,False,True,True,True,False,False
+LIRAGLUTIDE,Arthropod sting,4,7.257,True,True,False,True,True,False
+LIRAGLUTIDE,Follicular thyroid cancer,4,79.32,True,True,True,True,False,False
+LIRAGLUTIDE,Blood phosphorus increased,4,4.227,True,True,False,True,True,False
+LIRAGLUTIDE,Jaundice cholestatic,4,4.979,True,True,True,True,False,False
+LIRAGLUTIDE,Goitre,4,4.652,True,True,False,True,True,False
+LIRAGLUTIDE,Intussusception,4,11.73,True,True,False,True,True,False
+LIRAGLUTIDE,Plantar fasciitis,4,3.873,True,True,False,True,False,False
+LIRAGLUTIDE,Pancreatic enzymes increased,4,8.455,True,True,True,True,True,True
+LIRAGLUTIDE,Abdominal rigidity,4,4.758,True,True,False,True,False,False
+LIRAGLUTIDE,Respiratory alkalosis,4,7.486,False,True,True,True,False,False
+LIRAGLUTIDE,Gastric bypass,4,7.133,True,True,False,True,True,False
+LIRAGLUTIDE,Pancreatic neoplasm,4,11.65,True,True,False,True,False,False
+LIRAGLUTIDE,Lack of satiety,4,25.05,True,True,False,True,True,False
+LIRAGLUTIDE,Infrequent bowel movements,4,5.254,True,True,False,True,True,False
+LIRAGLUTIDE,Large intestinal obstruction,4,4.994,True,False,False,True,False,False
+LIRAGLUTIDE,Necrotising fasciitis,4,3.304,False,True,False,True,False,False
+LIRAGLUTIDE,Cholangiocarcinoma,4,7.21,False,True,True,True,False,False
+LIRAGLUTIDE,Hypoglycaemic coma,3,4.758,False,True,True,True,False,False
+LIRAGLUTIDE,Radius fracture,3,5.742,True,True,False,True,False,False
+LIRAGLUTIDE,Abdominoplasty,3,20.31,True,True,False,True,False,False
+LIRAGLUTIDE,Neuroendocrine tumour,3,6.626,True,True,True,True,False,False
+LIRAGLUTIDE,Hypertensive emergency,3,8.439,True,True,False,True,True,False
+LIRAGLUTIDE,Carbohydrate antigen 19-9 increased,3,15.52,False,True,False,True,False,False
+LIRAGLUTIDE,Fear of eating,3,29.05,True,True,False,True,False,False
+LIRAGLUTIDE,Ehlers-Danlos syndrome,3,11.1,True,True,False,True,True,False
+LIRAGLUTIDE,Bone fissure,3,28.71,True,True,True,True,False,False
+LIRAGLUTIDE,Acute cholecystitis necrotic,3,12.68,False,True,False,True,False,False
+LIRAGLUTIDE,Diabetic nephropathy,3,9.018,False,True,False,True,False,False
+LIRAGLUTIDE,Coma scale abnormal,3,4.277,False,True,True,True,False,False
+LIRAGLUTIDE,Thyroid cancer metastatic,3,38.43,True,True,True,True,False,False
+LIRAGLUTIDE,Dysentery,3,5.877,False,True,False,True,False,False
+LIRAGLUTIDE,Prostatic operation,3,5.796,True,True,False,True,False,False
+LIRAGLUTIDE,Diabetic complication,3,9.952,False,True,False,True,False,False
+LIRAGLUTIDE,Binge eating,3,7.199,True,True,False,True,True,False
+LIRAGLUTIDE,Diabetic foot,3,5.046,False,True,False,True,False,False
+LIRAGLUTIDE,Ligament injury,3,11.84,True,True,False,True,False,False
+LIRAGLUTIDE,Acquired mixed hyperlipidaemia,3,146.9,True,True,True,True,True,True
+LIRAGLUTIDE,Blood cholesterol decreased,3,5.36,False,True,False,True,False,False
+LIRAGLUTIDE,Cartilage injury,3,5.303,True,True,False,True,False,False
+LIRAGLUTIDE,Essential hypertension,3,4.095,False,True,False,True,True,False
+LIRAGLUTIDE,Benign breast neoplasm,3,17.11,True,True,False,True,False,False
+LIRAGLUTIDE,Intestinal dilatation,3,7.117,True,False,False,True,False,False
+LIRAGLUTIDE,Glycosylated haemoglobin decreased,3,4.566,False,True,False,True,True,False
+LIRAGLUTIDE,Thyroidectomy,3,4.937,True,True,False,True,False,False
+LIRAGLUTIDE,Diabetic eye disease,3,39.65,True,True,False,True,False,False
+LIRAGLUTIDE,Gastroenteritis norovirus,3,10.11,True,True,False,True,False,False
+LIRAGLUTIDE,Gallbladder rupture,3,9.608,True,True,False,True,False,False
+LIRAGLUTIDE,Eye infarction,3,44.61,True,True,False,True,False,False
+LIRAGLUTIDE,Glycosylated haemoglobin abnormal,3,4.248,False,True,False,True,False,False
+LIRAGLUTIDE,Ischaemic hepatitis,3,6.978,True,True,True,True,False,False
+LIRAGLUTIDE,Gastric dilatation,3,6.9,True,False,False,True,False,False
+LIRAGLUTIDE,Breast operation,3,9.758,True,True,False,True,False,False
+LIRAGLUTIDE,Oedematous pancreatitis,3,15.91,False,True,True,True,False,False
+LIRAGLUTIDE,Bipolar I disorder,3,7.501,True,True,True,True,False,False
+LIRAGLUTIDE,Renal colic,3,5.891,False,True,True,True,False,False
+LIRAGLUTIDE,Haemorrhoid operation,3,24.98,True,True,False,True,False,False
+LIRAGLUTIDE,Infective myositis,3,55.51,True,True,True,True,False,False
+LIRAGLUTIDE,Umbilical hernia repair,3,41.63,True,True,False,True,False,False
+LIRAGLUTIDE,Haemoconcentration,3,108.6,False,True,True,True,False,False
+LIXISENATIDE,Blood glucose increased,152,17.15,True,True,True,True,True,True
+LIXISENATIDE,Visual impairment,63,6.276,True,True,False,True,True,False
+LIXISENATIDE,Blood glucose decreased,29,12.36,True,True,True,True,True,True
+LIXISENATIDE,Hypoacusis,28,7.3,True,True,True,True,True,True
+LIXISENATIDE,Glycosylated haemoglobin increased,26,13.44,False,True,True,True,True,False
+LIXISENATIDE,Diabetes mellitus inadequate control,19,18.06,False,True,True,True,True,False
+LIXISENATIDE,Blood glucose abnormal,18,15.23,True,True,True,True,True,True
+LIXISENATIDE,Hypoglycaemia,17,6.23,False,True,True,True,True,False
+LIXISENATIDE,Blood glucose fluctuation,14,24.85,True,True,False,True,True,False
+LIXISENATIDE,Dementia,9,3.717,False,True,False,True,True,False
+LIXISENATIDE,Hyperglycaemia,7,3.182,False,True,True,True,False,False
+LIXISENATIDE,Impaired gastric emptying,6,2.582,True,False,False,True,False,False
+LIXISENATIDE,Glycosylated haemoglobin decreased,5,31.36,False,True,False,True,True,False
+LIXISENATIDE,Foot fracture,5,4.002,True,True,False,True,True,False
+LIXISENATIDE,Dementia Alzheimer's type,5,7.452,False,True,False,True,True,False
+LIXISENATIDE,Multiple use of single-use product,3,5.595,True,True,False,True,True,False
+LIXISENATIDE,Intraocular pressure increased,3,4.322,True,True,False,True,True,False
+LIXISENATIDE,Glycosylated haemoglobin abnormal,3,17.42,False,True,False,True,True,False
+LIXISENATIDE,Motor dysfunction,3,4.165,False,True,False,True,False,False
+SEMAGLUTIDE,Nausea,11102,4.852,True,True,True,True,True,True
+SEMAGLUTIDE,Vomiting,7689,5.361,True,True,True,True,True,True
+SEMAGLUTIDE,Diarrhoea,6030,2.574,True,True,True,True,True,True
+SEMAGLUTIDE,Constipation,5206,6.508,True,True,True,True,True,True
+SEMAGLUTIDE,Decreased appetite,4556,5.609,True,True,True,True,True,True
+SEMAGLUTIDE,Impaired gastric emptying,4426,91.89,True,True,True,True,True,True
+SEMAGLUTIDE,Weight decreased,3772,4.123,True,True,True,True,True,True
+SEMAGLUTIDE,Weight increased,3719,4.894,True,True,True,True,True,True
+SEMAGLUTIDE,Abdominal pain upper,3128,4.615,True,True,True,True,True,True
+SEMAGLUTIDE,Headache,2603,1.263,True,True,False,True,True,False
+SEMAGLUTIDE,Abdominal pain,2444,3.179,True,True,True,True,True,True
+SEMAGLUTIDE,Dizziness,2428,1.525,False,True,True,True,True,False
+SEMAGLUTIDE,Dehydration,2141,5.859,True,True,True,True,True,True
+SEMAGLUTIDE,Blood glucose increased,1888,4.197,False,True,True,True,True,False
+SEMAGLUTIDE,Dyspepsia,1847,5.791,True,True,True,True,True,True
+SEMAGLUTIDE,Malaise,1720,1.335,False,True,False,True,True,False
+SEMAGLUTIDE,Asthenia,1668,1.329,True,True,True,True,True,True
+SEMAGLUTIDE,Hunger,1636,26.4,True,True,True,True,True,True
+SEMAGLUTIDE,Abdominal distension,1607,4.41,True,True,True,True,True,True
+SEMAGLUTIDE,Visual impairment,1508,3.096,True,True,True,True,True,True
+SEMAGLUTIDE,Increased appetite,1469,20.45,True,True,True,True,True,True
+SEMAGLUTIDE,Emotional distress,1465,8.028,True,True,True,True,True,True
+SEMAGLUTIDE,Anxiety,1454,1.743,True,True,True,True,True,True
+SEMAGLUTIDE,Intestinal obstruction,1418,10.16,True,True,True,True,True,True
+SEMAGLUTIDE,Abdominal discomfort,1401,2.261,False,True,True,True,True,False
+SEMAGLUTIDE,Depression,1354,2.443,True,True,True,True,True,True
+SEMAGLUTIDE,Gastrointestinal disorder,1233,2.683,True,True,True,True,True,True
+SEMAGLUTIDE,Pancreatitis,1170,8.51,True,True,True,True,True,True
+SEMAGLUTIDE,Optic ischaemic neuropathy,1125,121.3,True,True,True,True,True,True
+SEMAGLUTIDE,Vision blurred,1095,2.352,True,True,True,True,True,True
+SEMAGLUTIDE,Eructation,1093,12.99,True,True,True,True,True,True
+SEMAGLUTIDE,Gastrooesophageal reflux disease,955,3.55,True,True,True,True,True,True
+SEMAGLUTIDE,Flatulence,927,4.856,True,True,True,True,True,True
+SEMAGLUTIDE,Glycosylated haemoglobin increased,884,10.53,False,True,True,True,True,False
+SEMAGLUTIDE,Feeling abnormal,882,1.406,False,True,False,True,True,False
+SEMAGLUTIDE,Blood glucose decreased,864,8.228,True,True,True,True,True,True
+SEMAGLUTIDE,Food craving,829,35.51,True,True,True,True,True,True
+SEMAGLUTIDE,Alopecia,811,1.385,False,True,False,True,True,False
+SEMAGLUTIDE,Ileus,807,23.63,True,True,True,True,True,True
+SEMAGLUTIDE,Cholelithiasis,765,8.665,True,True,True,True,True,True
+SEMAGLUTIDE,Suicidal ideation,692,2.627,True,True,True,True,True,True
+SEMAGLUTIDE,Muscle spasms,673,1.163,True,True,True,True,True,True
+SEMAGLUTIDE,Injection site discharge,624,11.66,True,True,True,True,True,True
+SEMAGLUTIDE,Palpitations,558,1.454,False,True,True,True,True,False
+SEMAGLUTIDE,Surgery,549,1.95,True,True,True,True,True,True
+SEMAGLUTIDE,Feeding disorder,528,4.935,True,True,True,True,True,True
+SEMAGLUTIDE,Gastrointestinal hypomotility,528,63.08,True,True,True,True,True,True
+SEMAGLUTIDE,Cyclic vomiting syndrome,488,427.9,True,True,True,True,True,True
+SEMAGLUTIDE,Loss of consciousness,486,1.297,False,True,True,True,True,False
+SEMAGLUTIDE,Hypoglycaemia,469,3.63,False,True,True,True,True,False
+SEMAGLUTIDE,Injection site haemorrhage,465,1.44,True,True,False,True,True,False
+SEMAGLUTIDE,Hyperhidrosis,461,1.276,False,True,True,True,True,False
+SEMAGLUTIDE,Diabetes mellitus inadequate control,425,9.123,False,True,True,True,True,False
+SEMAGLUTIDE,Blindness,416,2.805,False,True,True,True,True,False
+SEMAGLUTIDE,Dry mouth,399,1.417,False,True,False,True,True,False
+SEMAGLUTIDE,Depressed mood,398,2.053,True,True,True,True,False,False
+SEMAGLUTIDE,Appetite disorder,397,15.57,True,True,True,True,True,True
+SEMAGLUTIDE,Cataract,394,1.622,False,True,False,True,True,False
+SEMAGLUTIDE,Disability,390,6.386,True,True,True,True,True,True
+SEMAGLUTIDE,Cholecystitis,389,11.54,True,True,True,True,True,True
+SEMAGLUTIDE,Injection site bruising,374,1.155,True,True,False,True,False,False
+SEMAGLUTIDE,Taste disorder,368,2.524,True,True,False,True,True,False
+SEMAGLUTIDE,Syncope,366,1.244,False,True,True,True,True,False
+SEMAGLUTIDE,Pancreatitis acute,356,4.666,False,True,True,True,True,False
+SEMAGLUTIDE,Retching,324,4.655,True,True,True,True,True,True
+SEMAGLUTIDE,Hypoacusis,323,1.715,False,True,True,True,True,False
+SEMAGLUTIDE,Sensitive skin,316,7.457,True,True,True,True,True,True
+SEMAGLUTIDE,Corrective lens user,304,110,True,True,False,True,True,False
+SEMAGLUTIDE,Abnormal loss of weight,299,16.97,True,True,True,True,True,True
+SEMAGLUTIDE,Diabetic ketoacidosis,292,4.209,False,True,True,True,True,False
+SEMAGLUTIDE,Counterfeit product administered,287,33.26,True,True,True,True,True,True
+SEMAGLUTIDE,Dysgeusia,286,1.55,False,True,False,True,True,False
+SEMAGLUTIDE,Nervousness,286,2.605,True,True,False,True,True,False
+SEMAGLUTIDE,Lethargy,284,1.727,True,True,False,True,True,False
+SEMAGLUTIDE,Muscle atrophy,283,5.579,True,True,True,True,True,True
+SEMAGLUTIDE,Nephrolithiasis,282,1.503,False,True,True,True,True,False
+SEMAGLUTIDE,Allodynia,281,55.3,True,True,True,True,True,True
+SEMAGLUTIDE,Burning sensation,278,1.328,True,True,True,True,True,True
+SEMAGLUTIDE,Malnutrition,278,6.894,True,True,True,True,True,True
+SEMAGLUTIDE,Cholecystectomy,263,7.187,True,True,True,True,True,True
+SEMAGLUTIDE,Suspected counterfeit product,244,14.21,True,True,True,True,True,True
+SEMAGLUTIDE,Colitis,242,1.396,True,True,True,True,True,True
+SEMAGLUTIDE,Cataract operation,236,14.52,True,True,True,True,True,True
+SEMAGLUTIDE,Diverticulitis,236,2.412,True,True,True,True,True,True
+SEMAGLUTIDE,Pancreatic carcinoma,231,4.107,True,True,True,True,True,True
+SEMAGLUTIDE,Vertigo,230,1.256,False,True,True,True,True,False
+SEMAGLUTIDE,Lactic acidosis,227,1.581,False,True,True,True,False,False
+SEMAGLUTIDE,Hypophagia,226,2.425,False,True,True,True,True,False
+SEMAGLUTIDE,Panic attack,224,2.033,True,True,True,True,True,True
+SEMAGLUTIDE,Gastritis,221,2.835,True,True,True,True,True,True
+SEMAGLUTIDE,Weight fluctuation,217,4.341,True,True,False,True,True,False
+SEMAGLUTIDE,Small intestinal obstruction,208,4.974,True,True,True,True,True,True
+SEMAGLUTIDE,Pain of skin,207,2.701,False,True,True,True,True,False
+SEMAGLUTIDE,Knee arthroplasty,200,1.927,True,True,False,True,True,False
+SEMAGLUTIDE,Gallbladder disorder,195,4.7,True,True,True,True,True,True
+SEMAGLUTIDE,Renal disorder,190,1.265,False,True,False,True,True,False
+SEMAGLUTIDE,Gastrointestinal sounds abnormal,189,8.85,True,True,True,True,True,True
+SEMAGLUTIDE,Blindness unilateral,187,4.163,True,True,True,True,True,True
+SEMAGLUTIDE,Prescription drug used without a prescription,181,4.873,True,True,True,True,True,True
+SEMAGLUTIDE,Bowel movement irregularity,176,5.023,True,True,True,True,True,True
+SEMAGLUTIDE,Injection site vesicles,174,6.308,True,True,False,True,True,False
+SEMAGLUTIDE,Biliary colic,174,16.04,True,True,True,True,True,True
+SEMAGLUTIDE,Gastrointestinal pain,173,4.003,True,True,True,True,True,True
+SEMAGLUTIDE,Eating disorder,173,2.603,False,True,False,True,True,False
+SEMAGLUTIDE,Hiccups,172,6.298,True,True,True,True,True,True
+SEMAGLUTIDE,Gallbladder injury,170,169.9,True,True,True,True,True,True
+SEMAGLUTIDE,Blood glucose fluctuation,169,6.539,False,True,True,True,True,False
+SEMAGLUTIDE,Blood glucose abnormal,163,2.861,False,True,True,True,True,False
+SEMAGLUTIDE,Gastroenteritis viral,162,2.136,True,True,True,True,True,True
+SEMAGLUTIDE,Hyperphagia,160,11.35,True,True,True,True,True,True
+SEMAGLUTIDE,Thirst,157,2.63,False,True,True,True,True,False
+SEMAGLUTIDE,Glycosylated haemoglobin decreased,155,27.06,True,True,True,True,True,True
+SEMAGLUTIDE,Haematemesis,155,2.361,True,True,True,True,True,True
+SEMAGLUTIDE,Injection site indentation,153,10.8,True,True,False,True,True,False
+SEMAGLUTIDE,Euglycaemic diabetic ketoacidosis,153,5.649,False,True,True,True,True,False
+SEMAGLUTIDE,Eye disorder,148,1.231,False,True,False,True,False,False
+SEMAGLUTIDE,Spinal operation,147,1.924,True,True,False,True,True,False
+SEMAGLUTIDE,Presyncope,144,1.733,False,True,True,True,True,False
+SEMAGLUTIDE,Breast cancer,142,1.286,False,True,True,True,True,False
+SEMAGLUTIDE,Colitis ischaemic,140,6.762,True,True,True,True,True,True
+SEMAGLUTIDE,Abortion spontaneous,140,1.334,True,True,True,True,True,True
+SEMAGLUTIDE,Neuralgia,138,1.434,True,True,True,True,True,True
+SEMAGLUTIDE,Ageusia,132,1.667,True,True,True,True,True,True
+SEMAGLUTIDE,Fear of injection,131,3.145,True,True,False,True,True,False
+SEMAGLUTIDE,Hepatic steatosis,129,1.972,False,True,True,True,True,False
+SEMAGLUTIDE,Faeces discoloured,128,2.046,True,True,True,True,True,True
+SEMAGLUTIDE,Irritable bowel syndrome,127,1.383,True,True,False,True,True,False
+SEMAGLUTIDE,Blood potassium decreased,125,1.313,False,True,True,True,True,False
+SEMAGLUTIDE,Thyroid mass,125,7.179,True,True,True,True,True,True
+SEMAGLUTIDE,Mood altered,124,1.44,True,True,True,True,False,False
+SEMAGLUTIDE,Food aversion,123,15.94,True,True,True,True,True,True
+SEMAGLUTIDE,Gastroenteritis,121,2.446,False,True,True,True,True,False
+SEMAGLUTIDE,Feeling cold,121,1.364,True,True,False,True,True,False
+SEMAGLUTIDE,Knee operation,119,2.274,True,True,False,True,True,False
+SEMAGLUTIDE,Vomiting projectile,118,10.25,True,True,True,True,True,True
+SEMAGLUTIDE,Appendicitis,118,3.114,True,True,True,True,True,True
+SEMAGLUTIDE,Sleep apnoea syndrome,116,2.141,True,True,False,True,True,False
+SEMAGLUTIDE,Impaired work ability,116,2.286,False,True,False,True,True,False
+SEMAGLUTIDE,Hyperaesthesia,114,6.118,True,True,True,True,True,True
+SEMAGLUTIDE,Cold sweat,109,2.143,True,True,True,True,True,True
+SEMAGLUTIDE,Dysaesthesia,109,11.35,True,True,True,True,True,True
+SEMAGLUTIDE,Lipase increased,107,4.885,True,True,True,True,True,True
+SEMAGLUTIDE,Sunburn,105,5.999,True,True,True,True,True,True
+SEMAGLUTIDE,Joint injury,105,1.349,True,True,False,True,False,False
+SEMAGLUTIDE,Pancreatitis necrotising,102,8.829,True,True,True,True,True,True
+SEMAGLUTIDE,Renal pain,101,2.826,False,True,True,True,True,False
+SEMAGLUTIDE,Aspiration,100,2.492,True,True,True,True,True,True
+SEMAGLUTIDE,Feeling jittery,100,2.203,True,True,False,True,True,False
+SEMAGLUTIDE,Chromaturia,99,1.56,False,True,True,True,True,False
+SEMAGLUTIDE,Ketoacidosis,97,4.719,False,True,True,True,True,False
+SEMAGLUTIDE,Diabetic retinopathy,96,11.04,True,True,True,True,True,True
+SEMAGLUTIDE,Vitreous floaters,93,2.231,True,True,True,True,True,True
+SEMAGLUTIDE,Glomerular filtration rate decreased,91,1.407,False,True,True,True,True,False
+SEMAGLUTIDE,Near death experience,91,4.273,True,True,True,True,True,True
+SEMAGLUTIDE,Gastric hypomotility,89,65.23,True,True,True,True,True,True
+SEMAGLUTIDE,Thyroid cancer,88,4.38,True,True,True,True,True,True
+SEMAGLUTIDE,Haemorrhoids,88,1.441,True,True,True,True,True,True
+SEMAGLUTIDE,Early satiety,86,15.51,True,True,True,True,True,True
+SEMAGLUTIDE,Angina pectoris,86,1.336,False,True,True,True,False,False
+SEMAGLUTIDE,Obstructive pancreatitis,86,17.43,True,True,True,True,True,True
+SEMAGLUTIDE,Anal incontinence,86,1.715,False,True,False,True,True,False
+SEMAGLUTIDE,Pancreatic disorder,85,4.483,True,True,True,True,True,True
+SEMAGLUTIDE,Retinal detachment,85,2.671,True,True,True,True,True,True
+SEMAGLUTIDE,Optic neuritis,84,3.547,True,True,True,True,True,True
+SEMAGLUTIDE,Cardiac operation,83,2.43,False,True,False,True,True,False
+SEMAGLUTIDE,Bedridden,81,2.014,False,True,False,True,True,False
+SEMAGLUTIDE,Jaundice,80,1.324,False,True,True,True,True,False
+SEMAGLUTIDE,Thyroid disorder,79,1.402,True,True,False,True,True,False
+SEMAGLUTIDE,Hyperthyroidism,79,1.371,False,True,True,True,True,False
+SEMAGLUTIDE,Eye haemorrhage,79,2.184,True,True,True,True,True,True
+SEMAGLUTIDE,Cholecystitis acute,78,5.231,True,True,True,True,True,True
+SEMAGLUTIDE,Parosmia,77,3.153,False,True,True,True,True,False
+SEMAGLUTIDE,Glucose tolerance impaired,76,3.33,True,True,False,True,True,False
+SEMAGLUTIDE,Hiatus hernia,75,2.251,True,True,True,True,True,True
+SEMAGLUTIDE,Food poisoning,75,2.89,True,True,True,True,True,True
+SEMAGLUTIDE,Macular degeneration,74,1.632,False,True,False,True,True,False
+SEMAGLUTIDE,Apathy,74,1.538,False,True,True,True,True,False
+SEMAGLUTIDE,Faecaloma,72,3.475,False,True,True,True,True,False
+SEMAGLUTIDE,Sluggishness,69,2.141,True,True,False,True,True,False
+SEMAGLUTIDE,Glycosylated haemoglobin abnormal,69,9.104,False,True,True,True,True,False
+SEMAGLUTIDE,Colonoscopy,69,8.688,True,True,True,True,True,True
+SEMAGLUTIDE,Bile duct stone,69,7.222,True,True,True,True,True,True
+SEMAGLUTIDE,Multiple use of single-use product,68,2.653,True,True,False,True,True,False
+SEMAGLUTIDE,Bipolar disorder,68,2.68,True,True,True,True,True,True
+SEMAGLUTIDE,Intestinal ischaemia,68,3.886,True,True,True,True,True,True
+SEMAGLUTIDE,Infrequent bowel movements,66,7.947,True,True,False,True,True,False
+SEMAGLUTIDE,Eye operation,65,2.512,True,True,False,True,True,False
+SEMAGLUTIDE,Papillary thyroid cancer,65,11.51,True,True,True,True,True,True
+SEMAGLUTIDE,Medical procedure,62,4.857,True,True,False,True,True,False
+SEMAGLUTIDE,Regurgitation,62,5.291,True,True,True,True,True,True
+SEMAGLUTIDE,Retinopathy,60,6.261,True,True,True,True,True,True
+SEMAGLUTIDE,Skin laxity,60,20.77,True,True,True,True,True,True
+SEMAGLUTIDE,Rotator cuff syndrome,60,1.631,False,True,True,True,True,False
+SEMAGLUTIDE,Hysterectomy,59,1.751,True,True,False,True,True,False
+SEMAGLUTIDE,Food intolerance,57,3.863,True,True,True,True,True,True
+SEMAGLUTIDE,Lack of satiety,57,49.07,True,True,True,True,True,True
+SEMAGLUTIDE,Faeces hard,57,3.112,True,True,True,True,True,True
+SEMAGLUTIDE,Blindness transient,56,2.425,True,True,True,True,True,True
+SEMAGLUTIDE,Flank pain,56,1.791,False,True,True,True,False,False
+SEMAGLUTIDE,Medullary thyroid cancer,56,50.09,True,True,True,True,True,True
+SEMAGLUTIDE,Post-traumatic stress disorder,56,2.117,True,True,False,True,True,False
+SEMAGLUTIDE,Visual field defect,55,3.31,True,True,True,True,False,False
+SEMAGLUTIDE,Gastrointestinal motility disorder,54,2.469,True,True,True,True,True,True
+SEMAGLUTIDE,Oesophagitis,53,1.545,False,True,True,True,True,False
+SEMAGLUTIDE,Ileus paralytic,53,3.581,True,True,True,True,True,True
+SEMAGLUTIDE,Shoulder operation,53,2.217,True,True,False,True,True,False
+SEMAGLUTIDE,Abnormal faeces,53,1.637,True,True,True,True,True,True
+SEMAGLUTIDE,Cholangitis,52,1.873,True,True,True,True,False,False
+SEMAGLUTIDE,Papilloedema,52,3.829,True,True,True,True,True,True
+SEMAGLUTIDE,Neck mass,51,5.496,True,True,True,True,True,True
+SEMAGLUTIDE,Menstrual disorder,51,2.078,True,True,True,True,True,True
+SEMAGLUTIDE,Diarrhoea haemorrhagic,50,1.638,True,True,True,True,True,True
+SEMAGLUTIDE,Hip surgery,49,1.656,True,True,False,True,True,False
+SEMAGLUTIDE,Supraventricular tachycardia,49,1.8,False,True,True,True,True,False
+SEMAGLUTIDE,Ventricular extrasystoles,49,1.806,False,True,True,True,True,False
+SEMAGLUTIDE,Fluid intake reduced,49,2.43,False,True,True,True,True,False
+SEMAGLUTIDE,Postmenopausal haemorrhage,49,4.553,True,True,True,True,True,True
+SEMAGLUTIDE,Skin pressure mark,48,38.89,True,True,False,True,True,False
+SEMAGLUTIDE,Metabolic surgery,48,7.633,True,True,True,True,True,True
+SEMAGLUTIDE,Retinal haemorrhage,46,2.188,True,True,True,True,True,True
+SEMAGLUTIDE,Polycystic ovarian syndrome,46,9.427,True,True,True,True,True,True
+SEMAGLUTIDE,Overweight,46,2.342,False,True,False,True,True,False
+SEMAGLUTIDE,Nerve injury,46,1.428,False,True,False,True,True,False
+SEMAGLUTIDE,Depression suicidal,45,4.452,True,True,True,True,True,True
+SEMAGLUTIDE,Hernia repair,45,5.216,True,True,False,True,True,False
+SEMAGLUTIDE,Gallbladder operation,44,2.831,True,True,True,True,True,True
+SEMAGLUTIDE,Panic reaction,44,2.176,True,True,True,True,True,True
+SEMAGLUTIDE,Polyp,43,1.926,True,True,False,True,True,False
+SEMAGLUTIDE,Walking aid user,43,1.659,False,True,False,True,True,False
+SEMAGLUTIDE,Diverticulum intestinal,42,2.645,True,True,True,True,True,True
+SEMAGLUTIDE,Major depression,42,1.587,True,True,True,True,True,True
+SEMAGLUTIDE,Limb operation,42,1.703,False,True,False,True,True,False
+SEMAGLUTIDE,Diabetic neuropathy,42,4.388,False,True,True,True,True,False
+SEMAGLUTIDE,Menstruation delayed,41,1.474,True,True,True,True,False,False
+SEMAGLUTIDE,Self-injurious ideation,41,3.048,True,True,True,True,True,True
+SEMAGLUTIDE,Depressive symptom,40,2.679,True,True,True,True,False,False
+SEMAGLUTIDE,Hypoglycaemic unconsciousness,40,16.49,True,True,True,True,True,True
+SEMAGLUTIDE,Foot operation,40,1.781,True,True,False,True,True,False
+SEMAGLUTIDE,Pancreatic carcinoma metastatic,40,6.902,True,True,True,True,True,True
+SEMAGLUTIDE,Macular oedema,40,2.17,True,True,True,True,False,False
+SEMAGLUTIDE,Pancreatic enzymes increased,39,7.48,True,True,True,True,True,True
+SEMAGLUTIDE,Spinal fusion surgery,38,2.078,True,True,False,True,True,False
+SEMAGLUTIDE,Amylase increased,38,2.667,False,True,True,True,True,False
+SEMAGLUTIDE,Stent placement,38,1.878,False,True,False,True,True,False
+SEMAGLUTIDE,Pancreatic failure,38,2.532,True,True,True,True,False,False
+SEMAGLUTIDE,Cholecystitis infective,38,3.819,True,True,True,True,True,True
+SEMAGLUTIDE,Breath odour,37,5.673,True,True,False,True,True,False
+SEMAGLUTIDE,Volvulus,37,3.598,True,True,True,True,True,True
+SEMAGLUTIDE,Meniscus injury,37,1.727,True,True,False,True,True,False
+SEMAGLUTIDE,Hypovolaemia,37,2.112,False,True,True,True,True,False
+SEMAGLUTIDE,Pancreatic cyst,37,4.908,True,True,True,True,True,True
+SEMAGLUTIDE,Acute cholecystitis necrotic,36,15.11,False,True,True,True,True,False
+SEMAGLUTIDE,Gastrointestinal necrosis,36,4.59,True,True,True,True,True,True
+SEMAGLUTIDE,Photopsia,36,1.874,False,True,True,True,False,False
+SEMAGLUTIDE,Needle track marks,36,19.36,True,True,False,True,True,False
+SEMAGLUTIDE,Thirst decreased,35,13.85,True,True,True,True,True,True
+SEMAGLUTIDE,Ketosis,35,5.696,False,True,True,True,True,False
+SEMAGLUTIDE,Urine odour abnormal,35,2.09,False,True,True,True,True,False
+SEMAGLUTIDE,Starvation,35,7.483,False,True,True,True,True,False
+SEMAGLUTIDE,Cardiac ablation,35,4.8,True,True,True,True,True,True
+SEMAGLUTIDE,Gastric bypass,35,5.527,True,True,True,True,True,True
+SEMAGLUTIDE,Energy increased,34,2.223,True,True,True,True,False,False
+SEMAGLUTIDE,Starvation ketoacidosis,34,21.48,False,True,True,True,True,False
+SEMAGLUTIDE,Injection site streaking,34,65.03,True,True,False,True,True,False
+SEMAGLUTIDE,Discouragement,33,1.82,True,True,False,True,False,False
+SEMAGLUTIDE,Skin wrinkling,33,3.191,True,True,False,True,True,False
+SEMAGLUTIDE,Adenocarcinoma pancreas,33,14.56,True,True,True,True,True,True
+SEMAGLUTIDE,Pancreatitis chronic,33,4.352,False,True,True,True,True,False
+SEMAGLUTIDE,Hearing aid user,32,12.81,True,True,False,True,True,False
+SEMAGLUTIDE,Binge eating,31,6.69,True,True,True,True,True,True
+SEMAGLUTIDE,Autoimmune thyroiditis,31,1.991,True,True,False,True,True,False
+SEMAGLUTIDE,Skin sensitisation,31,11.86,True,True,True,True,True,True
+SEMAGLUTIDE,Dyschezia,31,1.633,True,True,True,True,True,True
+SEMAGLUTIDE,Shoulder arthroplasty,31,2.138,True,True,False,True,True,False
+SEMAGLUTIDE,Polymenorrhoea,31,2.18,True,True,True,True,False,False
+SEMAGLUTIDE,Appendicitis perforated,31,3.442,True,True,True,True,False,False
+SEMAGLUTIDE,Large intestinal obstruction,31,3.334,True,True,True,True,True,True
+SEMAGLUTIDE,Substance use,30,2.837,True,True,True,True,False,False
+SEMAGLUTIDE,Hormone level abnormal,30,1.68,True,True,True,True,False,False
+SEMAGLUTIDE,Emergency care,30,1.555,True,True,True,True,False,False
+SEMAGLUTIDE,Vitreous detachment,30,3.803,True,True,True,True,True,True
+SEMAGLUTIDE,Functional gastrointestinal disorder,30,2.743,False,True,False,True,True,False
+SEMAGLUTIDE,Discoloured vomit,30,5.392,True,True,True,True,True,True
+SEMAGLUTIDE,Insulin resistance,29,3.76,False,True,True,True,True,False
+SEMAGLUTIDE,Off label use of device,29,4.066,True,True,False,True,True,False
+SEMAGLUTIDE,Biliary obstruction,28,2.359,True,True,True,True,True,True
+SEMAGLUTIDE,Sleep deficit,28,1.671,False,True,False,True,True,False
+SEMAGLUTIDE,Living in residential institution,28,2.868,True,True,False,True,True,False
+SEMAGLUTIDE,Appendicectomy,28,2.134,True,True,True,True,True,True
+SEMAGLUTIDE,Gastrointestinal injury,28,4.472,True,True,False,True,True,False
+SEMAGLUTIDE,Cholecystitis chronic,28,11.47,True,True,True,True,True,True
+SEMAGLUTIDE,Endometriosis,27,1.693,True,True,True,True,True,True
+SEMAGLUTIDE,Metabolic dysfunction-associated steatohepatitis,26,7.85,False,True,True,True,True,False
+SEMAGLUTIDE,Retinal vein occlusion,26,2.5,True,True,True,True,True,True
+SEMAGLUTIDE,Wheelchair user,26,1.724,True,True,False,True,True,False
+SEMAGLUTIDE,Goitre,26,2.579,True,True,True,True,True,True
+SEMAGLUTIDE,Oesophageal pain,26,2.33,True,True,True,True,True,True
+SEMAGLUTIDE,Craniocerebral injury,26,2.006,False,True,False,True,True,False
+SEMAGLUTIDE,Vitreous haemorrhage,25,2.897,True,True,True,True,True,True
+SEMAGLUTIDE,Skin odour abnormal,25,2.178,False,True,True,True,True,False
+SEMAGLUTIDE,Coronary arterial stent insertion,25,2.226,False,True,False,True,True,False
+SEMAGLUTIDE,Prolonged expiration,25,27.76,True,True,True,True,False,False
+SEMAGLUTIDE,Menopause,25,2.351,True,True,False,True,True,False
+SEMAGLUTIDE,Intussusception,25,6.544,True,True,True,True,True,True
+SEMAGLUTIDE,Heart sounds,25,101.2,True,True,True,True,False,False
+SEMAGLUTIDE,Epigastric discomfort,24,2.039,False,True,False,True,True,False
+SEMAGLUTIDE,Coronary artery bypass,24,2.251,False,True,False,True,True,False
+SEMAGLUTIDE,Optic neuropathy,24,3.076,True,True,True,True,False,False
+SEMAGLUTIDE,Obstruction gastric,24,4.917,True,True,True,True,True,True
+SEMAGLUTIDE,Renal stone removal,24,11.24,True,True,False,True,True,False
+SEMAGLUTIDE,Motion sickness,23,3.495,True,True,False,True,True,False
+SEMAGLUTIDE,Body mass index increased,23,3.752,False,True,False,True,True,False
+SEMAGLUTIDE,Ocular stroke,23,13.65,True,True,True,True,True,True
+SEMAGLUTIDE,Diabetic ketosis,23,8.945,False,True,True,True,False,False
+SEMAGLUTIDE,Optic nerve disorder,23,5.716,True,True,True,True,True,True
+SEMAGLUTIDE,Retinal tear,22,2.366,True,True,True,True,False,False
+SEMAGLUTIDE,Optic atrophy,22,4.645,True,True,True,True,True,True
+SEMAGLUTIDE,Gallbladder enlargement,22,4.885,True,True,True,True,True,True
+SEMAGLUTIDE,Acute abdomen,22,7.011,False,True,True,True,False,False
+SEMAGLUTIDE,Wernicke's encephalopathy,22,7.352,False,True,True,True,True,False
+SEMAGLUTIDE,Barrett's oesophagus,22,3.426,True,True,True,True,True,True
+SEMAGLUTIDE,Gastrointestinal obstruction,21,2.316,True,True,True,True,True,True
+SEMAGLUTIDE,Gastric dilatation,21,4.202,True,True,False,True,True,False
+SEMAGLUTIDE,Mammoplasty,21,5.647,True,True,False,True,True,False
+SEMAGLUTIDE,Rotator cuff repair,21,3.17,True,True,False,True,True,False
+SEMAGLUTIDE,Ankle operation,20,2.622,True,True,False,True,True,False
+SEMAGLUTIDE,Intrusive thoughts,20,2.203,True,True,True,True,True,True
+SEMAGLUTIDE,Hypoglycaemic coma,20,2.71,False,True,True,True,False,False
+SEMAGLUTIDE,Neuroendocrine tumour,20,3.824,True,True,True,True,True,True
+SEMAGLUTIDE,Postural orthostatic tachycardia syndrome,20,1.855,True,True,False,True,True,False
+SEMAGLUTIDE,Retinal artery occlusion,19,1.858,True,False,True,True,True,False
+SEMAGLUTIDE,Retinal disorder,19,2.616,False,True,True,True,True,False
+SEMAGLUTIDE,Thyroidectomy,19,2.669,True,True,True,True,False,False
+SEMAGLUTIDE,Optic disc oedema,19,13.48,True,True,True,True,True,True
+SEMAGLUTIDE,Fear of eating,19,18.68,True,True,False,True,True,False
+SEMAGLUTIDE,Trichorrhexis,19,2.302,True,True,False,True,True,False
+SEMAGLUTIDE,Dysentery,18,3.022,False,True,True,True,False,False
+SEMAGLUTIDE,Aortic arteriosclerosis,18,2.034,False,True,True,True,False,False
+SEMAGLUTIDE,Thyroid neoplasm,18,7.331,True,True,True,True,True,True
+SEMAGLUTIDE,Diabetic coma,18,4.589,False,True,True,True,True,False
+SEMAGLUTIDE,Sarcopenia,18,5.531,False,True,True,True,True,False
+SEMAGLUTIDE,Abdominal rigidity,18,1.806,True,True,False,True,True,False
+SEMAGLUTIDE,Oesophageal spasm,18,3.709,True,True,True,True,True,True
+SEMAGLUTIDE,Duodenitis,17,1.887,True,False,True,True,False,False
+SEMAGLUTIDE,Oligomenorrhoea,17,3.799,True,True,True,True,True,True
+SEMAGLUTIDE,Pregnancy on contraceptive,17,6.924,True,True,True,True,False,False
+SEMAGLUTIDE,Pregnancy on oral contraceptive,17,3.315,True,True,True,True,False,False
+SEMAGLUTIDE,Pancreatic mass,17,4.535,False,True,True,True,True,False
+SEMAGLUTIDE,Hyperchlorhydria,17,2.108,False,True,False,True,False,False
+SEMAGLUTIDE,Heat stroke,17,2.962,False,True,True,True,True,False
+SEMAGLUTIDE,Physical product label issue,17,2.618,True,True,False,True,True,False
+SEMAGLUTIDE,Mesenteric panniculitis,17,12.45,True,True,True,True,True,True
+SEMAGLUTIDE,Ectopic pregnancy,17,2.242,True,True,True,True,False,False
+SEMAGLUTIDE,Abdominal operation,17,2.511,True,True,False,True,True,False
+SEMAGLUTIDE,Dental implantation,16,2.486,True,True,False,True,True,False
+SEMAGLUTIDE,Diabetic metabolic decompensation,16,3.258,False,True,True,True,False,False
+SEMAGLUTIDE,Sleeve gastrectomy,16,4.809,True,True,False,True,True,False
+SEMAGLUTIDE,Blood cholesterol decreased,16,2.431,False,True,False,True,True,False
+SEMAGLUTIDE,Piloerection,16,4.172,True,True,False,True,True,False
+SEMAGLUTIDE,Metabolic dysfunction-associated liver disease,16,5.766,True,True,True,True,True,True
+SEMAGLUTIDE,Hyperlipasaemia,16,8.954,True,True,True,True,False,False
+SEMAGLUTIDE,Excessive skin,16,15.3,True,True,False,True,True,False
+SEMAGLUTIDE,Endometrial cancer,16,2.348,False,True,False,True,True,False
+SEMAGLUTIDE,Inhibitory drug interaction,15,4.893,False,True,True,True,True,False
+SEMAGLUTIDE,Biliary dilatation,15,3.453,False,True,True,True,True,False
+SEMAGLUTIDE,Gallbladder polyp,15,5.934,False,True,True,True,False,False
+SEMAGLUTIDE,High frequency ablation,15,15.41,True,True,True,True,True,True
+SEMAGLUTIDE,Prerenal failure,15,3.037,False,True,True,True,False,False
+SEMAGLUTIDE,Dyslexia,15,3.81,False,True,False,True,True,False
+SEMAGLUTIDE,Blood insulin increased,15,7.271,True,True,True,True,True,True
+SEMAGLUTIDE,Fear of death,15,1.944,False,True,False,True,True,False
+SEMAGLUTIDE,Hypovitaminosis,15,2.806,False,True,False,True,True,False
+SEMAGLUTIDE,Astigmatism,15,2.86,True,True,True,True,True,True
+SEMAGLUTIDE,Hepatitis toxic,15,2.424,False,True,True,True,True,False
+SEMAGLUTIDE,Carpal tunnel decompression,14,3.623,True,True,False,True,True,False
+SEMAGLUTIDE,Stressed eating,14,38.55,True,True,False,True,True,False
+SEMAGLUTIDE,Reflux laryngitis,14,5.805,True,True,True,True,False,False
+SEMAGLUTIDE,Intervertebral disc operation,14,2.956,True,True,False,True,True,False
+SEMAGLUTIDE,Vascular graft,14,2.215,False,True,False,True,True,False
+SEMAGLUTIDE,Macular hole,14,3.417,True,True,True,True,True,True
+SEMAGLUTIDE,Facial wasting,14,16.06,True,True,True,True,True,True
+SEMAGLUTIDE,Microsporidia infection,14,9.006,True,True,True,True,False,False
+SEMAGLUTIDE,Cellulitis gangrenous,13,31.96,False,True,True,True,False,False
+SEMAGLUTIDE,Vascular stent stenosis,13,6.531,False,True,True,True,False,False
+SEMAGLUTIDE,Steatorrhoea,13,2.22,True,True,True,True,False,False
+SEMAGLUTIDE,Hypoglycaemic seizure,13,8.604,False,True,True,True,False,False
+SEMAGLUTIDE,Steroid therapy,13,12.78,True,True,False,True,True,False
+SEMAGLUTIDE,Injection site coldness,13,2.011,True,True,False,True,False,False
+SEMAGLUTIDE,Intraductal papillary mucinous neoplasm,13,7.781,False,True,True,True,True,False
+SEMAGLUTIDE,Pancreatic neoplasm,13,3.23,False,True,True,True,False,False
+SEMAGLUTIDE,Dosing error,12,5.295,True,True,False,True,True,False
+SEMAGLUTIDE,Inappropriate schedule of product discontinuation,12,2.102,False,True,False,True,True,False
+SEMAGLUTIDE,Morning sickness,12,3.214,True,True,False,True,True,False
+SEMAGLUTIDE,Cancer surgery,12,2.96,True,True,False,True,True,False
+SEMAGLUTIDE,Optic nerve injury,12,2.79,False,True,True,True,True,False
+SEMAGLUTIDE,Aortic valve replacement,12,2.673,False,True,False,True,True,False
+SEMAGLUTIDE,Cortisol increased,12,2.581,True,True,False,True,True,False
+SEMAGLUTIDE,Abdominoplasty,12,7.245,True,True,False,True,True,False
+SEMAGLUTIDE,Eye infarction,12,17.57,True,True,True,True,False,False
+SEMAGLUTIDE,Bladder operation,12,3.105,True,True,True,True,True,True
+SEMAGLUTIDE,Benign neoplasm of thyroid gland,12,5.619,True,True,True,True,True,True
+SEMAGLUTIDE,Retinal vascular occlusion,12,4.976,False,True,True,True,True,False
+SEMAGLUTIDE,Oesophageal injury,12,8.978,True,True,False,True,True,False
+SEMAGLUTIDE,Pseudostroke,11,3.028,False,True,True,True,False,False
+SEMAGLUTIDE,Polypectomy,11,3.943,False,True,False,True,True,False
+SEMAGLUTIDE,Pancreatic enlargement,11,7.97,False,True,True,True,True,False
+SEMAGLUTIDE,Food interaction,11,2.396,False,True,True,True,False,False
+SEMAGLUTIDE,Menstrual clots,11,3.35,False,True,False,True,False,False
+SEMAGLUTIDE,Positive airway pressure therapy,11,3.365,True,True,False,True,True,False
+SEMAGLUTIDE,Vitamin B12 increased,11,2.515,True,True,False,True,True,False
+SEMAGLUTIDE,Electrolyte depletion,11,5.961,True,True,True,True,False,False
+SEMAGLUTIDE,Oesophageal rupture,11,4.616,False,True,True,True,True,False
+SEMAGLUTIDE,Physiotherapy,11,3.622,False,True,False,True,True,False
+SEMAGLUTIDE,Gallbladder rupture,11,3.004,False,True,True,True,True,False
+SEMAGLUTIDE,Skin operation,11,5.824,False,True,False,True,True,False
+SEMAGLUTIDE,Intestinal polyp,11,2.675,False,True,False,True,True,False
+SEMAGLUTIDE,Dumping syndrome,11,7.726,False,True,False,True,True,False
+SEMAGLUTIDE,Cystitis interstitial,11,2.227,False,True,True,True,False,False
+SEMAGLUTIDE,Cystocele,11,2.507,False,True,False,True,True,False
+SEMAGLUTIDE,Obsessive thoughts,11,2.946,False,True,True,True,True,False
+SEMAGLUTIDE,Adnexa uteri pain,10,4.073,False,True,True,True,True,False
+SEMAGLUTIDE,Diabetic complication,10,2.821,False,True,True,True,True,False
+SEMAGLUTIDE,Blood ketone body increased,10,3.325,False,True,True,True,False,False
+SEMAGLUTIDE,Duodenogastric reflux,10,4.952,False,True,False,True,True,False
+SEMAGLUTIDE,Ketonuria,10,5.214,False,True,True,True,True,False
+SEMAGLUTIDE,Shock hypoglycaemic,10,12.75,False,True,False,True,True,False
+SEMAGLUTIDE,Metabolic syndrome,10,2.036,False,True,False,True,True,False
+SEMAGLUTIDE,Faecal vomiting,10,5.551,False,True,True,True,True,False
+SEMAGLUTIDE,Implantable defibrillator insertion,10,3.128,False,True,False,True,True,False
+SEMAGLUTIDE,Self esteem decreased,10,2.832,False,True,False,True,False,False
+SEMAGLUTIDE,Cardioversion,10,3.073,False,True,True,True,False,False
+SEMAGLUTIDE,Endometrial thickening,10,3.424,False,True,False,True,True,False
+SEMAGLUTIDE,Cholelithotomy,10,17.21,False,True,True,True,True,False
+SEMAGLUTIDE,Body dysmorphic disorder,10,5.985,False,True,True,True,True,False
+SEMAGLUTIDE,Biliary tract disorder,10,2.432,False,True,True,True,True,False
+SEMAGLUTIDE,Oedematous pancreatitis,10,4.588,False,True,True,True,False,False
+SEMAGLUTIDE,Body mass index decreased,9,4.214,False,True,True,True,True,False
+SEMAGLUTIDE,Pancreatic atrophy,9,4.877,False,True,True,True,True,False
+SEMAGLUTIDE,Retinal vascular thrombosis,9,10.87,False,True,True,True,False,False
+SEMAGLUTIDE,Endoscopy,9,3.971,False,True,False,True,True,False
+SEMAGLUTIDE,Inadvertent injection air bubble,9,5.294,False,True,False,True,True,False
+SEMAGLUTIDE,Bile duct stenosis,9,2.286,False,True,True,True,False,False
+SEMAGLUTIDE,Follicular thyroid cancer,9,16.74,False,True,True,True,True,False
+SEMAGLUTIDE,Toe operation,9,3.113,False,True,False,True,True,False
+SEMAGLUTIDE,Pseudopapilloedema,9,8.725,False,True,True,True,True,False
+SEMAGLUTIDE,Gastric pH decreased,9,2.95,False,True,False,True,True,False
+SEMAGLUTIDE,Oesophageal achalasia,9,3.461,False,True,True,True,True,False
+SEMAGLUTIDE,Cholangitis acute,9,2.67,False,True,True,True,False,False
+SEMAGLUTIDE,Umbilical hernia repair,9,11.47,False,True,True,True,True,False
+SEMAGLUTIDE,Administration site bruise,9,4.877,False,True,False,True,True,False
+SEMAGLUTIDE,Orthopaedic procedure,9,3.277,False,True,True,True,False,False
+SEMAGLUTIDE,Pancreatic pseudocyst,9,5.077,False,True,True,True,True,False
+SEMAGLUTIDE,Blood electrolytes abnormal,9,2.978,False,True,True,True,False,False
+SEMAGLUTIDE,Carotid artery disease,8,3.183,False,True,True,True,False,False
+SEMAGLUTIDE,Mesenteric lymphadenitis,8,13.43,False,True,False,True,True,False
+SEMAGLUTIDE,Alcohol intolerance,8,3.599,False,True,False,True,True,False
+SEMAGLUTIDE,Blood calcitonin increased,8,11.97,False,True,True,True,True,False
+SEMAGLUTIDE,Foetal macrosomia,8,6.402,False,True,True,True,False,False
+SEMAGLUTIDE,Ehlers-Danlos syndrome,8,2.503,False,True,False,True,True,False
+SEMAGLUTIDE,Radiation associated pain,8,7.98,False,True,True,True,False,False
+SEMAGLUTIDE,Polycystic ovaries,8,2.415,False,True,False,True,True,False
+SEMAGLUTIDE,Pancreatic neuroendocrine tumour,8,2.781,False,True,True,True,True,False
+SEMAGLUTIDE,Bunion operation,8,5.676,False,True,False,True,True,False
+SEMAGLUTIDE,Thyroid cyst,8,4.83,False,True,True,True,True,False
+SEMAGLUTIDE,Illness anxiety disorder,8,8.218,False,True,False,True,True,False
+SEMAGLUTIDE,Drug dispensed to wrong patient,8,2.585,False,True,False,True,True,False
+SEMAGLUTIDE,Spinal laminectomy,8,2.824,False,True,False,True,True,False
+SEMAGLUTIDE,Type V hyperlipidaemia,8,3.507,False,True,True,True,True,False
+SEMAGLUTIDE,Distal intestinal obstruction syndrome,8,5.244,False,True,True,True,False,False
+SEMAGLUTIDE,Renal surgery,8,2.514,False,True,False,True,False,False
+SEMAGLUTIDE,Orthostatic hypertension,7,2.801,False,True,False,True,True,False
+SEMAGLUTIDE,Transient global amnesia,7,3.393,False,True,False,True,True,False
+SEMAGLUTIDE,Procedural vomiting,7,2.691,False,True,False,True,True,False
+SEMAGLUTIDE,Pancreatic duct dilatation,7,7.085,False,True,False,True,True,False
+SEMAGLUTIDE,Anorexia nervosa,7,6.339,False,True,True,True,False,False
+SEMAGLUTIDE,Carotid artery dissection,7,5.735,False,True,True,True,False,False
+SEMAGLUTIDE,Vagus nerve disorder,7,6.982,False,True,False,True,True,False
+SEMAGLUTIDE,Eyelid operation,7,5.475,False,True,False,True,True,False
+SEMAGLUTIDE,Biliary dyskinesia,7,13.77,False,True,False,True,True,False
+SEMAGLUTIDE,Vitamin B1 deficiency,7,3.369,False,True,True,True,True,False
+SEMAGLUTIDE,Aversion,7,5.805,False,True,False,True,True,False
+SEMAGLUTIDE,Colon cancer stage IV,7,4.632,False,True,False,True,True,False
+SEMAGLUTIDE,Postprandial hypoglycaemia,7,6.022,False,True,True,True,True,False
+SEMAGLUTIDE,Hyperferritinaemia,7,2.421,False,True,True,True,False,False
+SEMAGLUTIDE,Urge incontinence,7,2.722,False,True,True,True,True,False
+SEMAGLUTIDE,Lipoedema,7,2.604,False,True,True,True,False,False
+SEMAGLUTIDE,Sciatic nerve injury,7,2.707,False,True,False,True,True,False
+SEMAGLUTIDE,Single functional kidney,7,3.128,False,True,False,True,True,False
+SEMAGLUTIDE,Intraocular pressure test abnormal,7,2.974,False,True,False,True,False,False
+SEMAGLUTIDE,Ocular vascular disorder,7,4.38,False,True,True,True,False,False
+SEMAGLUTIDE,Keratomileusis,7,4.153,False,True,False,True,True,False
+SEMAGLUTIDE,Sudden visual loss,7,7.3,False,True,True,True,False,False
+SEMAGLUTIDE,Diabetic retinal oedema,7,4.34,False,True,True,True,True,False
+SEMAGLUTIDE,Haemangioma of liver,7,2.769,False,True,True,True,True,False
+SEMAGLUTIDE,Intraocular lens implant,7,4.226,False,True,False,True,True,False
+SEMAGLUTIDE,Pancreas infection,7,4.189,False,True,False,True,True,False
+SEMAGLUTIDE,Complicated appendicitis,7,9.636,False,True,True,True,True,False
+SEMAGLUTIDE,Carbohydrate antigen 19-9 increased,7,3.069,False,True,True,True,False,False
+SEMAGLUTIDE,Diabetic eye disease,7,8.166,False,True,False,True,True,False
+SEMAGLUTIDE,Central vision loss,7,4.588,False,True,True,True,True,False
+SEMAGLUTIDE,Nutritional condition abnormal,7,2.509,False,True,True,True,False,False
+SEMAGLUTIDE,Tissue injury,7,2.676,False,True,False,True,True,False
+SEMAGLUTIDE,Gastrointestinal bacterial overgrowth,6,2.614,False,True,False,True,False,False
+SEMAGLUTIDE,Parathyroid disorder,6,2.614,False,True,False,True,True,False
+SEMAGLUTIDE,Cardiac monitoring,6,15.88,False,True,False,True,True,False
+SEMAGLUTIDE,Cortisol abnormal,6,3.622,False,True,False,True,True,False
+SEMAGLUTIDE,Joint injection,6,9.832,False,True,False,True,True,False
+SEMAGLUTIDE,Cholelithiasis obstructive,6,7.791,False,True,True,True,True,False
+SEMAGLUTIDE,Mycobacterium ulcerans infection,6,25.81,False,True,True,True,False,False
+SEMAGLUTIDE,Hemiplegic migraine,6,2.95,False,True,True,True,False,False
+SEMAGLUTIDE,Autoimmune pancreatitis,6,2.63,False,True,True,True,False,False
+SEMAGLUTIDE,Cardiac device implantation,6,6.257,False,True,False,True,True,False
+SEMAGLUTIDE,Colon injury,6,2.971,False,True,False,True,True,False
+SEMAGLUTIDE,Prostate cancer stage IV,6,4.257,False,True,True,True,False,False
+SEMAGLUTIDE,Uterine dilation and curettage,6,3.152,False,True,True,True,True,False
+SEMAGLUTIDE,Concomitant drug effect decreased,6,11.16,False,True,True,True,True,False
+SEMAGLUTIDE,Heart valve operation,6,4.089,False,True,False,True,True,False
+SEMAGLUTIDE,Gastrointestinal hypermotility,6,3.754,False,False,False,True,True,False
+SEMAGLUTIDE,Bile acid malabsorption,6,2.79,False,True,False,True,True,False
+SEMAGLUTIDE,Injection site deformation,6,16.52,False,True,False,True,True,False
+SEMAGLUTIDE,Omphalitis,6,3.5,False,True,True,True,False,False
+SEMAGLUTIDE,Optic disc haemorrhage,6,4.802,False,True,True,True,False,False
+SEMAGLUTIDE,Lipase abnormal,6,10.32,False,True,True,True,True,False
+SEMAGLUTIDE,Hyperactive pharyngeal reflex,6,6.999,False,True,False,True,True,False
+SEMAGLUTIDE,Vulval ulceration,6,4.858,False,True,True,True,False,False
+SEMAGLUTIDE,Chronic disease,6,3.824,False,True,False,True,True,False
+SEMAGLUTIDE,Cardiac pacemaker replacement,6,3.201,False,True,False,True,True,False
+SEMAGLUTIDE,Job dissatisfaction,6,2.581,False,True,False,True,False,False
+SEMAGLUTIDE,Pityriasis rosea,6,4.588,False,True,False,True,True,False
+SEMAGLUTIDE,Thyroxine increased,6,2.597,False,True,True,True,False,False
+SEMAGLUTIDE,Haemorrhoid operation,6,4.257,False,True,False,True,True,False
+SEMAGLUTIDE,Splenic vein thrombosis,6,4.214,False,True,True,True,True,False
+SEMAGLUTIDE,Selective eating disorder,6,2.549,False,True,False,True,True,False
+SEMAGLUTIDE,Abdominal hernia repair,5,10.12,False,True,False,True,True,False
+SEMAGLUTIDE,Intestinal infarction,5,3.91,False,False,True,True,False,False
+SEMAGLUTIDE,Pancreatic enzyme abnormality,5,12.29,False,True,True,True,False,False
+SEMAGLUTIDE,Eating disorder symptom,5,3.781,False,True,False,True,False,False
+SEMAGLUTIDE,Epiploic appendagitis,5,6.257,False,True,False,True,True,False
+SEMAGLUTIDE,Gastric ischaemia,5,10.43,False,True,True,True,False,False
+SEMAGLUTIDE,Metabolic cardiomyopathy,5,172.1,False,True,False,True,False,False
+SEMAGLUTIDE,Myoglobinuria,5,5.136,False,True,True,True,False,False
+SEMAGLUTIDE,Gallbladder obstruction,5,6.145,False,True,False,True,True,False
+SEMAGLUTIDE,Muscular dystrophy,5,3.407,False,True,True,True,False,False
+SEMAGLUTIDE,Injection,5,6.037,False,True,False,True,True,False
+SEMAGLUTIDE,Biopsy kidney,5,4.248,False,True,False,True,True,False
+SEMAGLUTIDE,Unwanted pregnancy,5,10.43,False,True,False,True,False,False
+SEMAGLUTIDE,Oligodipsia,5,4.714,False,True,False,True,True,False
+SEMAGLUTIDE,Idiopathic angioedema,5,10.75,False,True,True,True,False,False
+SEMAGLUTIDE,Meniscus operation,5,2.868,False,True,False,True,False,False
+SEMAGLUTIDE,Intervertebral disc injury,5,3.91,False,True,False,True,True,False
+SEMAGLUTIDE,Epidural injection,5,3.824,False,True,False,True,True,False
+SEMAGLUTIDE,Trigger points,5,3.511,False,True,False,True,True,False
+SEMAGLUTIDE,Lumbosacral radiculoplexus neuropathy,5,11.87,False,True,True,True,False,False
+SEMAGLUTIDE,Inner ear operation,5,344.1,False,True,True,True,False,False
+SEMAGLUTIDE,Salt craving,5,9.056,False,True,False,True,True,False
+SEMAGLUTIDE,Thyroid cancer metastatic,5,5.462,False,True,True,True,True,False
+SEMAGLUTIDE,Empty sella syndrome,5,5.462,False,True,False,True,True,False
+SEMAGLUTIDE,Hypometabolism,5,3.216,False,True,False,True,True,False
+SEMAGLUTIDE,Congenital arachnoid cyst,5,38.24,False,True,True,True,False,False
+SEMAGLUTIDE,Dolichocolon,5,12.75,False,True,False,True,True,False
+SEMAGLUTIDE,Cyst removal,5,3.277,False,True,False,True,True,False
+SEMAGLUTIDE,Breast reconstruction,5,3.476,False,True,False,True,True,False
+SEMAGLUTIDE,Diffuse idiopathic skeletal hyperostosis,5,11.1,False,True,False,True,False,False
+SEMAGLUTIDE,Anaesthetic complication pulmonary,5,20.24,False,True,True,True,False,False
+SEMAGLUTIDE,Pancreatic injury,5,3.309,False,True,True,True,False,False
+SEMAGLUTIDE,Strangulated hernia,5,6.493,False,True,False,True,False,False
+SEMAGLUTIDE,Benign pancreatic neoplasm,5,13.76,False,True,True,True,True,False
+SEMAGLUTIDE,Alcohol use disorder,5,4.048,False,True,False,True,True,False
+SEMAGLUTIDE,Plastic surgery,5,5.462,False,True,False,True,True,False
+SEMAGLUTIDE,Glycosylated haemoglobin,5,9.056,False,True,False,True,True,False
+SEMAGLUTIDE,Gallbladder hypofunction,4,4.301,False,True,False,True,True,False
+SEMAGLUTIDE,Blood insulin abnormal,4,4.916,False,True,False,True,False,False
+SEMAGLUTIDE,Injection site cyst,4,4.048,False,True,False,True,True,False
+SEMAGLUTIDE,Abdominal panniculectomy,4,18.35,False,True,False,True,True,False
+SEMAGLUTIDE,Manufacturing production issue,4,9.176,False,True,False,True,True,False
+SEMAGLUTIDE,Scar excision,4,15.29,False,True,False,True,True,False
+SEMAGLUTIDE,Optic nerve infarction,4,25.03,False,True,False,True,False,False
+SEMAGLUTIDE,Impaired insulin secretion,4,7.865,False,True,False,True,True,False
+SEMAGLUTIDE,Lack of concomitant drug effect,4,5.294,False,True,False,True,True,False
+SEMAGLUTIDE,Hernia hiatus repair,4,5.194,False,True,False,True,True,False
+SEMAGLUTIDE,Anaplastic thyroid cancer,4,5.398,False,True,True,True,True,False
+SEMAGLUTIDE,Patellofemoral pain syndrome,4,4.513,False,True,False,True,False,False
+SEMAGLUTIDE,Hepatic cancer stage IV,4,3.441,False,True,False,True,True,False
+SEMAGLUTIDE,Abstains from alcohol,4,68.82,False,True,False,True,True,False
+SEMAGLUTIDE,Idiopathic pancreatitis,4,8.603,False,True,True,True,True,False
+SEMAGLUTIDE,Implantable cardiac monitor insertion,4,5.194,False,True,False,True,True,False
+SEMAGLUTIDE,Pituitary-dependent Cushing's syndrome,4,3.357,False,True,False,True,True,False
+SEMAGLUTIDE,Abdominal fat apron,4,4.513,False,True,False,True,True,False
+SEMAGLUTIDE,Postcolectomy panenteritis,4,45.88,False,True,True,True,False,False
+SEMAGLUTIDE,Seasonal affective disorder,4,3.622,False,True,False,True,False,False
+SEMAGLUTIDE,Piriformis syndrome,4,7.245,False,True,False,True,True,False
+SEMAGLUTIDE,Irregular sleep phase,4,4.83,False,True,False,True,False,False
+SEMAGLUTIDE,Contaminated product administered,4,4.83,False,True,False,True,True,False
+SEMAGLUTIDE,Weight control,4,21.18,False,True,False,True,True,False
+SEMAGLUTIDE,In vitro fertilisation,4,3.671,False,True,False,True,True,False
+SEMAGLUTIDE,Cochlea implant,4,4.916,False,True,False,True,True,False
+SEMAGLUTIDE,Pancreatic calcification,4,13.76,False,True,False,True,False,False
+SEMAGLUTIDE,Superior mesenteric artery syndrome,4,4.513,False,True,True,True,True,False
+SEMAGLUTIDE,Fear of weight gain,4,17.21,False,True,False,True,True,False
+SEMAGLUTIDE,Intestinal atony,4,7.865,False,True,False,True,False,False
+SEMAGLUTIDE,Glaucoma surgery,4,9.176,False,True,False,True,True,False
+SEMAGLUTIDE,Blood insulin decreased,4,7.245,False,True,False,True,True,False
+SEMAGLUTIDE,Sexual activity decreased,4,7.647,False,True,False,True,True,False
+SEMAGLUTIDE,Breast cancer in situ,4,6.882,False,True,True,True,False,False
+SEMAGLUTIDE,Dermatochalasis,4,3.72,False,True,True,True,True,False
+SEMAGLUTIDE,Insulinoma,3,4.301,False,True,False,True,False,False
+SEMAGLUTIDE,Amylase abnormal,3,6.66,False,True,True,True,False,False
+SEMAGLUTIDE,Thyroid pain,3,4.802,False,True,False,True,False,False
+SEMAGLUTIDE,Autoimmune vasculitis,3,14.75,False,True,False,True,True,False
+SEMAGLUTIDE,Skin cosmetic procedure,3,9.385,False,True,False,True,False,False
+SEMAGLUTIDE,Colon cancer stage I,3,7.647,False,True,False,True,True,False
+SEMAGLUTIDE,Pigmentation lip,3,8.259,False,True,True,True,True,False
+SEMAGLUTIDE,Insulin resistant diabetes,3,17.21,False,True,False,True,False,False
+SEMAGLUTIDE,Placental transfusion syndrome,3,14.75,False,True,True,True,False,False
+SEMAGLUTIDE,Parathyroid gland operation,3,5.162,False,True,False,True,False,False
+SEMAGLUTIDE,Insulin C-peptide increased,3,4.588,False,True,False,True,False,False
+SEMAGLUTIDE,Tissue rupture,3,9.832,False,True,False,True,False,False
+SEMAGLUTIDE,Ophthalmic artery aneurysm,3,51.62,False,True,False,True,True,False
+SEMAGLUTIDE,Harvey-Bradshaw index abnormal,3,7.941,False,True,True,True,False,False
+SEMAGLUTIDE,Gastric pneumatosis,3,5.433,False,True,False,True,False,False
+SEMAGLUTIDE,Menopausal disorder,3,6.073,False,True,False,True,True,False
+SEMAGLUTIDE,VIth nerve disorder,3,12.9,False,True,False,True,False,False
+SEMAGLUTIDE,Endoscopy upper gastrointestinal tract,3,12.15,False,True,False,True,True,False
+SEMAGLUTIDE,Interventional procedure,3,12.15,False,True,False,True,False,False
+SEMAGLUTIDE,Cholesterosis,3,29.5,False,True,False,True,False,False
+SEMAGLUTIDE,Therapeutic embolisation,3,5.433,False,True,False,True,True,False
+SEMAGLUTIDE,Renal artery stent placement,3,5.162,False,True,False,True,True,False
+SEMAGLUTIDE,Rest regimen,3,4.588,False,True,False,True,True,False
+SEMAGLUTIDE,Transient lingual papillitis,3,15.88,False,True,True,True,True,False
+SEMAGLUTIDE,Floppy iris syndrome,3,9.832,False,True,True,True,False,False
+SEMAGLUTIDE,Muscle operation,3,4.692,False,True,False,True,True,False
+SEMAGLUTIDE,Noninfective sialoadenitis,3,4.916,False,True,False,True,False,False
+SEMAGLUTIDE,Gallbladder abscess,3,6.882,False,True,False,True,False,False
+SEMAGLUTIDE,Incision site pruritus,3,6.257,False,True,False,True,True,False
+SEMAGLUTIDE,Multiple endocrine neoplasia Type 2,3,206.5,False,True,False,True,True,False
+SEMAGLUTIDE,Ovulation pain,3,5.162,False,True,False,True,False,False
+SEMAGLUTIDE,CSF volume increased,3,6.882,False,True,False,True,True,False
+SEMAGLUTIDE,Biopsy thyroid gland,3,68.82,False,True,False,True,True,False
+SEMAGLUTIDE,Cholelithiasis migration,3,25.81,False,True,False,True,False,False
+SEMAGLUTIDE,Gastric banding,3,9.385,False,True,False,True,False,False
+SEMAGLUTIDE,Unevaluable investigation,3,7.374,False,True,False,True,True,False
+SEMAGLUTIDE,Face lift,3,13.76,False,True,False,True,True,False
+SEMAGLUTIDE,Cutis laxa,3,8.977,False,True,False,True,True,False
+SEMAGLUTIDE,Gallbladder necrosis,3,18.77,False,True,False,True,False,False
+SEMAGLUTIDE,Testicular cyst,3,4.692,False,True,False,True,True,False
+SEMAGLUTIDE,Binocular visual dysfunction,3,7.12,False,True,False,True,True,False
+SEMAGLUTIDE,Pancreatic cystadenoma,3,6.257,False,True,False,True,False,False
+SEMAGLUTIDE,Hepatobiliary scan abnormal,3,34.41,False,True,False,True,True,False
+SEMAGLUTIDE,Administration site indentation,3,8.603,False,True,False,True,True,False
+SEMAGLUTIDE,Diabetic gastroparesis,3,4.214,False,True,False,True,True,False
+SEMAGLUTIDE,Craniopharyngioma,3,6.073,False,True,False,True,False,False
+SEMAGLUTIDE,Drug rechallenge positive,3,4.916,False,True,False,True,True,False
+SEMAGLUTIDE,Oesophagogastroscopy,3,14.75,False,True,False,True,False,False
+SEMAGLUTIDE,Unhealthy lifestyle,3,18.77,False,True,False,True,True,False
+SEMAGLUTIDE,Internal hernia,3,4.588,False,False,False,True,True,False
+SEMAGLUTIDE,Varicose vein operation,3,7.12,False,True,False,True,True,False
+SEMAGLUTIDE,Mesenteric artery stenosis,3,6.452,False,True,False,True,False,False
+SEMAGLUTIDE,Benign renal neoplasm,3,8.603,False,True,False,True,False,False
+SEMAGLUTIDE,Anal prolapse,3,6.66,False,True,False,True,True,False
+SEMAGLUTIDE,Oesophageal hypomotility,3,5.162,False,True,False,True,False,False
+SEMAGLUTIDE,Diabetic vascular disorder,3,7.941,False,True,False,True,False,False
+SEMAGLUTIDE,Bone lesion excision,3,7.941,False,True,False,True,True,False
+TIRZEPATIDE,Nausea,18716,3.586,True,True,True,True,True,True
+TIRZEPATIDE,Injection site pain,13860,5.326,True,True,True,True,True,True
+TIRZEPATIDE,Diarrhoea,10689,2.016,True,True,True,True,True,True
+TIRZEPATIDE,Vomiting,8935,2.613,True,True,True,True,True,True
+TIRZEPATIDE,Constipation,7355,4.064,True,True,True,True,True,True
+TIRZEPATIDE,Injection site erythema,5435,7.314,True,True,True,True,True,True
+TIRZEPATIDE,Injection site haemorrhage,5329,9.486,True,True,True,True,True,True
+TIRZEPATIDE,Abdominal pain upper,3976,2.563,True,True,True,True,True,True
+TIRZEPATIDE,Weight increased,3791,2.124,True,True,True,True,True,True
+TIRZEPATIDE,Injection site bruising,3741,6.061,True,True,True,True,True,True
+TIRZEPATIDE,Decreased appetite,3217,1.621,True,True,True,True,True,True
+TIRZEPATIDE,Eructation,3139,25.17,True,True,True,True,True,True
+TIRZEPATIDE,Injection site pruritus,3109,7.198,True,True,True,True,True,True
+TIRZEPATIDE,Alopecia,2973,2.363,True,True,True,True,True,True
+TIRZEPATIDE,Blood glucose increased,2933,2.926,False,True,True,True,True,False
+TIRZEPATIDE,Dyspepsia,2895,4.134,True,True,True,True,True,True
+TIRZEPATIDE,Abdominal pain,2743,1.543,True,True,True,True,True,True
+TIRZEPATIDE,Abdominal discomfort,2579,1.865,False,True,True,True,True,False
+TIRZEPATIDE,Injection site reaction,2219,5.163,True,True,True,True,True,True
+TIRZEPATIDE,Dehydration,2171,2.56,False,True,True,True,True,False
+TIRZEPATIDE,Hunger,2014,15.41,True,True,True,True,True,True
+TIRZEPATIDE,Injection site mass,1969,6.932,True,True,True,True,True,True
+TIRZEPATIDE,Gastrointestinal disorder,1942,1.881,True,True,True,True,True,True
+TIRZEPATIDE,Abdominal distension,1874,2.249,True,True,True,True,True,True
+TIRZEPATIDE,Injection site rash,1800,7.084,True,True,True,True,True,True
+TIRZEPATIDE,Impaired gastric emptying,1790,8.835,True,True,True,True,True,True
+TIRZEPATIDE,Gastrooesophageal reflux disease,1722,2.912,True,True,True,True,True,True
+TIRZEPATIDE,Injection site swelling,1712,2.525,True,True,True,True,True,True
+TIRZEPATIDE,Flatulence,1703,4.135,True,True,True,True,True,True
+TIRZEPATIDE,Feeling abnormal,1557,1.1,False,True,True,True,False,False
+TIRZEPATIDE,Injection site injury,1495,38.86,True,True,True,True,True,True
+TIRZEPATIDE,Pancreatitis,1401,4.533,False,True,True,True,True,False
+TIRZEPATIDE,Injection site urticaria,1248,5.875,True,True,True,True,True,True
+TIRZEPATIDE,Increased appetite,1236,7.104,True,True,True,True,True,True
+TIRZEPATIDE,Feeding disorder,1162,5.194,True,True,True,True,True,True
+TIRZEPATIDE,Blood glucose decreased,1136,4.891,True,True,True,True,True,True
+TIRZEPATIDE,Depressed mood,976,2.302,True,True,True,True,False,False
+TIRZEPATIDE,Cholelithiasis,789,3.902,True,True,True,True,True,True
+TIRZEPATIDE,Food craving,785,14.23,True,True,True,True,True,True
+TIRZEPATIDE,Glycosylated haemoglobin increased,744,3.756,False,True,True,True,True,False
+TIRZEPATIDE,Hypoglycaemia,742,2.586,False,True,True,True,True,False
+TIRZEPATIDE,Intestinal obstruction,651,1.863,True,True,True,True,True,True
+TIRZEPATIDE,Injection site hypersensitivity,586,22.2,True,True,True,True,True,True
+TIRZEPATIDE,Injection site irritation,556,7.312,True,True,True,True,True,True
+TIRZEPATIDE,Hypophagia,554,2.74,False,True,True,True,True,False
+TIRZEPATIDE,Injection site discomfort,429,3.861,True,True,False,True,True,False
+TIRZEPATIDE,Lethargy,425,1.143,False,True,False,True,False,False
+TIRZEPATIDE,Panic attack,384,1.555,True,True,True,True,False,False
+TIRZEPATIDE,"Sleep disorder due to general medical condition, insomnia type",379,4.441,True,True,False,True,True,False
+TIRZEPATIDE,Gastrointestinal hypomotility,378,15.62,True,True,True,True,True,True
+TIRZEPATIDE,Pancreatitis acute,354,2.023,False,True,True,True,True,False
+TIRZEPATIDE,Blood glucose abnormal,351,2.83,False,True,True,True,True,False
+TIRZEPATIDE,Injection site warmth,334,3.527,True,True,True,True,True,True
+TIRZEPATIDE,Ileus,319,3.358,True,True,True,True,True,True
+TIRZEPATIDE,Lipase increased,311,7.184,True,True,True,True,True,True
+TIRZEPATIDE,Injection site coldness,310,63.15,True,True,True,True,True,True
+TIRZEPATIDE,Gastritis,303,1.724,True,True,True,True,True,True
+TIRZEPATIDE,Gallbladder disorder,301,3.292,True,True,True,True,True,True
+TIRZEPATIDE,Muscle atrophy,297,2.565,False,True,True,True,True,False
+TIRZEPATIDE,Injection site vesicles,290,4.893,True,True,True,True,True,True
+TIRZEPATIDE,Gastroenteritis viral,286,1.689,True,True,True,True,True,True
+TIRZEPATIDE,Feeling cold,268,1.354,True,True,False,True,True,False
+TIRZEPATIDE,Fluid intake reduced,252,6.408,True,True,True,True,True,True
+TIRZEPATIDE,Cholecystitis,250,3.049,True,True,True,True,True,True
+TIRZEPATIDE,Gastrointestinal sounds abnormal,248,5.285,True,True,True,True,True,True
+TIRZEPATIDE,Sensitive skin,247,2.483,True,True,True,True,True,True
+TIRZEPATIDE,Retching,241,1.484,True,True,False,True,True,False
+TIRZEPATIDE,Pain of skin,231,1.322,False,True,False,True,True,False
+TIRZEPATIDE,Gastrointestinal pain,212,2.172,True,True,True,True,True,True
+TIRZEPATIDE,Appendicitis,206,2.459,True,True,True,True,True,True
+TIRZEPATIDE,Diabetic ketoacidosis,198,1.221,False,True,True,True,False,False
+TIRZEPATIDE,Injection site discolouration,185,1.846,True,True,True,True,True,True
+TIRZEPATIDE,Optic ischaemic neuropathy,185,3.509,True,True,True,True,True,True
+TIRZEPATIDE,Thirst,182,1.34,False,True,True,True,True,False
+TIRZEPATIDE,Small intestinal obstruction,181,1.872,True,True,True,True,True,True
+TIRZEPATIDE,Malnutrition,178,1.858,False,True,True,True,True,False
+TIRZEPATIDE,Allodynia,174,11.44,True,True,True,True,True,True
+TIRZEPATIDE,Injection site induration,173,2.54,True,True,True,True,True,True
+TIRZEPATIDE,Vomiting projectile,170,6.91,True,True,True,True,True,True
+TIRZEPATIDE,Injection site paraesthesia,170,11.91,True,True,True,True,True,True
+TIRZEPATIDE,Gastroenteritis,167,1.496,False,True,True,True,False,False
+TIRZEPATIDE,Food poisoning,166,2.948,True,True,True,True,True,True
+TIRZEPATIDE,Weight fluctuation,151,1.294,False,True,False,True,True,False
+TIRZEPATIDE,Injection site inflammation,150,3.56,True,True,True,True,True,True
+TIRZEPATIDE,Obstructive pancreatitis,147,15.87,True,True,True,True,True,True
+TIRZEPATIDE,Postmenopausal haemorrhage,142,6.6,True,True,True,True,True,True
+TIRZEPATIDE,Blood glucose fluctuation,141,2.346,False,True,True,True,True,False
+TIRZEPATIDE,Ketoacidosis,137,2.998,False,True,True,True,True,False
+TIRZEPATIDE,Bowel movement irregularity,137,1.68,True,True,False,True,True,False
+TIRZEPATIDE,Colitis ischaemic,135,2.839,True,True,True,True,True,True
+TIRZEPATIDE,Thyroid mass,135,3.416,True,True,True,True,True,True
+TIRZEPATIDE,Biliary colic,131,4.987,True,True,True,True,True,True
+TIRZEPATIDE,Amylase increased,129,4.365,True,True,True,True,True,True
+TIRZEPATIDE,Feeling jittery,128,1.244,False,True,False,True,False,False
+TIRZEPATIDE,Cholecystitis acute,116,3.532,False,True,True,True,True,False
+TIRZEPATIDE,Hiccups,107,1.654,False,True,True,True,True,False
+TIRZEPATIDE,Euglycaemic diabetic ketoacidosis,105,1.651,False,True,True,True,True,False
+TIRZEPATIDE,Thyroid cancer,101,2.218,True,True,True,True,True,True
+TIRZEPATIDE,Off label use of device,99,7.081,True,True,True,True,True,True
+TIRZEPATIDE,Pancreatic disorder,96,2.232,False,True,True,True,True,False
+TIRZEPATIDE,Food aversion,93,4.982,True,True,True,True,True,True
+TIRZEPATIDE,Injection site hypoaesthesia,86,6.49,True,True,True,True,True,True
+TIRZEPATIDE,Hyperphagia,82,2.351,True,True,False,True,True,False
+TIRZEPATIDE,Pancreatic enzymes increased,78,7.339,True,True,True,True,True,True
+TIRZEPATIDE,Ileus paralytic,77,2.33,True,True,True,True,True,True
+TIRZEPATIDE,Injection site indentation,76,2.171,True,True,False,True,True,False
+TIRZEPATIDE,Injection site scar,74,2.982,True,True,False,True,True,False
+TIRZEPATIDE,Intestinal ischaemia,74,1.858,True,True,True,True,True,True
+TIRZEPATIDE,Early satiety,73,5.564,True,True,False,True,True,False
+TIRZEPATIDE,Gastrointestinal motility disorder,72,1.456,False,True,True,True,False,False
+TIRZEPATIDE,Glycosylated haemoglobin decreased,71,4.462,False,True,True,True,True,False
+TIRZEPATIDE,Abnormal loss of weight,71,1.479,False,True,True,True,False,False
+TIRZEPATIDE,Papillary thyroid cancer,68,5.304,True,True,True,True,True,True
+TIRZEPATIDE,Diabetic retinopathy,67,3.212,False,True,True,True,True,False
+TIRZEPATIDE,Regurgitation,67,2.515,True,True,False,True,True,False
+TIRZEPATIDE,Pancreatitis necrotising,65,2.349,False,True,True,True,False,False
+TIRZEPATIDE,Neck mass,65,3.131,True,True,True,True,True,True
+TIRZEPATIDE,Faeces hard,63,1.511,True,True,False,True,True,False
+TIRZEPATIDE,Gastric hypomotility,61,15.05,True,True,False,True,True,False
+TIRZEPATIDE,Depression suicidal,61,2.7,True,True,True,True,True,True
+TIRZEPATIDE,Hyperaesthesia,61,1.373,True,True,True,True,True,True
+TIRZEPATIDE,Bile duct stone,60,2.708,True,True,True,True,True,True
+TIRZEPATIDE,Retinopathy,60,2.737,False,True,True,True,True,False
+TIRZEPATIDE,Cholecystitis infective,59,2.675,False,True,True,True,False,False
+TIRZEPATIDE,Dysaesthesia,59,2.494,True,True,True,True,True,True
+TIRZEPATIDE,Skin laxity,58,8.687,True,True,False,True,True,False
+TIRZEPATIDE,Starvation ketoacidosis,57,19.95,False,True,True,True,True,False
+TIRZEPATIDE,Glycosylated haemoglobin abnormal,57,3.213,False,True,True,True,True,False
+TIRZEPATIDE,Ketosis,54,4.024,False,True,True,True,False,False
+TIRZEPATIDE,Injection site infection,53,2.403,True,True,True,True,True,True
+TIRZEPATIDE,Lymph node pain,52,3.953,True,True,True,True,True,True
+TIRZEPATIDE,Peroneal nerve palsy,51,1.444,True,True,True,True,False,False
+TIRZEPATIDE,Biliary obstruction,51,1.933,True,True,True,True,False,False
+TIRZEPATIDE,Injection site haematoma,51,2.464,True,True,True,True,True,True
+TIRZEPATIDE,Appendicitis perforated,51,2.559,False,True,True,True,True,False
+TIRZEPATIDE,Abdominal rigidity,49,2.252,True,True,True,True,True,True
+TIRZEPATIDE,Breath odour,48,3.299,False,True,False,True,True,False
+TIRZEPATIDE,Goitre,47,2.102,True,True,False,True,True,False
+TIRZEPATIDE,Counterfeit product administered,47,1.692,True,True,True,True,False,False
+TIRZEPATIDE,Gallbladder injury,47,7.369,True,True,False,True,True,False
+TIRZEPATIDE,Infrequent bowel movements,42,2.121,True,True,False,True,True,False
+TIRZEPATIDE,Pancreatic cyst,40,2.333,False,True,True,True,False,False
+TIRZEPATIDE,Starvation,37,3.48,False,True,True,True,True,False
+TIRZEPATIDE,Medullary thyroid cancer,35,10.75,True,True,True,True,True,True
+TIRZEPATIDE,Injection site cellulitis,33,2.775,True,True,True,True,True,True
+TIRZEPATIDE,Gastric dilatation,32,2.892,False,True,True,True,True,False
+TIRZEPATIDE,Skin sensitisation,31,5.184,True,True,True,True,True,True
+TIRZEPATIDE,Pancreatitis chronic,31,1.781,False,True,True,True,False,False
+TIRZEPATIDE,Gastric pH decreased,30,4.778,True,True,False,True,True,False
+TIRZEPATIDE,Cyclic vomiting syndrome,30,1.681,True,False,False,True,False,False
+TIRZEPATIDE,Vitreous detachment,29,1.604,False,True,True,True,False,False
+TIRZEPATIDE,Thirst decreased,29,4.849,True,True,False,True,True,False
+TIRZEPATIDE,Lack of satiety,29,8.082,True,True,False,True,True,False
+TIRZEPATIDE,Injection site laceration,28,9.687,True,True,False,True,True,False
+TIRZEPATIDE,Gallbladder enlargement,27,2.664,False,True,True,True,False,False
+TIRZEPATIDE,Discoloured vomit,27,2.105,False,True,True,True,True,False
+TIRZEPATIDE,Body mass index increased,26,1.868,False,True,True,True,True,False
+TIRZEPATIDE,Injection site scab,25,3.286,False,True,False,True,True,False
+TIRZEPATIDE,Binge eating,24,2.216,False,True,True,True,True,False
+TIRZEPATIDE,Dysentery,24,1.788,False,True,False,True,False,False
+TIRZEPATIDE,Hypoglycaemic unconsciousness,22,3.579,False,True,True,True,True,False
+TIRZEPATIDE,Injection site pustule,22,7.525,False,True,False,True,True,False
+TIRZEPATIDE,Acute cholecystitis necrotic,22,3.72,False,True,True,True,True,False
+TIRZEPATIDE,Acute abdomen,22,3.066,False,True,True,True,False,False
+TIRZEPATIDE,Blood insulin increased,21,4.648,False,True,False,True,True,False
+TIRZEPATIDE,Oesophageal spasm,21,1.91,False,True,False,True,True,False
+TIRZEPATIDE,Wernicke's encephalopathy,20,2.894,False,True,True,True,True,False
+TIRZEPATIDE,Cortisol increased,20,1.929,False,True,True,True,True,False
+TIRZEPATIDE,Suspected product tampering,19,2.057,False,True,False,True,False,False
+TIRZEPATIDE,Thyroid neoplasm,19,3.404,False,True,True,True,True,False
+TIRZEPATIDE,Blood ketone body increased,19,2.888,False,True,True,True,False,False
+TIRZEPATIDE,Sympathomimetic effect,18,3.451,False,True,False,True,True,False
+TIRZEPATIDE,Gallbladder rupture,17,2.08,False,True,False,True,False,False
+TIRZEPATIDE,Blood calcitonin increased,17,13.83,False,True,True,True,True,False
+TIRZEPATIDE,Anorexia nervosa,17,7.753,False,True,True,True,True,False
+TIRZEPATIDE,Allergic cough,16,1.966,False,True,False,True,True,False
+TIRZEPATIDE,Duodenogastric reflux,16,3.621,False,True,False,True,True,False
+TIRZEPATIDE,Ocular stroke,15,3.641,False,True,False,True,True,False
+TIRZEPATIDE,Reflux laryngitis,15,2.736,False,True,False,True,False,False
+TIRZEPATIDE,Benign neoplasm of thyroid gland,15,3.135,False,True,True,True,True,False
+TIRZEPATIDE,Cholecystitis chronic,14,2.315,False,True,True,True,True,False
+TIRZEPATIDE,Dumping syndrome,14,4.435,False,True,False,True,True,False
+TIRZEPATIDE,Gallbladder polyp,13,2.223,False,True,True,True,False,False
+TIRZEPATIDE,Oesophageal rupture,13,2.415,False,True,False,True,False,False
+TIRZEPATIDE,Mesenteric panniculitis,12,3.648,False,True,False,True,False,False
+TIRZEPATIDE,Pancreatic carcinoma stage IV,11,3.065,False,True,False,True,False,False
+TIRZEPATIDE,Postprandial hypoglycaemia,11,4.356,False,True,True,True,True,False
+TIRZEPATIDE,Body mass index decreased,11,2.283,False,True,False,True,True,False
+TIRZEPATIDE,Manufacturing product shipping issue,11,2.283,False,True,False,True,False,False
+TIRZEPATIDE,Complicated appendicitis,10,6.404,False,True,False,True,False,False
+TIRZEPATIDE,Intraductal papillary mucinous neoplasm,10,2.551,False,True,True,True,True,False
+TIRZEPATIDE,Foreign body,10,2.922,False,True,False,True,True,False
+TIRZEPATIDE,Pancreatolithiasis,9,2.376,False,True,False,True,False,False
+TIRZEPATIDE,Pancreatic enlargement,8,2.457,False,True,False,True,True,False
+TIRZEPATIDE,Pelvic haemorrhage,8,4.63,False,True,False,True,False,False
+TIRZEPATIDE,Vitamin B1 decreased,8,3.087,False,True,False,True,True,False
+TIRZEPATIDE,Injection site thrombosis,8,2.936,False,True,False,True,True,False
+TIRZEPATIDE,Injection site dermatitis,8,9.631,False,True,False,True,True,False
+TIRZEPATIDE,Fear of eating,7,2.569,False,True,False,True,True,False
+TIRZEPATIDE,Breast atrophy,7,6.196,False,True,False,True,True,False
+TIRZEPATIDE,Gallbladder hypofunction,7,3.454,False,True,False,True,True,False
+TIRZEPATIDE,Epiploic appendagitis,7,3.975,False,True,False,True,True,False
+TIRZEPATIDE,Thyroid pain,7,5.402,False,True,False,True,True,False
+TIRZEPATIDE,Internal hernia,7,5.138,False,True,False,True,False,False
+TIRZEPATIDE,Facial wasting,7,3.144,False,True,False,True,True,False
+TIRZEPATIDE,Superior mesenteric artery syndrome,7,3.632,False,True,True,True,False,False
+TIRZEPATIDE,Gastrointestinal neuroendocrine tumour,7,3.632,False,True,False,True,True,False
+TIRZEPATIDE,Cyclosporidium infection,6,5.159,False,True,False,True,True,False
+TIRZEPATIDE,Biliary dyskinesia,6,5.016,False,True,False,True,True,False
+TIRZEPATIDE,Follicular thyroid cancer,6,4.514,False,True,False,True,True,False
+TIRZEPATIDE,Gallbladder obstruction,6,3.283,False,True,False,True,False,False
+TIRZEPATIDE,Salt craving,6,4.881,False,True,False,True,True,False
+TIRZEPATIDE,"Sleep disorder due to general medical condition, hypersomnia type",6,3.061,False,True,False,True,True,False
+TIRZEPATIDE,Lipase abnormal,5,3.67,False,True,False,True,False,False
+TIRZEPATIDE,Pseudocyst,5,3.071,False,True,False,True,False,False
+TIRZEPATIDE,Wernicke-Korsakoff syndrome,5,12.54,False,True,False,True,False,False
+TIRZEPATIDE,Pancreatic enzymes decreased,5,3.135,False,True,False,True,False,False
+TIRZEPATIDE,Insulinoma,5,3.271,False,True,True,True,True,False
+TIRZEPATIDE,Stomach scan abnormal,5,37.62,False,True,False,True,True,False
+TIRZEPATIDE,Eustachian tube patulous,5,10.75,False,True,False,True,True,False
+TIRZEPATIDE,Alcoholic ketoacidosis,5,6.019,False,True,False,True,False,False
+TIRZEPATIDE,Lipoprotein increased,4,3.883,False,True,False,True,True,False
+TIRZEPATIDE,Unwanted pregnancy,4,3.541,False,True,False,True,False,False
+TIRZEPATIDE,Vulval haemorrhage,4,6.019,False,True,False,True,False,False
+TIRZEPATIDE,Lumbosacral radiculoplexus neuropathy,4,4.013,False,True,True,True,True,False
+TIRZEPATIDE,Peroneal nerve injury,4,3.648,False,True,False,True,True,False
+TIRZEPATIDE,Stressed eating,4,3.44,False,True,False,True,False,False
+TIRZEPATIDE,Retinopathy proliferative,4,4.299,False,True,False,True,False,False
+TIRZEPATIDE,Huerthle cell carcinoma,3,18.06,False,True,False,True,True,False
+TIRZEPATIDE,Pregnancy with advanced maternal age,3,30.1,False,True,False,True,False,False
+TIRZEPATIDE,Blood ketone body decreased,3,10.03,False,True,False,True,False,False
+TIRZEPATIDE,Omental infarction,3,6.019,False,True,False,True,False,False
+TIRZEPATIDE,Omental necrosis,3,18.06,False,True,True,True,False,False
+TIRZEPATIDE,Haemorrhagic necrotic pancreatitis,3,8.208,False,True,False,True,False,False
+TIRZEPATIDE,Dehydroepiandrosterone decreased,3,10.03,False,True,False,True,False,False
+TIRZEPATIDE,Stress polycythaemia,3,90.29,False,True,False,True,False,False
+TIRZEPATIDE,Non-proliferative retinopathy,3,12.9,False,True,False,True,False,False

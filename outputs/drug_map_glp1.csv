@@ -1,0 +1,521 @@
+raw_prod_ai,raw_drugname,n_rows,ingredient,is_glp1,method,is_combo,is_compounded_or_salt,is_sglt2,is_dpp4
+DULAGLUTIDE,TRULICITY,44391,DULAGLUTIDE,true,prod_ai_ingredient,false,false,false,false
+DULAGLUTIDE,DULAGLUTIDE,1328,DULAGLUTIDE,true,prod_ai_ingredient,false,false,false,false
+,TRULICITY,7,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY SOA,6,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY SUBCUTANEOUS SOLUTION AUT,4,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY SUBCUTANEOUS,4,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY INJ 0.75/0.5,4,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY INJ 1.5/0.5,4,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY INJECTIONS,4,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY SOLUTION FOR INJECTION,3,DULAGLUTIDE,true,brand_map,false,false,false,false
+,"TRULICITY 1,5 MG",3,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY INJ,3,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY 1.5 MG/0.5 ML PNIJ INJECTION,3,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY 4.5MG/0.5ML INJ (4 PENS),2,DULAGLUTIDE,true,brand_map,false,false,false,false
+,"TRULICITY 3 MG, SOLUTION INJECTABLE EN STYLO PR?-REMPLI",2,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY SOP,2,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY PRE-FILLED,2,DULAGLUTIDE,true,brand_map,false,false,false,false
+,"TRULICITY 1,5 MG SOLUCION INYECTABLE EN PLUMA PRECARGADA",2,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY 1.5 MG/0.5 ML,2,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY SHOT,2,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY INJ 3/0.5,2,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY SUBCUTANEOUS INJECTION,2,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY SUBCUTANEOUS SOLUTION PEN,2,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY SUBCUTANEOUS INJECTION 0.75MG,2,DULAGLUTIDE,true,brand_map,false,false,false,false
+,"TRULICITY 1,5 MG SOLUCION INYECTABLE EN PLUMA PRECARGADA, 4 PLUMAS ...",2,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY 4.5 MG/0.SML SOLUTION,1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY 1.5 MG/0.5ML SOLUTION PEN-INJECTOR,1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY 0.75 MG/0.5 ML PER INJECTION,1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,"TRULICITY 1,5 MG SOLUTION FOR INJECTION IN PRE-FILLED SYRINGE",1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,"TRULICITY 0.75 MG, SOLUTION FOR INJECTION IN PRE-FILLED SYRINGE",1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,"TRULICITY 3 MG,SOLUTION FOR INJECTION IN A PRE-FILLED PEN",1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY 3.0,1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,DULAGLUTIDE / TRULICITY,1,DULAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,TRULICITY 0.75MG/0.5ML INJ (4 PENS),1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY 0.75 MG/0.5 ML PEN INJECTOR,1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,"TRULICITY 3 MG, SOLUTION FOR INJECTION IN PRE-FILLED PEN",1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY PEN INJCTR,1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY 1.5MG/0.5ML SDP 0.5ML,1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY SQ,1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY SUBCUTANEOUS  SOLUTION,1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,"TRULICITY 1.5 MG, SOLUTION FOR INJECTION IN PRE-FILLED SYRINGE",1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY 4.5MG/0.5ML INJECT 4.5MG SUBQ QWEEKLY,1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,C-PAP TRULICITY,1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,DULAGLUTIDE 1.5 MG,1,DULAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,DULAGLUTIDE [DULAGLUTIDE],1,DULAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,TRULICITY 0.75/0.5  INJ,1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY 3 MG ONCE A WEEK,1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY 0.75MG/0.5ML,1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,DULAGLUTIDE 4.5 MG PEN INJECTOR,1,DULAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,TRULICITY 4.5MG/0.5ML PEN,1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,"TRULICITY 1,5 MG, INJECTABLE SOLUTION IN PRE-FILLED SYRINGE",1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY SOP 1.5 MG/0.5 ML,1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,"TRULICITY 1,5 MG SOLUCION INYECTABLE EN PLUMA PRECARGADA, 4 PLUMAS PRECARGADAS",1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY (DULAGLUTIDE) (3MG/0.5ML),1,DULAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,DULAGLUTIDE ((MAMMAL/HAMSTER/CHO CELLS)) [DULAGLUTIDE ((MAMMAL/HAMSTER,1,DULAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,DULAGLUTIDE INSULIN,1,DULAGLUTIDE,true,drugname_ingredient,true,false,false,false
+,DULAGLUTIDE 1.5 MG SUBQ WEEKLY,1,DULAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,TRULICITY 1.5 MG EVERY WEEK,1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY SUBCUTANEOUS SOLUTION,1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,DULAGLUTIDE 1.5 MG/0.5 ML SUBCUTANEOUS PEN INJECTOR,1,DULAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,DULAGLUTIDE 0.75 MG Q7DAYS,1,DULAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,TRULICITY 1.5MG/0/5ML,1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY SOP 1.5MG/0.5ML,1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,"TRULICITY 1.5 MG, SOLUTION FOR INJECTION IN PRE-FILLED PEN",1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,"TRULICITY 4,5 MG, SOLUTION INJECTABLE EN STYLO PRE-REMPLI",1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY SUBCUTANEOUS SOLUTION PEN INJECTOR 1.5 MG/0.5 ML,1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY 0.75 MG /0.5 ML INJ,1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY 0.75MG/0.5 PEN INJCTR,1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY INJ 4.5/0.5,1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,LDULAGLUTIDE 4.5 MG QWEEK,1,DULAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,DULAGLUTIDE (GENETICAL RECOMBINATION),1,DULAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,TRULICITY 3 MG INJEKTIONSL?SUNG IN EINEM FERTIGPEN,1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,"TRULICITY 4,5 MG, SOLUTION INJECTABLE EN STYLO PR?-REMPLI",1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,"TRULICITY 1,5 MG, SOLUTION FOR INJECTION IN PRE-FILLED PEN",1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,"TRULICITY 1,5",1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY 4.5 MG/0.5 PEN INJCTR,1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,"TRULICITY 4.5 MG, INJECTABLE SOLUTION IN A PRE-FILLED PEN",1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,DULAGLUTIDE 4.5MG WEEKLY,1,DULAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,DULAGLUTIDA (1.5000 MG),1,DULAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,AGLP1 TRULICITY,1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY 1.5 MG/0.5 PEN INJCTR,1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY 0.75MG/0.5 ML,1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY (DULAGLUTIDE,1,DULAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,"TRULICITY 1,5 MG INJEKTIONSL?SUNG I.E.FERTIGPEN",1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY INSULIN,1,DULAGLUTIDE,true,brand_map,true,false,false,false
+,"TRULICITY 1.5 MG, INJECTABLE SOLUTION IN PRE-FILLED SYRINGE",1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY 0.75 MG WEEKLY,1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY SDP,1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,TRULICITY 1.5 MG/0.5 ML PEN,1,DULAGLUTIDE,true,brand_map,false,false,false,false
+,DULAGLUTIDE ((MAMMIFEROUS/HAMSTER/CHO CELLS)),1,DULAGLUTIDE,true,drugname_ingredient,false,false,false,false
+EXENATIDE,BYDUREON BCISE,3620,EXENATIDE,true,prod_ai_ingredient,false,false,false,false
+EXENATIDE,BYDUREON,600,EXENATIDE,true,prod_ai_ingredient,false,false,false,false
+EXENATIDE,BYETTA,535,EXENATIDE,true,prod_ai_ingredient,false,false,false,false
+EXENATIDE,EXENATIDE,151,EXENATIDE,true,prod_ai_ingredient,false,false,false,false
+,BYETTA 5 MCG PEN,2,EXENATIDE,true,brand_map,false,false,false,false
+,BYDUREON INJECTION,1,EXENATIDE,true,brand_map,false,false,false,false
+,BYDUREON BC INJ,1,EXENATIDE,true,brand_map,false,false,false,false
+,BYDUREON 2 MG SQ WEEKLY,1,EXENATIDE,true,brand_map,false,false,false,false
+,BYDUREON BC INJ 2/0.85ML,1,EXENATIDE,true,brand_map,false,false,false,false
+,BYETTA,1,EXENATIDE,true,brand_map,false,false,false,false
+,BYDUREON BC,1,EXENATIDE,true,brand_map,false,false,false,false
+,BYDUREON BCISE,1,EXENATIDE,true,brand_map,false,false,false,false
+LIRAGLUTIDE,VICTOZA,5756,LIRAGLUTIDE,true,prod_ai_ingredient,false,false,false,false
+LIRAGLUTIDE,SAXENDA,3791,LIRAGLUTIDE,true,prod_ai_ingredient,false,false,false,false
+LIRAGLUTIDE,LIRAGLUTIDE,2173,LIRAGLUTIDE,true,prod_ai_ingredient,false,false,false,false
+INSULIN DEGLUDEC\LIRAGLUTIDE,XULTOPHY 100/3.6,839,LIRAGLUTIDE,true,prod_ai_ingredient,true,false,false,false
+INSULIN DEGLUDEC\LIRAGLUTIDE,INSULIN DEGLUDEC\LIRAGLUTIDE,86,LIRAGLUTIDE,true,prod_ai_ingredient,true,false,false,false
+,VICTOZA,3,LIRAGLUTIDE,true,brand_map,false,false,false,false
+,VICTOZA INJ,2,LIRAGLUTIDE,true,brand_map,false,false,false,false
+,INSULIN DEGLUDEC;LIRAGLUTIDE,2,LIRAGLUTIDE,true,drugname_ingredient,true,false,false,false
+,XULTOPHY SOP,1,LIRAGLUTIDE,true,brand_map,true,false,false,false
+,"LIRAGLUTIDE, INSULIN DEGLUDEC",1,LIRAGLUTIDE,true,drugname_ingredient,true,false,false,false
+,LIRAGLUTID ZENTIVA,1,LIRAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,SAXENDA SC,1,LIRAGLUTIDE,true,brand_map,false,false,false,false
+,VICTOZA SOP,1,LIRAGLUTIDE,true,brand_map,false,false,false,false
+,SAXENDA INJ,1,LIRAGLUTIDE,true,brand_map,false,false,false,false
+,CHLORTHALIDONE/ HYDROCODON-ACTEAM./ QULIPTA/ VICTOZA,1,LIRAGLUTIDE,true,brand_map,false,false,false,false
+,VICTOZA LIRIGLUTIDE,1,LIRAGLUTIDE,true,brand_map,false,false,false,false
+,LIRAGLUTIDE(GENETICAL RECOMBINATION),1,LIRAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,VIZTOZA LIRAGLUTIDE,1,LIRAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,VICTOZA  2-PAK,1,LIRAGLUTIDE,true,brand_map,false,false,false,false
+,VICTOZA SOP 18MG/3ML,1,LIRAGLUTIDE,true,brand_map,false,false,false,false
+,INSULIN DEGLUDEC(GENETICAL RECOMBINATION)/LIRAGLUTIDE(GENETICAL REC...,1,LIRAGLUTIDE,true,drugname_ingredient,true,false,false,false
+,"VICTOZA 0.6/0.1ML, INJECT 1.8MG SUBQ DAILY",1,LIRAGLUTIDE,true,brand_map,false,false,false,false
+,SAXENDA PRE-FILLED,1,LIRAGLUTIDE,true,brand_map,false,false,false,false
+,VICTOZA 3-PAK,1,LIRAGLUTIDE,true,brand_map,false,false,false,false
+,XULTOPHY SOP 100-3.6UNIT,1,LIRAGLUTIDE,true,brand_map,true,false,false,false
+,INSULINE (XULTOPHY ),1,LIRAGLUTIDE,true,brand_map,true,false,false,false
+LIRAGLUTIDE,LIRAGLUTIDE RECOMBINANT,1,LIRAGLUTIDE,true,prod_ai_ingredient,false,false,false,false
+CITRULLINE\LIRAGLUTIDE,CITRULLINE\LIRAGLUTIDE,1,LIRAGLUTIDE,true,prod_ai_ingredient,false,false,false,false
+,SAXENDA SUBCUTANEOUS,1,LIRAGLUTIDE,true,brand_map,false,false,false,false
+,XULTOPHY SUBCUTANEOUS SOLUTION PEN,1,LIRAGLUTIDE,true,brand_map,true,false,false,false
+,VICTOZA 18 MG/3ML PEN-INJECTOR,1,LIRAGLUTIDE,true,brand_map,false,false,false,false
+,LIRAGLUTIDE INJVLST 6MG/ML / SAXENDA INJVLST 6MG/ML PEN 3ML,1,LIRAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,LIRAGLUTIDE INSULIN,1,LIRAGLUTIDE,true,drugname_ingredient,true,false,false,false
+,VICTOZA 18 MG / 3 ML,1,LIRAGLUTIDE,true,brand_map,false,false,false,false
+,LIRAGLUTIDE,1,LIRAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,XULTOPHY FLEXTOUCH INJ,1,LIRAGLUTIDE,true,brand_map,true,false,false,false
+,"INSULINE DEGLUDEC, LIRAGLUTIDE",1,LIRAGLUTIDE,true,drugname_ingredient,true,false,false,false
+,VICTOZA  INJ 18MG/3ML,1,LIRAGLUTIDE,true,brand_map,false,false,false,false
+INSULIN GLARGINE\LIXISENATIDE,SOLIQUA 100/33,2009,LIXISENATIDE,true,prod_ai_ingredient,true,false,false,false
+INSULIN GLARGINE\LIXISENATIDE,INSULIN GLARGINE\LIXISENATIDE,124,LIXISENATIDE,true,prod_ai_ingredient,true,false,false,false
+LIXISENATIDE,LIXISENATIDE,43,LIXISENATIDE,true,prod_ai_ingredient,false,false,false,false
+,SOLIQUA 100-33,3,LIXISENATIDE,true,brand_map,true,false,false,false
+LIXISENATIDE,ADLYXIN,2,LIXISENATIDE,true,prod_ai_ingredient,false,false,false,false
+,SOLIQUA SOP 100-33UNT-MCG,1,LIXISENATIDE,true,brand_map,true,false,false,false
+,SOLIQUA INSULIN PEN,1,LIXISENATIDE,true,brand_map,true,false,false,false
+,INSULIN SOLIQUA,1,LIXISENATIDE,true,brand_map,true,false,false,false
+,INSULIN-GLARGINE/LIXISENATIDE,1,LIXISENATIDE,true,drugname_ingredient,true,false,false,false
+,SOLIQUA,1,LIXISENATIDE,true,brand_map,true,false,false,false
+,ZOLEDRONICSOLIQUA,1,LIXISENATIDE,true,brand_map,true,false,false,false
+,SOLIQUA SC,1,LIXISENATIDE,true,brand_map,true,false,false,false
+,SOLIQUA SOP,1,LIXISENATIDE,true,brand_map,true,false,false,false
+,"INSULIN GLARGINE, LIXISENATIDE",1,LIXISENATIDE,true,drugname_ingredient,true,false,false,false
+SEMAGLUTIDE,OZEMPIC,86300,SEMAGLUTIDE,true,prod_ai_ingredient,false,false,false,false
+SEMAGLUTIDE,WEGOVY,34329,SEMAGLUTIDE,true,prod_ai_ingredient,false,false,false,false
+SEMAGLUTIDE,SEMAGLUTIDE,9569,SEMAGLUTIDE,true,prod_ai_ingredient,false,false,false,false
+SEMAGLUTIDE,RYBELSUS,8143,SEMAGLUTIDE,true,prod_ai_ingredient,false,false,false,false
+CYANOCOBALAMIN\SEMAGLUTIDE,CYANOCOBALAMIN\SEMAGLUTIDE,122,SEMAGLUTIDE,true,prod_ai_ingredient,false,true,false,false
+,OZEMPIC,26,SEMAGLUTIDE,true,brand_map,false,false,false,false
+PYRIDOXINE\SEMAGLUTIDE,PYRIDOXINE\SEMAGLUTIDE,22,SEMAGLUTIDE,true,prod_ai_ingredient,false,true,false,false
+CYANOCOBALAMIN\GLYCINE\SEMAGLUTIDE,CYANOCOBALAMIN\GLYCINE\SEMAGLUTIDE,21,SEMAGLUTIDE,true,prod_ai_ingredient,false,true,false,false
+GLYCINE\SEMAGLUTIDE,GLYCINE\SEMAGLUTIDE,15,SEMAGLUTIDE,true,prod_ai_ingredient,false,true,false,false
+,OZEMPIC INJ 2MG/3ML,15,SEMAGLUTIDE,true,brand_map,false,false,false,false
+LEVOCARNITINE\SEMAGLUTIDE,LEVOCARNITINE\SEMAGLUTIDE,11,SEMAGLUTIDE,true,prod_ai_ingredient,false,true,false,false
+METHYLCOBALAMIN\SEMAGLUTIDE,METHYLCOBALAMIN\SEMAGLUTIDE,11,SEMAGLUTIDE,true,prod_ai_ingredient,false,true,false,false
+,WEGOVY FIXDOSE,11,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC 1/0.75 (3) PEN INJCTR,8,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,SEMAGLUTIDE(GENETICAL RECOMBINATION),7,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,OZEMPIC .25 OR,5,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC (2 MG/DOSE) SUBCUTANEOUS SO,5,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,LEVOCARNATINE-B12-SEMAGLUTIDE,4,SEMAGLUTIDE,true,drugname_ingredient,false,true,false,false
+,OZEMPIC INJ 2/1.5ML,4,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC (1 MG/DOSE) SUBCUTANEOUS SO,4,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC .25,4,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,SEMAGLUTID,3,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,OZEMPIC .25 OR 0.5 PEN INJCTR,3,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC 1MG INJECTION,3,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,SEMAGLUTIDA,3,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,SEMAGLUTIDE ((LEVURE/SACCHAROMYCES CEREVISIAE)),3,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,OZEMPIC 0.25MG,3,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC (0.25 OR 0.5 MG/DOSE) SUBCU,3,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,"OZEMPIC 1 MG, SOLUTION INJECTABLE EN STYLO PR?REMPLI",3,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,SEMAGLUTIDE 0.25 MG OR 0.5 MG(2 MG/1.5 ML) PNIJ,3,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,RYBELSUS ORAL TABLET 7 MG,2,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC INJ 8MG/3ML,2,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,RYBELSUS TABLET 7MG,2,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC DUALDOSE,2,SEMAGLUTIDE,true,brand_map,false,false,false,false
+NIACINAMIDE\SEMAGLUTIDE,NIACINAMIDE\SEMAGLUTIDE,2,SEMAGLUTIDE,true,prod_ai_ingredient,false,true,false,false
+,OZEMPIC 0.25 OR 0.5MG DOS(2MG/3ML),2,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,"OZEMPIC 0,5 MG, SOLUTION INJECTABLE EN STYLO PR?REMPLI",2,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,WEGOVY MULTI FIXDOSE,2,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,"RYBELSUS 14 MG TABLETS, 30 TABLETS",2,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,"OZEMPIC 1 MG, SOLUTION FOR INJECTION IN PRE-FILLED PEN",2,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,SEMAGLUTIDE TABLET 14MG / RYBELSUS TABLET 14MG,2,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,SEMAGLUTIDE (OZEMPIC ),2,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,OZEMPIC 0.5MG,2,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,"RYBELSUS 7 MG COMPRIMIDOS, 30 COMPRIMIDOS",2,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,SEMAGLUTIDE,2,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,RYBELSUS,2,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,WEGOVY INJ,2,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC INJ 4MG/3ML,2,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,SEMAGLUTIDE 7MG,2,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+CYANOCOBALAMIN\NADIDE\SEMAGLUTIDE,CYANOCOBALAMIN\NADIDE\SEMAGLUTIDE,2,SEMAGLUTIDE,true,prod_ai_ingredient,false,true,false,false
+,OZEMPIC INSULIN,2,SEMAGLUTIDE,true,brand_map,true,false,false,false
+,OZEMPIC 1 MG/DOSE) SUBCUTANEOUS SO,2,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,SEMAGLUTIDE 0.5 MG,1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,OZEMPIC 2MG/0.75ML,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+CYANOCOBALAMIN\SEMAGLUTIDE\TIRZEPATIDE,CYANOCOBALAMIN\SEMAGLUTIDE\TIRZEPATIDE,1,SEMAGLUTIDE,true,prod_ai_ingredient,false,true,false,false
+,OZEMPIC 8MG/3ML,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC  2MG/0.75ML PEN INJCTR,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC HCQ,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,RYBELSUS 1.5 MG,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC 1 MG/DOSE (4 MG/3 ML) SUBCUTANEOUS PEN INJECTOR,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC (0.25 OR 0.5 MG/DOSE) SOPN 2 MG/,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC 2 MG IN 1.5 ML PEN INJECTOR,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC 1 MG PER DOSE (1 X4MG PEN),1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,WEGOVY .25MG,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,WEGOVY/OZEMPIC,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,SEMAGLUTIDE-WEIGHT MANAGEMENT [WEGOVY],1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,SEMAGLUTIDE COMPOUNDED,1,SEMAGLUTIDE,true,drugname_ingredient,false,true,false,false
+,OZEMPIC 0.5MG SC PEN,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,"OZEMPIC 0.25 MG, SOLUTION FOR INJECTION IN PRE-FILLED PEN",1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,LWEGOVY,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC 1MG PER DOSE (1X4MG PEN),1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,SEMAGLUTIDE TABLET 3MG / RYBELSUS TABLET 3MG,1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,"OZEMPIC 0,5 MG SOLUCION INYECTABLE EN PLUMA PRECARGADA",1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,"RYBELSUS,",1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC 2MG/1.5ML,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,RYBELSUS TABLETS,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,WELBUTRIN (WEGOVY 0.5MG NOW),1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,SEMAGLUTIDE (OZEMPIC) 2MG/DOSE,1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,OZEMPIC 0.25 MG OR 0.5 MG (2 MG/3 ML) SUBCUTANEOUS PEN INJECTO,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,"LISINOPRIL 5MG, OZEMPIC, RABEPRAZOLE",1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC 1/0.75,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC HCTZ,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,CYANOCOBALAMIN;SEMAGLUTIDE,1,SEMAGLUTIDE,true,drugname_ingredient,false,true,false,false
+,OZEMPIC PROMETHAZINE,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC 9 MG TABLET,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,WEGOVY SUBCUTANEOUS,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,SEMAGLUTIDE GLIPIZIDE,1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,SEMAGLUTIDE 0.5MG,1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,SEMAGLUTIDE WITH B12,1,SEMAGLUTIDE,true,drugname_ingredient,false,true,false,false
+,REPAGLINIDE (POST OZEMPIC),1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,WEGOVY .0.25 MG,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,SEMAGLUTLDE,1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,"OZEMPIC (0.25 OR 0.5MG/DOSE),",1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC 0.25 MG/DOSE AND 0.5 MG/DOSE,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC 2 MG/DOSE,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC 1 MG SOLUCION INYECTABLE EN PLUMA PRECARGADA,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,WEGOVY (SEMAGLUTIDE) 0.25MG/0.5ML,1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,RYBELSUS 3MG TABLETS,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+CHROMIUM PICOLINATE\CYANOCOBALAMIN\LEVOCARNITINE\SEMAGLUTIDE,CHROMIUM PICOLINATE\CYANOCOBALAMIN\LEVOCARNITINE\SEMAGLUTIDE,1,SEMAGLUTIDE,true,prod_ai_ingredient,false,true,false,false
+,OZEMPIC 0.25 MG SOLUTION FOR INJECTION IN PRE-FILLED PEN,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,SEMAGLUTIDE UNKNOWN DOSE,1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,WEGOVY SC,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC 2MG PER DOSE (8MG/3ML) PFP,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC 0.25 MG WEEKLY,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,WEGOVY 1 MG/0.5ML PEN INJCTR,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,WEGOVY (SEMAGLUTIDE) 0.5MG/0.5ML,1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,WEGOVY FLEXTOUCH 0.25MG/0.37ML SOLUTION FOR INJECTION 1.5ML PRE-FILLED PENS (NOVO NORDISK LTD),1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC 1,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,WEGOVY SOA,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC PROPRANOLOL,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC TIZANDINE OLLIE MULTIVITAMIN WOMEN^S,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,SEMAGLUTAMIDE,1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,OZEMPIC MULTIDOSE PREFILLED PEN DISPENSES 1MG DOSE,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,"OZEMPIC 1 MG SOLUCION INYECTABLE EN PLUMA PRECARGADA, 1 PLUMA PRECARGADA DE 3 ML +  4 AGUJAS DESECHABLES",1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,SEMAGLUTIDE + VITAMIN B,1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,ALPRAZOLAM/ DOXAZOSIN/ JARDIANCE/ OZEMPIC,1,SEMAGLUTIDE,true,brand_map,false,false,true,false
+,RYBELSUS 14 MG TABLET,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC 2 MG/3 ML,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,SEMAGLUTIDE (LEVURE/SACCHAROMYCES CEREVISIAE)),1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,"OZEMPIC 0,25 MG",1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,SEMAGLUTIDE [OZEMPIC],1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,OZEMPIC Q,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,WEGOVY (SEMAGLUTIDE) 2.4MG/0.5ML,1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,1.5MG SEMAGLUTIDE,1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+NADIDE\SEMAGLUTIDE,NADIDE\SEMAGLUTIDE,1,SEMAGLUTIDE,true,prod_ai_ingredient,false,true,false,false
+,OZEMPIC 0.25 MG OR 0.5 MG (2 MG/3 ML) SUBCUTANEOUS PEN INJECTOR,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,SEMAGLUTIDE SERTRALINE HCL,1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,"OZEMPIC 1 MG INJECTABLE SOLUTION IN A PRE-FILLED PEN, 1 PRE-FILLED PEN",1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,SEMAGLUTIDE14 MG,1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,WEGOVY 1MG/0.5ML,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,WEGOVY INJ 0.5MG,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,"RYBELSUS 14 MG COMPRIMIDOS, 30 COMPRIMIDOS",1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC 2.5/.5,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,WEGOVY 2.4MG/DOSE,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,WEGOVY SINGLE DOSE PREFILLED PEN,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,WEGOVY (SEMAGLUTIDE) 1.7MG/0.5ML,1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,OZEMPIC [SEMAGLUTIDE ((LEVURE/SACCHAROMYCES CEREVISIAE))],1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,SEMAGLUTIDE 0.5MG/0.375ML INJ PEN 1.5ML,1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,OZEMPIC 25 OR,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC 0.5MG QW,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,SEMAGLUTIDE - DOSE AND FREQUENCY UNSPECIFIED,1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,SEMAGLUTIDE 0.5 MG SQ EVERY 7 DAYS,1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,"WEGOVY 0.5MG/,5ML PEN INJECTOR",1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,WEGOVY 0.5 MG SQ WEEKLY,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,WEGOVY 0.25MG/0.5ML INJ ( 4 PENS),1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,RYBELSUS 3 MG TABLET,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC 0.25MG-O.5MG/DOSE 3ML PEN,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC? (SEMAGLUTIDE),1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,WEGOVY,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC 1 MG/DOSE (4 MG/3 ML) PEN INJECTOR,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,C-SEMAGLUTIDE,1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,OZEMPIC 0.5 MG/ML; 1 MG SQ WEEKLY,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC 0.25MG SQ WEEKLY,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+CYANOCOBALAMIN\LEVOCARNITINE\SEMAGLUTIDE,CYANOCOBALAMIN\LEVOCARNITINE\SEMAGLUTIDE,1,SEMAGLUTIDE,true,prod_ai_ingredient,false,true,false,false
+,"SEMAGLUTIDE INJVLST 0,5MG/DO / BRAND NAME NOT SPECIFIED",1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,OZEMPIC SOPN,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,SEMAGLUTIDE 1 MG,1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+GLYCINE\METHYLCOBALAMIN\SEMAGLUTIDE,GLYCINE\METHYLCOBALAMIN\SEMAGLUTIDE,1,SEMAGLUTIDE,true,prod_ai_ingredient,false,true,false,false
+,RYBELSUS 7MG TAB,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,RYBELSUS TAB 14MG,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC .50,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,SEMAGLUTIDE 0.25 MG WEEKLY SUBCUTANEOUSLY,1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,WEGOVY (SEMAGLUTIDE) 1MG/0.5ML,1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,"SEMAGLUTIDE, 0.25 OR 0.5MG/DOS, 2 MG/3ML SOLUTION PEN-INJECTOR",1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,WEGOVY FLEXTOUCH 1.7MG/0.75ML SOLUTION FOR INJECTION 3ML PRE-FILLED PENS (NOVO NORDISK LTD),1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC OR PEN INJCTR,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC 0.5MG WEEKLY,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,RYBELSUS 3MG/DAY,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,RYBELSUS 9 MG COMPRIMIDOS,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC ONCE A WEEK,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,RYBELSUS -SEMAGLUTIDE 3 MG,1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,WEGOVY 2.4 MG SQ EACH WEEK,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC 1 MG/DOSE,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,SEMAGLUTIDE (GENETICAL RECOMBINATION),1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,DUTIDE (SEMAGLUTIDE),1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,OZEMPIC (0.25 OR 0.5 MG/DOSE) SUBCUTANEOUS SOLUTION PEN-INJECTOR,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,SEMAGLUTIDO,1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,"ENTRESTO, VENLAFAXINE, HUMULIN, GLUCERNA, OZEMPIC, AMIODARONE",1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC MULTIDOSE PREFILLED PEN DISPENSED 0.25 MG OR 0.5 MGB DOSE,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,OZEMPIC 2MG INJ PEN,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+,SEMAGLUTIDE TABLET 14MG / BRAND NAME NOT SPECIFIED,1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,SEMAGLUTIDE INJVLST 0.25MG/DO / OZEMPIC 0.25 INJECTION FLUID 1.34MG/ML PEN 1.5ML+TOEB START,1,SEMAGLUTIDE,true,drugname_ingredient,false,false,false,false
+,COMPOUND WEGOVY,1,SEMAGLUTIDE,true,brand_map,false,true,false,false
+,OZEMPIC S/C,1,SEMAGLUTIDE,true,brand_map,false,false,false,false
+TIRZEPATIDE,MOUNJARO,355790,TIRZEPATIDE,true,prod_ai_ingredient,false,false,false,false
+TIRZEPATIDE,ZEPBOUND,223133,TIRZEPATIDE,true,prod_ai_ingredient,false,false,false,false
+TIRZEPATIDE,ZEPBOUND KWIKPEN,9989,TIRZEPATIDE,true,prod_ai_ingredient,false,false,false,false
+TIRZEPATIDE,TIRZEPATIDE,4909,TIRZEPATIDE,true,prod_ai_ingredient,false,false,false,false
+CYANOCOBALAMIN\TIRZEPATIDE,CYANOCOBALAMIN\TIRZEPATIDE,44,TIRZEPATIDE,true,prod_ai_ingredient,false,true,false,false
+PYRIDOXINE\TIRZEPATIDE,PYRIDOXINE\TIRZEPATIDE,31,TIRZEPATIDE,true,prod_ai_ingredient,false,true,false,false
+,MOUNJARO SUBCUTANEOUS SOLUTION AUTO,31,TIRZEPATIDE,true,brand_map,false,false,false,false
+GLYCINE\TIRZEPATIDE,GLYCINE\TIRZEPATIDE,27,TIRZEPATIDE,true,prod_ai_ingredient,false,true,false,false
+CYANOCOBALAMIN\GLYCINE\TIRZEPATIDE,CYANOCOBALAMIN\GLYCINE\TIRZEPATIDE,27,TIRZEPATIDE,true,prod_ai_ingredient,false,true,false,false
+NIACINAMIDE\TIRZEPATIDE,NIACINAMIDE\TIRZEPATIDE,20,TIRZEPATIDE,true,prod_ai_ingredient,false,true,false,false
+LEVOCARNITINE\TIRZEPATIDE,LEVOCARNITINE\TIRZEPATIDE,15,TIRZEPATIDE,true,prod_ai_ingredient,false,true,false,false
+,MOUNJARO SOA,9,TIRZEPATIDE,true,brand_map,false,false,false,false
+METHYLCOBALAMIN\TIRZEPATIDE,METHYLCOBALAMIN\TIRZEPATIDE,8,TIRZEPATIDE,true,prod_ai_ingredient,false,true,false,false
+,MOUNJARO ATEOS,7,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO,7,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO INJ,6,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO INJ 2.5/0.5,6,TIRZEPATIDE,true,brand_map,false,false,false,false
+,TIRZEPATID,5,TIRZEPATIDE,true,drugname_ingredient,false,false,false,false
+METHYLCOBALAMIN\NADIDE\TIRZEPATIDE,METHYLCOBALAMIN\NADIDE\TIRZEPATIDE,5,TIRZEPATIDE,true,prod_ai_ingredient,false,true,false,false
+GLYCINE\METHYLCOBALAMIN\TIRZEPATIDE,GLYCINE\METHYLCOBALAMIN\TIRZEPATIDE,5,TIRZEPATIDE,true,prod_ai_ingredient,false,true,false,false
+,ZEPBOUND SUBCUTANEOUS SOLUTION AUTO,4,TIRZEPATIDE,true,brand_map,false,false,false,false
+,ZEPBOUND SOA,4,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 12.5,4,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO INJ 7.5/0.5,3,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO SOAJ,3,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 10MG/0.5ML INJ (4 PENS),3,TIRZEPATIDE,true,brand_map,false,false,false,false
+TIRZEPATIDE,MOUNJARO KWIKPEN,3,TIRZEPATIDE,true,prod_ai_ingredient,false,false,false,false
+,MOUNJARO 7.5MG/0.5ML,3,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO SUBCUTANEOUS SOLUTION PEN,3,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 7.5 MG/0.5 PEN INJCTR,3,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO INJ 15MG/0.5,2,TIRZEPATIDE,true,brand_map,false,false,false,false
+,TIRZEPATIDE 7.5 MG SQ WEEKLY,2,TIRZEPATIDE,true,drugname_ingredient,false,false,false,false
+,MOUNJARO KWIKPEN 5MG/0.6ML SOLUTION FOR INJECTION 2.4ML,2,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 7.5 MG/0.5ML,2,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 5 MG/0.5ML PEN INJCTR,2,TIRZEPATIDE,true,brand_map,false,false,false,false
+,ZEPBOUND 2.5 MG (HELPS ASTHMA),2,TIRZEPATIDE,true,brand_map,false,false,false,false
+,ZEPBOUND 10MG/0.5ML PEN INJCTR,2,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO PEN INJCTR,2,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 5 MG/0.5 ML,2,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 2.5 MG/0.5 PEN INJCTR,2,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 2.5 MG INJECTION,2,TIRZEPATIDE,true,brand_map,false,false,false,false
+,TIRZEPATIDE,2,TIRZEPATIDE,true,drugname_ingredient,false,false,false,false
+,MOUNJARO SUBCUTANEOUS SOLUTION PEN AND AUTO,2,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO SUBCUTANEOUS INJECTION 5MG ATEOS,2,TIRZEPATIDE,true,brand_map,false,false,false,false
+,ZEPBOUND 7.5 MG/0.5 PEN INJCTR,2,TIRZEPATIDE,true,brand_map,false,false,false,false
+,ZEPBOUND,2,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO SHOT,2,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 7.5MG/0.5ML INJ (4 PENS),2,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 5 MG/0.5 ML PEN INJECTOR,2,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 15 MG,2,TIRZEPATIDE,true,brand_map,false,false,false,false
+CYANOCOBALAMIN\NADIDE\TIRZEPATIDE,CYANOCOBALAMIN\NADIDE\TIRZEPATIDE,2,TIRZEPATIDE,true,prod_ai_ingredient,false,true,false,false
+,OTHER THERAPEUTIC PRODUCTS (MOUNJARO),1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO SOA 7.5/0.5 ML,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 2.5 MG SQ WEEKLY,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 7.5 MG PREDNISONE (TO COMBAT THE FACIAL SWELLING),1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,ZEPBOUND (GLP-1 AGONISTS (INCRETIN MIMETICS)),1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO INJ 5MG/0.,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 5MG WEEKLY,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,ZEPBOUND 2.5 MG/0.5 ML PEN,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,TIRZEPATIDE SUBLINGUAL DROPS,1,TIRZEPATIDE,true,drugname_ingredient,false,false,false,false
+,MOUNJARO 5 MG/0.5ML,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,"MOUNJARO 10/WK,",1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,DRUG NAME: ZEPBOUND?GENERIC NAME: TIRZEPATIDE,1,TIRZEPATIDE,true,drugname_ingredient,false,false,false,false
+,MOUNJARO 10 MG SQ WEEKLY,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 7.5MG/0.5ML ONCE WEEKLY,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,TIRZEPATIDE (NON-EMPOWER PRODUCT),1,TIRZEPATIDE,true,drugname_ingredient,false,false,false,false
+,MOUNJARO 2.5MG/0.5ML INJ,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+LEVOCARNITINE\PYRIDOXINE\TIRZEPATIDE,LEVOCARNITINE\PYRIDOXINE\TIRZEPATIDE,1,TIRZEPATIDE,true,prod_ai_ingredient,false,true,false,false
+,MOUNJARO SOP,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 12.5/0.5,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,ZEPBOUND 10MG/0.5ML INJ (4 PF PENS),1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,TIRZEPITIDE (MOUNJARO),1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 10MG/0.5ML,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,"TOPIRAMATE, TRAZODONE, MOUNJARO",1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 7.5MG/0.5ML INJ,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 5MG/0.5ML INJ (4 PENS),1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,CHOLINE\INOSITOL\METHIONINE\METHYLCOBALAMIN\TIRZEPATIDE,1,TIRZEPATIDE,true,drugname_ingredient,false,true,false,false
+,"TIRZEPATIDE INJECTIONS (PROVIDED BY REVOLUTION SPA, UNCLEAR SOURCE)",1,TIRZEPATIDE,true,drugname_ingredient,false,false,false,false
+,ZEPBOUND 10MG 1X/WEEK,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,ZEPBOUND SOAJ,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 10MG/0.5ML PF PEN,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO SUBCUTANEOUS  SOLUTION AUTO,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO I NJ 1 SMG/0.5,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO S.C.,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO PEN,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,GLP 1 TIRZEPATIDE,1,TIRZEPATIDE,true,drugname_ingredient,false,false,false,false
+,ZEPBOUND 10 MGS,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO SUBCUTANEOUS SOLUTION PEN-,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO (RECENTLY STARTED),1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 10,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO KWIKPEN 5MG/0.6ML SOLUTION FOR  INJECTION 2.4ML PRE-FILLED PENS,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO  INJ,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,STIOLTO ZEPBOUND,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,ZEPBOUND 5 MG/0.5ML PEN INJCTR,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,ZEPBOUND INJ 10/0.5ML,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,ZEPBOUND KWIK PEN SUBCUTANEOUS SOLUT,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 15,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 5MG/0.5MI INJ,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO KWIKPEN 7.5 MG,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+HYDROXOCOBALAMIN\TIRZEPATIDE,HYDROXOCOBALAMIN\TIRZEPATIDE,1,TIRZEPATIDE,true,prod_ai_ingredient,false,false,false,false
+,ZEPBOUND SUBCUTANEOUS SOLUTION,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,ZEPBOUND SOA 5MG/0.5ML,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+CYANOCOBALAMIN\LEVOCARNITINE\TIRZEPATIDE,CYANOCOBALAMIN\LEVOCARNITINE\TIRZEPATIDE,1,TIRZEPATIDE,true,prod_ai_ingredient,false,true,false,false
+,ZEPBOUND INJ.,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 5MG/0.5ML,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,IMOUNJARO,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,"LYRICA, MOUNJARO, MELATONIN, RANEXA, FLUOXETINE",1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,ZEPBOUND 7.5 ML,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 7.5MG/0.5ML INJECTION,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO KWIKPEN 5 MG/DOSE SOLUTION FOR INJECTION IN PRE-FILLED PEN,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 2.5MG/0.5 ML INJ,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,ZEPBOUND 10MG/ 0.5ML PEN INJCTR,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,ZEPBOUND INJECTION 0.5 ML UNDER THE SKIN ONCE WEEKLY FOR WEIGHT LOSS,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,METFORMIN + MOUNJARO,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,ZEPBOUND SUBCUTANEOUS SOLUTION 2.5,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO INJECTION,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,ZEPBOUND 2.5MG/0.5ML INJ (4PF PENS),1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,ZEPBOUND 2.5MG INJECTION,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,TIRZEPATIDE - GLUCAGON-LIKE PEPTIDE-1 RECEPTOR AGONISTS (GLP-1 RA),1,TIRZEPATIDE,true,drugname_ingredient,false,false,false,false
+,MOUNJARO 2.5 MG/0.5 ML AUTOINJECTOR/MOUNJARO 10 MG/0.5 ML AUTOINJECTOR,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO  INJ 12.5/0.5,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,PRALUENT MOUNJARO,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,TIRZEPATIDE 15 MG/0.5 ML  SUBCUTANEOUS SOLUTION,1,TIRZEPATIDE,true,drugname_ingredient,false,false,false,false
+,DRUG NAME: TIRZEPATIDE?GENERIC NAME: TIRZEPATIDE,1,TIRZEPATIDE,true,drugname_ingredient,false,false,false,false
+,MOUNJARO SOAJ 5 MG/0.5ML,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,"MOUNJARO 10 MG/DOSIS KWIKPEN SOLUCION INYECTABLE EN PLUMA PRECARGADA, 1 PLUMA PRECARGADA DE 2,4 ML",1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 12.5MG/0.5 PEN INJCTR,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO ONCE WEEKLY 5MG,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,"MOUNJARO,",1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO SOA 15MG/0.5ML,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 5 MG/ 0.5ML PEN INJCTR,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+CYANOCOBALAMIN\INOSITOL\METHIONINE\TIRZEPATIDE,CYANOCOBALAMIN\INOSITOL\METHIONINE\TIRZEPATIDE,1,TIRZEPATIDE,true,prod_ai_ingredient,false,true,false,false
+,"MELOXICAM, MOUNJARO, REQUIP",1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO TIRZEPATIDE 7.5MG ONCE A WEEK,1,TIRZEPATIDE,true,drugname_ingredient,false,false,false,false
+,ZEPBOUND SOL 15MG/0.5ML,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 10 MG/0.5 ML PRE-FILLED PEN (TIRZEPATIDE),1,TIRZEPATIDE,true,drugname_ingredient,false,false,false,false
+,"MOUNJARO  7.5 MG/0.5 PEN INJCTR,",1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,RETIN-A MICRO SENOKOT TYLENOL VYVANSE ZEPBOUND,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO INJ 1 0MG/0.5,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO INJ 5MG/0.5,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,TIRZEPATIDE (MOUNJARO)  (12.5MG/KG/DAY),1,TIRZEPATIDE,true,drugname_ingredient,false,false,false,false
+,ZEPBOUND 5MG/0.5ML INJ (4 PF PENS),1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,ZEPBOUND 5MG AUTO INJECTOR,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO SOA 2.5MG/0.5ML,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,TIRZEPATIDE 1MG/ML,1,TIRZEPATIDE,true,drugname_ingredient,false,false,false,false
+,MOUNJARO INJ 12.5/0.5,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,TIRZEPATID 5 MG,1,TIRZEPATIDE,true,drugname_ingredient,false,false,false,false
+,MOUNJARO AUTOINJECTOR 2.5M,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO = TIRZEPATIDE,1,TIRZEPATIDE,true,drugname_ingredient,false,false,false,false
+,(MOUNJARO,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 0.5ML,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,ZEPBOUND 2.5MG/0.5ML INJECTION,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,"ANAX, SINEMET, ATORVASTATION,  MOUNJARO, BUMEX",1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 2.5MG INJECTION,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 5MG (NEW TO TREAT TYPE 2 DIABETES),1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 2.5 MG/0.5 ML VIAL,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO KWIPKEN,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,ZEPBOUND 10 MG/0.5 ML,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO MEDICATION,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 12.5MG/0.5ML INJ (4 PENS),1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO SUBCUTANEOUS,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 2.5 MG/0.5 ML,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 7.5 MG,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 10MG/0.5,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,ZEPBOUND 2.5 MG/0.5ML SUBCUTANEOUS SOLUTION AUTO-INJECTOR,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,TIRZEPATIDE (CMPOUNDED),1,TIRZEPATIDE,true,drugname_ingredient,false,true,false,false
+,GLP1 TIRZEPATIDE/NIACINAMIDE,1,TIRZEPATIDE,true,drugname_ingredient,false,true,false,false
+,TIRZEPATIDE W/ CARNITINE,1,TIRZEPATIDE,true,drugname_ingredient,false,true,false,false
+,MOUNJARO 5 MG / 0.5 ML PEN,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO INJ  15MG/0.5,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,ZEPBOUND PEN 15MG/0.5ML,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO INJ 10MG/0.5,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,TIRZEPATIDE (MOUNJARO) 2.5MG PEN,1,TIRZEPATIDE,true,drugname_ingredient,false,false,false,false
+,TIRZEPATIDE 2.5 MG,1,TIRZEPATIDE,true,drugname_ingredient,false,false,false,false
+,INSULIN ZEPBOUND,1,TIRZEPATIDE,true,brand_map,true,false,false,false
+,ZEPBOUND PEN INJECTOR,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO 5MG/0.5ML SC INJECTION,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MOUNJARO PEN INJECTOR,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,ZEPBOUND SUBCUTANEOUS SOLUTION 7.5,1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,",MOUNJARO",1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,"MOUNJARO, MAGNESIUM GLYCINATE, SIMVASTATIN, PREGABALIN",1,TIRZEPATIDE,true,brand_map,false,false,false,false
+,MONJAURO (TIRZEPATIDE),1,TIRZEPATIDE,true,drugname_ingredient,false,false,false,false

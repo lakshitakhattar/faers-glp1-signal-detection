@@ -1,0 +1,241 @@
+quarter,cases,drug_cases,drug,term,source,pct_of_drug_cases,drug_display
+2023-Q1,583,4796,TIRZEPATIDE,Nausea,top5_signal,12.16,Tirzepatide (GIP/GLP-1)
+2023-Q2,679,5112,TIRZEPATIDE,Nausea,top5_signal,13.28,Tirzepatide (GIP/GLP-1)
+2023-Q3,639,5770,TIRZEPATIDE,Nausea,top5_signal,11.07,Tirzepatide (GIP/GLP-1)
+2023-Q4,478,4610,TIRZEPATIDE,Nausea,top5_signal,10.37,Tirzepatide (GIP/GLP-1)
+2024-Q1,657,6714,TIRZEPATIDE,Nausea,top5_signal,9.786,Tirzepatide (GIP/GLP-1)
+2024-Q2,689,7347,TIRZEPATIDE,Nausea,top5_signal,9.378,Tirzepatide (GIP/GLP-1)
+2024-Q3,838,8616,TIRZEPATIDE,Nausea,top5_signal,9.726,Tirzepatide (GIP/GLP-1)
+2024-Q4,812,9094,TIRZEPATIDE,Nausea,top5_signal,8.929,Tirzepatide (GIP/GLP-1)
+2025-Q1,999,11128,TIRZEPATIDE,Nausea,top5_signal,8.977,Tirzepatide (GIP/GLP-1)
+2025-Q2,1391,14987,TIRZEPATIDE,Nausea,top5_signal,9.281,Tirzepatide (GIP/GLP-1)
+2025-Q3,1734,16968,TIRZEPATIDE,Nausea,top5_signal,10.22,Tirzepatide (GIP/GLP-1)
+2025-Q4,1669,16462,TIRZEPATIDE,Nausea,top5_signal,10.14,Tirzepatide (GIP/GLP-1)
+2026-Q1,2192,18467,TIRZEPATIDE,Nausea,top5_signal,11.87,Tirzepatide (GIP/GLP-1)
+2026-Q2,2705,18773,TIRZEPATIDE,Nausea,top5_signal,14.41,Tirzepatide (GIP/GLP-1)
+2026-Q3,2460,18788,TIRZEPATIDE,Nausea,top5_signal,13.09,Tirzepatide (GIP/GLP-1)
+2023-Q1,656,4796,TIRZEPATIDE,Injection site pain,top5_signal,13.68,Tirzepatide (GIP/GLP-1)
+2023-Q2,729,5112,TIRZEPATIDE,Injection site pain,top5_signal,14.26,Tirzepatide (GIP/GLP-1)
+2023-Q3,830,5770,TIRZEPATIDE,Injection site pain,top5_signal,14.38,Tirzepatide (GIP/GLP-1)
+2023-Q4,673,4610,TIRZEPATIDE,Injection site pain,top5_signal,14.6,Tirzepatide (GIP/GLP-1)
+2024-Q1,905,6714,TIRZEPATIDE,Injection site pain,top5_signal,13.48,Tirzepatide (GIP/GLP-1)
+2024-Q2,939,7347,TIRZEPATIDE,Injection site pain,top5_signal,12.78,Tirzepatide (GIP/GLP-1)
+2024-Q3,1111,8616,TIRZEPATIDE,Injection site pain,top5_signal,12.89,Tirzepatide (GIP/GLP-1)
+2024-Q4,984,9094,TIRZEPATIDE,Injection site pain,top5_signal,10.82,Tirzepatide (GIP/GLP-1)
+2025-Q1,1036,11128,TIRZEPATIDE,Injection site pain,top5_signal,9.31,Tirzepatide (GIP/GLP-1)
+2025-Q2,1267,14987,TIRZEPATIDE,Injection site pain,top5_signal,8.454,Tirzepatide (GIP/GLP-1)
+2025-Q3,1289,16968,TIRZEPATIDE,Injection site pain,top5_signal,7.597,Tirzepatide (GIP/GLP-1)
+2025-Q4,1094,16462,TIRZEPATIDE,Injection site pain,top5_signal,6.646,Tirzepatide (GIP/GLP-1)
+2026-Q1,781,18467,TIRZEPATIDE,Injection site pain,top5_signal,4.229,Tirzepatide (GIP/GLP-1)
+2026-Q2,610,18773,TIRZEPATIDE,Injection site pain,top5_signal,3.249,Tirzepatide (GIP/GLP-1)
+2026-Q3,608,18788,TIRZEPATIDE,Injection site pain,top5_signal,3.236,Tirzepatide (GIP/GLP-1)
+2023-Q1,532,2777,SEMAGLUTIDE,Nausea,top5_signal,19.16,Semaglutide
+2023-Q2,169,1077,SEMAGLUTIDE,Nausea,top5_signal,15.69,Semaglutide
+2023-Q3,694,3850,SEMAGLUTIDE,Nausea,top5_signal,18.03,Semaglutide
+2023-Q4,167,1258,SEMAGLUTIDE,Nausea,top5_signal,13.28,Semaglutide
+2024-Q1,620,4453,SEMAGLUTIDE,Nausea,top5_signal,13.92,Semaglutide
+2024-Q2,250,1749,SEMAGLUTIDE,Nausea,top5_signal,14.29,Semaglutide
+2024-Q3,1157,6543,SEMAGLUTIDE,Nausea,top5_signal,17.68,Semaglutide
+2024-Q4,328,2335,SEMAGLUTIDE,Nausea,top5_signal,14.05,Semaglutide
+2025-Q1,405,2759,SEMAGLUTIDE,Nausea,top5_signal,14.68,Semaglutide
+2025-Q2,344,2658,SEMAGLUTIDE,Nausea,top5_signal,12.94,Semaglutide
+2025-Q3,2482,14207,SEMAGLUTIDE,Nausea,top5_signal,17.47,Semaglutide
+2025-Q4,365,3117,SEMAGLUTIDE,Nausea,top5_signal,11.71,Semaglutide
+2026-Q1,414,3406,SEMAGLUTIDE,Nausea,top5_signal,12.16,Semaglutide
+2026-Q2,2129,15896,SEMAGLUTIDE,Nausea,top5_signal,13.39,Semaglutide
+2026-Q3,925,8829,SEMAGLUTIDE,Nausea,top5_signal,10.48,Semaglutide
+2023-Q1,222,4796,TIRZEPATIDE,Diarrhoea,top5_signal,4.629,Tirzepatide (GIP/GLP-1)
+2023-Q2,319,5112,TIRZEPATIDE,Diarrhoea,top5_signal,6.24,Tirzepatide (GIP/GLP-1)
+2023-Q3,302,5770,TIRZEPATIDE,Diarrhoea,top5_signal,5.234,Tirzepatide (GIP/GLP-1)
+2023-Q4,216,4610,TIRZEPATIDE,Diarrhoea,top5_signal,4.685,Tirzepatide (GIP/GLP-1)
+2024-Q1,352,6714,TIRZEPATIDE,Diarrhoea,top5_signal,5.243,Tirzepatide (GIP/GLP-1)
+2024-Q2,339,7347,TIRZEPATIDE,Diarrhoea,top5_signal,4.614,Tirzepatide (GIP/GLP-1)
+2024-Q3,466,8616,TIRZEPATIDE,Diarrhoea,top5_signal,5.409,Tirzepatide (GIP/GLP-1)
+2024-Q4,482,9094,TIRZEPATIDE,Diarrhoea,top5_signal,5.3,Tirzepatide (GIP/GLP-1)
+2025-Q1,602,11128,TIRZEPATIDE,Diarrhoea,top5_signal,5.41,Tirzepatide (GIP/GLP-1)
+2025-Q2,927,14987,TIRZEPATIDE,Diarrhoea,top5_signal,6.185,Tirzepatide (GIP/GLP-1)
+2025-Q3,1081,16968,TIRZEPATIDE,Diarrhoea,top5_signal,6.371,Tirzepatide (GIP/GLP-1)
+2025-Q4,1024,16462,TIRZEPATIDE,Diarrhoea,top5_signal,6.22,Tirzepatide (GIP/GLP-1)
+2026-Q1,1478,18467,TIRZEPATIDE,Diarrhoea,top5_signal,8.003,Tirzepatide (GIP/GLP-1)
+2026-Q2,1631,18773,TIRZEPATIDE,Diarrhoea,top5_signal,8.688,Tirzepatide (GIP/GLP-1)
+2026-Q3,1194,18788,TIRZEPATIDE,Diarrhoea,top5_signal,6.355,Tirzepatide (GIP/GLP-1)
+2023-Q1,225,4796,TIRZEPATIDE,Vomiting,top5_signal,4.691,Tirzepatide (GIP/GLP-1)
+2023-Q2,255,5112,TIRZEPATIDE,Vomiting,top5_signal,4.988,Tirzepatide (GIP/GLP-1)
+2023-Q3,227,5770,TIRZEPATIDE,Vomiting,top5_signal,3.934,Tirzepatide (GIP/GLP-1)
+2023-Q4,176,4610,TIRZEPATIDE,Vomiting,top5_signal,3.818,Tirzepatide (GIP/GLP-1)
+2024-Q1,258,6714,TIRZEPATIDE,Vomiting,top5_signal,3.843,Tirzepatide (GIP/GLP-1)
+2024-Q2,278,7347,TIRZEPATIDE,Vomiting,top5_signal,3.784,Tirzepatide (GIP/GLP-1)
+2024-Q3,437,8616,TIRZEPATIDE,Vomiting,top5_signal,5.072,Tirzepatide (GIP/GLP-1)
+2024-Q4,426,9094,TIRZEPATIDE,Vomiting,top5_signal,4.684,Tirzepatide (GIP/GLP-1)
+2025-Q1,488,11128,TIRZEPATIDE,Vomiting,top5_signal,4.385,Tirzepatide (GIP/GLP-1)
+2025-Q2,729,14987,TIRZEPATIDE,Vomiting,top5_signal,4.864,Tirzepatide (GIP/GLP-1)
+2025-Q3,981,16968,TIRZEPATIDE,Vomiting,top5_signal,5.781,Tirzepatide (GIP/GLP-1)
+2025-Q4,879,16462,TIRZEPATIDE,Vomiting,top5_signal,5.34,Tirzepatide (GIP/GLP-1)
+2026-Q1,1150,18467,TIRZEPATIDE,Vomiting,top5_signal,6.227,Tirzepatide (GIP/GLP-1)
+2026-Q2,1343,18773,TIRZEPATIDE,Vomiting,top5_signal,7.154,Tirzepatide (GIP/GLP-1)
+2026-Q3,1034,18788,TIRZEPATIDE,Vomiting,top5_signal,5.504,Tirzepatide (GIP/GLP-1)
+2023-Q1,31,10767,GLP-1 RA (class),Gastroparesis,esi_class,0.2879,GLP-1 RA class
+2023-Q2,42,8981,GLP-1 RA (class),Gastroparesis,esi_class,0.4677,GLP-1 RA class
+2023-Q3,100,12142,GLP-1 RA (class),Gastroparesis,esi_class,0.8236,GLP-1 RA class
+2023-Q4,70,7976,GLP-1 RA (class),Gastroparesis,esi_class,0.8776,GLP-1 RA class
+2024-Q1,184,13656,GLP-1 RA (class),Gastroparesis,esi_class,1.347,GLP-1 RA class
+2024-Q2,88,11254,GLP-1 RA (class),Gastroparesis,esi_class,0.7819,GLP-1 RA class
+2024-Q3,487,16931,GLP-1 RA (class),Gastroparesis,esi_class,2.876,GLP-1 RA class
+2024-Q4,220,12973,GLP-1 RA (class),Gastroparesis,esi_class,1.696,GLP-1 RA class
+2025-Q1,353,15737,GLP-1 RA (class),Gastroparesis,esi_class,2.243,GLP-1 RA class
+2025-Q2,225,18998,GLP-1 RA (class),Gastroparesis,esi_class,1.184,GLP-1 RA class
+2025-Q3,1688,32293,GLP-1 RA (class),Gastroparesis,esi_class,5.227,GLP-1 RA class
+2025-Q4,249,20729,GLP-1 RA (class),Gastroparesis,esi_class,1.201,GLP-1 RA class
+2026-Q1,428,23115,GLP-1 RA (class),Gastroparesis,esi_class,1.852,GLP-1 RA class
+2026-Q2,1030,35723,GLP-1 RA (class),Gastroparesis,esi_class,2.883,GLP-1 RA class
+2026-Q3,905,28875,GLP-1 RA (class),Gastroparesis,esi_class,3.134,GLP-1 RA class
+2023-Q1,164,10767,GLP-1 RA (class),Pancreatitis,esi_class,1.523,GLP-1 RA class
+2023-Q2,129,8981,GLP-1 RA (class),Pancreatitis,esi_class,1.436,GLP-1 RA class
+2023-Q3,195,12142,GLP-1 RA (class),Pancreatitis,esi_class,1.606,GLP-1 RA class
+2023-Q4,140,7976,GLP-1 RA (class),Pancreatitis,esi_class,1.755,GLP-1 RA class
+2024-Q1,295,13656,GLP-1 RA (class),Pancreatitis,esi_class,2.16,GLP-1 RA class
+2024-Q2,186,11254,GLP-1 RA (class),Pancreatitis,esi_class,1.653,GLP-1 RA class
+2024-Q3,267,16931,GLP-1 RA (class),Pancreatitis,esi_class,1.577,GLP-1 RA class
+2024-Q4,190,12973,GLP-1 RA (class),Pancreatitis,esi_class,1.465,GLP-1 RA class
+2025-Q1,221,15737,GLP-1 RA (class),Pancreatitis,esi_class,1.404,GLP-1 RA class
+2025-Q2,251,18998,GLP-1 RA (class),Pancreatitis,esi_class,1.321,GLP-1 RA class
+2025-Q3,558,32293,GLP-1 RA (class),Pancreatitis,esi_class,1.728,GLP-1 RA class
+2025-Q4,250,20729,GLP-1 RA (class),Pancreatitis,esi_class,1.206,GLP-1 RA class
+2026-Q1,255,23115,GLP-1 RA (class),Pancreatitis,esi_class,1.103,GLP-1 RA class
+2026-Q2,415,35723,GLP-1 RA (class),Pancreatitis,esi_class,1.162,GLP-1 RA class
+2026-Q3,265,28875,GLP-1 RA (class),Pancreatitis,esi_class,0.9177,GLP-1 RA class
+2023-Q1,84,10767,GLP-1 RA (class),Alopecia,esi_class,0.7802,GLP-1 RA class
+2023-Q2,74,8981,GLP-1 RA (class),Alopecia,esi_class,0.824,GLP-1 RA class
+2023-Q3,115,12142,GLP-1 RA (class),Alopecia,esi_class,0.9471,GLP-1 RA class
+2023-Q4,61,7976,GLP-1 RA (class),Alopecia,esi_class,0.7648,GLP-1 RA class
+2024-Q1,184,13656,GLP-1 RA (class),Alopecia,esi_class,1.347,GLP-1 RA class
+2024-Q2,95,11254,GLP-1 RA (class),Alopecia,esi_class,0.8441,GLP-1 RA class
+2024-Q3,187,16931,GLP-1 RA (class),Alopecia,esi_class,1.104,GLP-1 RA class
+2024-Q4,106,12973,GLP-1 RA (class),Alopecia,esi_class,0.8171,GLP-1 RA class
+2025-Q1,189,15737,GLP-1 RA (class),Alopecia,esi_class,1.201,GLP-1 RA class
+2025-Q2,280,18998,GLP-1 RA (class),Alopecia,esi_class,1.474,GLP-1 RA class
+2025-Q3,391,32293,GLP-1 RA (class),Alopecia,esi_class,1.211,GLP-1 RA class
+2025-Q4,411,20729,GLP-1 RA (class),Alopecia,esi_class,1.983,GLP-1 RA class
+2026-Q1,540,23115,GLP-1 RA (class),Alopecia,esi_class,2.336,GLP-1 RA class
+2026-Q2,657,35723,GLP-1 RA (class),Alopecia,esi_class,1.839,GLP-1 RA class
+2026-Q3,477,28875,GLP-1 RA (class),Alopecia,esi_class,1.652,GLP-1 RA class
+2023-Q1,29,10767,GLP-1 RA (class),Suicidal ideation / behaviour,esi_class,0.2693,GLP-1 RA class
+2023-Q2,40,8981,GLP-1 RA (class),Suicidal ideation / behaviour,esi_class,0.4454,GLP-1 RA class
+2023-Q3,106,12142,GLP-1 RA (class),Suicidal ideation / behaviour,esi_class,0.873,GLP-1 RA class
+2023-Q4,106,7976,GLP-1 RA (class),Suicidal ideation / behaviour,esi_class,1.329,GLP-1 RA class
+2024-Q1,104,13656,GLP-1 RA (class),Suicidal ideation / behaviour,esi_class,0.7616,GLP-1 RA class
+2024-Q2,98,11254,GLP-1 RA (class),Suicidal ideation / behaviour,esi_class,0.8708,GLP-1 RA class
+2024-Q3,109,16931,GLP-1 RA (class),Suicidal ideation / behaviour,esi_class,0.6438,GLP-1 RA class
+2024-Q4,99,12973,GLP-1 RA (class),Suicidal ideation / behaviour,esi_class,0.7631,GLP-1 RA class
+2025-Q1,105,15737,GLP-1 RA (class),Suicidal ideation / behaviour,esi_class,0.6672,GLP-1 RA class
+2025-Q2,111,18998,GLP-1 RA (class),Suicidal ideation / behaviour,esi_class,0.5843,GLP-1 RA class
+2025-Q3,119,32293,GLP-1 RA (class),Suicidal ideation / behaviour,esi_class,0.3685,GLP-1 RA class
+2025-Q4,105,20729,GLP-1 RA (class),Suicidal ideation / behaviour,esi_class,0.5065,GLP-1 RA class
+2026-Q1,106,23115,GLP-1 RA (class),Suicidal ideation / behaviour,esi_class,0.4586,GLP-1 RA class
+2026-Q2,195,35723,GLP-1 RA (class),Suicidal ideation / behaviour,esi_class,0.5459,GLP-1 RA class
+2026-Q3,102,28875,GLP-1 RA (class),Suicidal ideation / behaviour,esi_class,0.3532,GLP-1 RA class
+2023-Q1,3,10767,GLP-1 RA (class),Pulmonary aspiration,esi_class,0.02786,GLP-1 RA class
+2023-Q2,10,8981,GLP-1 RA (class),Pulmonary aspiration,esi_class,0.1113,GLP-1 RA class
+2023-Q3,13,12142,GLP-1 RA (class),Pulmonary aspiration,esi_class,0.1071,GLP-1 RA class
+2023-Q4,7,7976,GLP-1 RA (class),Pulmonary aspiration,esi_class,0.08776,GLP-1 RA class
+2024-Q1,12,13656,GLP-1 RA (class),Pulmonary aspiration,esi_class,0.08787,GLP-1 RA class
+2024-Q2,20,11254,GLP-1 RA (class),Pulmonary aspiration,esi_class,0.1777,GLP-1 RA class
+2024-Q3,15,16931,GLP-1 RA (class),Pulmonary aspiration,esi_class,0.08859,GLP-1 RA class
+2024-Q4,15,12973,GLP-1 RA (class),Pulmonary aspiration,esi_class,0.1156,GLP-1 RA class
+2025-Q1,17,15737,GLP-1 RA (class),Pulmonary aspiration,esi_class,0.108,GLP-1 RA class
+2025-Q2,25,18998,GLP-1 RA (class),Pulmonary aspiration,esi_class,0.1316,GLP-1 RA class
+2025-Q3,28,32293,GLP-1 RA (class),Pulmonary aspiration,esi_class,0.08671,GLP-1 RA class
+2025-Q4,14,20729,GLP-1 RA (class),Pulmonary aspiration,esi_class,0.06754,GLP-1 RA class
+2026-Q1,14,23115,GLP-1 RA (class),Pulmonary aspiration,esi_class,0.06057,GLP-1 RA class
+2026-Q2,30,35723,GLP-1 RA (class),Pulmonary aspiration,esi_class,0.08398,GLP-1 RA class
+2026-Q3,23,28875,GLP-1 RA (class),Pulmonary aspiration,esi_class,0.07965,GLP-1 RA class
+2023-Q1,231,10767,GLP-1 RA (class),Hypoglycaemia,esi_class,2.145,GLP-1 RA class
+2023-Q2,213,8981,GLP-1 RA (class),Hypoglycaemia,esi_class,2.372,GLP-1 RA class
+2023-Q3,224,12142,GLP-1 RA (class),Hypoglycaemia,esi_class,1.845,GLP-1 RA class
+2023-Q4,162,7976,GLP-1 RA (class),Hypoglycaemia,esi_class,2.031,GLP-1 RA class
+2024-Q1,253,13656,GLP-1 RA (class),Hypoglycaemia,esi_class,1.853,GLP-1 RA class
+2024-Q2,211,11254,GLP-1 RA (class),Hypoglycaemia,esi_class,1.875,GLP-1 RA class
+2024-Q3,269,16931,GLP-1 RA (class),Hypoglycaemia,esi_class,1.589,GLP-1 RA class
+2024-Q4,211,12973,GLP-1 RA (class),Hypoglycaemia,esi_class,1.626,GLP-1 RA class
+2025-Q1,181,15737,GLP-1 RA (class),Hypoglycaemia,esi_class,1.15,GLP-1 RA class
+2025-Q2,257,18998,GLP-1 RA (class),Hypoglycaemia,esi_class,1.353,GLP-1 RA class
+2025-Q3,457,32293,GLP-1 RA (class),Hypoglycaemia,esi_class,1.415,GLP-1 RA class
+2025-Q4,250,20729,GLP-1 RA (class),Hypoglycaemia,esi_class,1.206,GLP-1 RA class
+2026-Q1,226,23115,GLP-1 RA (class),Hypoglycaemia,esi_class,0.9777,GLP-1 RA class
+2026-Q2,445,35723,GLP-1 RA (class),Hypoglycaemia,esi_class,1.246,GLP-1 RA class
+2026-Q3,275,28875,GLP-1 RA (class),Hypoglycaemia,esi_class,0.9524,GLP-1 RA class
+2023-Q1,32,10767,GLP-1 RA (class),Intestinal obstruction / ileus,esi_class,0.2972,GLP-1 RA class
+2023-Q2,40,8981,GLP-1 RA (class),Intestinal obstruction / ileus,esi_class,0.4454,GLP-1 RA class
+2023-Q3,39,12142,GLP-1 RA (class),Intestinal obstruction / ileus,esi_class,0.3212,GLP-1 RA class
+2023-Q4,96,7976,GLP-1 RA (class),Intestinal obstruction / ileus,esi_class,1.204,GLP-1 RA class
+2024-Q1,98,13656,GLP-1 RA (class),Intestinal obstruction / ileus,esi_class,0.7176,GLP-1 RA class
+2024-Q2,96,11254,GLP-1 RA (class),Intestinal obstruction / ileus,esi_class,0.853,GLP-1 RA class
+2024-Q3,241,16931,GLP-1 RA (class),Intestinal obstruction / ileus,esi_class,1.423,GLP-1 RA class
+2024-Q4,190,12973,GLP-1 RA (class),Intestinal obstruction / ileus,esi_class,1.465,GLP-1 RA class
+2025-Q1,209,15737,GLP-1 RA (class),Intestinal obstruction / ileus,esi_class,1.328,GLP-1 RA class
+2025-Q2,189,18998,GLP-1 RA (class),Intestinal obstruction / ileus,esi_class,0.9948,GLP-1 RA class
+2025-Q3,480,32293,GLP-1 RA (class),Intestinal obstruction / ileus,esi_class,1.486,GLP-1 RA class
+2025-Q4,247,20729,GLP-1 RA (class),Intestinal obstruction / ileus,esi_class,1.192,GLP-1 RA class
+2026-Q1,223,23115,GLP-1 RA (class),Intestinal obstruction / ileus,esi_class,0.9647,GLP-1 RA class
+2026-Q2,412,35723,GLP-1 RA (class),Intestinal obstruction / ileus,esi_class,1.153,GLP-1 RA class
+2026-Q3,405,28875,GLP-1 RA (class),Intestinal obstruction / ileus,esi_class,1.403,GLP-1 RA class
+2023-Q1,1,10767,GLP-1 RA (class),NAION / optic ischaemic neuropathy,esi_class,0.009288,GLP-1 RA class
+2023-Q2,0,8981,GLP-1 RA (class),NAION / optic ischaemic neuropathy,esi_class,0,GLP-1 RA class
+2023-Q3,0,12142,GLP-1 RA (class),NAION / optic ischaemic neuropathy,esi_class,0,GLP-1 RA class
+2023-Q4,0,7976,GLP-1 RA (class),NAION / optic ischaemic neuropathy,esi_class,0,GLP-1 RA class
+2024-Q1,3,13656,GLP-1 RA (class),NAION / optic ischaemic neuropathy,esi_class,0.02197,GLP-1 RA class
+2024-Q2,4,11254,GLP-1 RA (class),NAION / optic ischaemic neuropathy,esi_class,0.03554,GLP-1 RA class
+2024-Q3,43,16931,GLP-1 RA (class),NAION / optic ischaemic neuropathy,esi_class,0.254,GLP-1 RA class
+2024-Q4,46,12973,GLP-1 RA (class),NAION / optic ischaemic neuropathy,esi_class,0.3546,GLP-1 RA class
+2025-Q1,80,15737,GLP-1 RA (class),NAION / optic ischaemic neuropathy,esi_class,0.5084,GLP-1 RA class
+2025-Q2,111,18998,GLP-1 RA (class),NAION / optic ischaemic neuropathy,esi_class,0.5843,GLP-1 RA class
+2025-Q3,175,32293,GLP-1 RA (class),NAION / optic ischaemic neuropathy,esi_class,0.5419,GLP-1 RA class
+2025-Q4,151,20729,GLP-1 RA (class),NAION / optic ischaemic neuropathy,esi_class,0.7284,GLP-1 RA class
+2026-Q1,181,23115,GLP-1 RA (class),NAION / optic ischaemic neuropathy,esi_class,0.783,GLP-1 RA class
+2026-Q2,224,35723,GLP-1 RA (class),NAION / optic ischaemic neuropathy,esi_class,0.627,GLP-1 RA class
+2026-Q3,308,28875,GLP-1 RA (class),NAION / optic ischaemic neuropathy,esi_class,1.067,GLP-1 RA class
+2023-Q1,22,10767,GLP-1 RA (class),Thyroid cancer / neoplasm,esi_class,0.2043,GLP-1 RA class
+2023-Q2,22,8981,GLP-1 RA (class),Thyroid cancer / neoplasm,esi_class,0.245,GLP-1 RA class
+2023-Q3,32,12142,GLP-1 RA (class),Thyroid cancer / neoplasm,esi_class,0.2635,GLP-1 RA class
+2023-Q4,23,7976,GLP-1 RA (class),Thyroid cancer / neoplasm,esi_class,0.2884,GLP-1 RA class
+2024-Q1,36,13656,GLP-1 RA (class),Thyroid cancer / neoplasm,esi_class,0.2636,GLP-1 RA class
+2024-Q2,18,11254,GLP-1 RA (class),Thyroid cancer / neoplasm,esi_class,0.1599,GLP-1 RA class
+2024-Q3,26,16931,GLP-1 RA (class),Thyroid cancer / neoplasm,esi_class,0.1536,GLP-1 RA class
+2024-Q4,35,12973,GLP-1 RA (class),Thyroid cancer / neoplasm,esi_class,0.2698,GLP-1 RA class
+2025-Q1,41,15737,GLP-1 RA (class),Thyroid cancer / neoplasm,esi_class,0.2605,GLP-1 RA class
+2025-Q2,35,18998,GLP-1 RA (class),Thyroid cancer / neoplasm,esi_class,0.1842,GLP-1 RA class
+2025-Q3,44,32293,GLP-1 RA (class),Thyroid cancer / neoplasm,esi_class,0.1363,GLP-1 RA class
+2025-Q4,48,20729,GLP-1 RA (class),Thyroid cancer / neoplasm,esi_class,0.2316,GLP-1 RA class
+2026-Q1,54,23115,GLP-1 RA (class),Thyroid cancer / neoplasm,esi_class,0.2336,GLP-1 RA class
+2026-Q2,45,35723,GLP-1 RA (class),Thyroid cancer / neoplasm,esi_class,0.126,GLP-1 RA class
+2026-Q3,45,28875,GLP-1 RA (class),Thyroid cancer / neoplasm,esi_class,0.1558,GLP-1 RA class
+2023-Q1,71,10767,GLP-1 RA (class),Acute kidney injury,esi_class,0.6594,GLP-1 RA class
+2023-Q2,41,8981,GLP-1 RA (class),Acute kidney injury,esi_class,0.4565,GLP-1 RA class
+2023-Q3,54,12142,GLP-1 RA (class),Acute kidney injury,esi_class,0.4447,GLP-1 RA class
+2023-Q4,54,7976,GLP-1 RA (class),Acute kidney injury,esi_class,0.677,GLP-1 RA class
+2024-Q1,75,13656,GLP-1 RA (class),Acute kidney injury,esi_class,0.5492,GLP-1 RA class
+2024-Q2,38,11254,GLP-1 RA (class),Acute kidney injury,esi_class,0.3377,GLP-1 RA class
+2024-Q3,64,16931,GLP-1 RA (class),Acute kidney injury,esi_class,0.378,GLP-1 RA class
+2024-Q4,76,12973,GLP-1 RA (class),Acute kidney injury,esi_class,0.5858,GLP-1 RA class
+2025-Q1,76,15737,GLP-1 RA (class),Acute kidney injury,esi_class,0.4829,GLP-1 RA class
+2025-Q2,82,18998,GLP-1 RA (class),Acute kidney injury,esi_class,0.4316,GLP-1 RA class
+2025-Q3,121,32293,GLP-1 RA (class),Acute kidney injury,esi_class,0.3747,GLP-1 RA class
+2025-Q4,83,20729,GLP-1 RA (class),Acute kidney injury,esi_class,0.4004,GLP-1 RA class
+2026-Q1,108,23115,GLP-1 RA (class),Acute kidney injury,esi_class,0.4672,GLP-1 RA class
+2026-Q2,137,35723,GLP-1 RA (class),Acute kidney injury,esi_class,0.3835,GLP-1 RA class
+2026-Q3,185,28875,GLP-1 RA (class),Acute kidney injury,esi_class,0.6407,GLP-1 RA class
+2023-Q1,81,10767,GLP-1 RA (class),Cholelithiasis / cholecystitis,esi_class,0.7523,GLP-1 RA class
+2023-Q2,61,8981,GLP-1 RA (class),Cholelithiasis / cholecystitis,esi_class,0.6792,GLP-1 RA class
+2023-Q3,85,12142,GLP-1 RA (class),Cholelithiasis / cholecystitis,esi_class,0.7,GLP-1 RA class
+2023-Q4,67,7976,GLP-1 RA (class),Cholelithiasis / cholecystitis,esi_class,0.84,GLP-1 RA class
+2024-Q1,122,13656,GLP-1 RA (class),Cholelithiasis / cholecystitis,esi_class,0.8934,GLP-1 RA class
+2024-Q2,82,11254,GLP-1 RA (class),Cholelithiasis / cholecystitis,esi_class,0.7286,GLP-1 RA class
+2024-Q3,140,16931,GLP-1 RA (class),Cholelithiasis / cholecystitis,esi_class,0.8269,GLP-1 RA class
+2024-Q4,141,12973,GLP-1 RA (class),Cholelithiasis / cholecystitis,esi_class,1.087,GLP-1 RA class
+2025-Q1,184,15737,GLP-1 RA (class),Cholelithiasis / cholecystitis,esi_class,1.169,GLP-1 RA class
+2025-Q2,136,18998,GLP-1 RA (class),Cholelithiasis / cholecystitis,esi_class,0.7159,GLP-1 RA class
+2025-Q3,419,32293,GLP-1 RA (class),Cholelithiasis / cholecystitis,esi_class,1.297,GLP-1 RA class
+2025-Q4,211,20729,GLP-1 RA (class),Cholelithiasis / cholecystitis,esi_class,1.018,GLP-1 RA class
+2026-Q1,251,23115,GLP-1 RA (class),Cholelithiasis / cholecystitis,esi_class,1.086,GLP-1 RA class
+2026-Q2,343,35723,GLP-1 RA (class),Cholelithiasis / cholecystitis,esi_class,0.9602,GLP-1 RA class
+2026-Q3,249,28875,GLP-1 RA (class),Cholelithiasis / cholecystitis,esi_class,0.8623,GLP-1 RA class

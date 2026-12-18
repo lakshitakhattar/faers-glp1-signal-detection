@@ -1,0 +1,10 @@
+step,table,rows_before,rows_after,removed,note
+1 Deduplicate: keep latest version per caseid,DEMO,6151833,5297424,854409,"5,297,424 distinct caseids in raw DEMO"
+2 Remove FDA-deleted caseids,DEMO,5297424,5269853,27571,"74,576 caseids in deletion files"
+6 Age converted to years; implausible (>120 or unknown unit) set to null,DEMO,5269853,5269853,0,76 ages nulled
+1b Keep DRUG rows of surviving case versions,DRUG,27924656,20596620,7328036,
+"4 Keep suspect drugs only (role_cod PS/SS; drop C, I, DN)",DRUG,20596620,12656878,7939742,
+3 GLP-1 RA suspect rows collapsed to case level,DRUG,711139,273278,437861,distinct cases with any GLP-1 RA as suspect
+1c Keep REAC rows of surviving case versions,REAC,21384204,16375525,5008679,
+5 Normalise PT case/whitespace; distinct case-PT pairs,REAC,16375525,16184512,191013,duplicate PT rows within a case collapsed
+5b Drop cases with no reaction recorded,DEMO,5269853,5269853,0,

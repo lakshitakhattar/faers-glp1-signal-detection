@@ -1,0 +1,352 @@
+analysis,drug,term,a,n_drug,N,ror,ror_lci,ror_uci,prr,ic025,n_methods,signal,drug_display
+main,SEMAGLUTIDE,Thyroid cancer / neoplasm,235,75478,5269853,7.744,6.766,8.864,7.723,2.583,3,True,Semaglutide
+main,SEMAGLUTIDE,Hypoglycaemia,1382,75478,5269853,5.776,5.465,6.104,5.688,2.323,3,True,Semaglutide
+main,SEMAGLUTIDE,Intestinal obstruction / ileus,1973,75478,5269853,8.038,7.668,8.426,7.854,2.762,3,True,Semaglutide
+main,SEMAGLUTIDE,Gastroparesis,4429,75478,5269853,90.74,86.77,94.89,85.47,5.218,3,True,Semaglutide
+main,SEMAGLUTIDE,Suicidal ideation / behaviour,860,75478,5269853,1.339,1.251,1.433,1.335,0.2969,2,True,Semaglutide
+main,SEMAGLUTIDE,Alopecia,811,75478,5269853,1.385,1.292,1.485,1.381,0.3416,2,True,Semaglutide
+main,SEMAGLUTIDE,Pancreatitis,1623,75478,5269853,7.191,6.83,7.572,7.058,2.615,3,True,Semaglutide
+main,SEMAGLUTIDE,NAION / optic ischaemic neuropathy,1125,75478,5269853,121.3,110.1,133.6,119.5,5.343,3,True,Semaglutide
+main,SEMAGLUTIDE,Pulmonary aspiration,135,75478,5269853,1.058,0.8921,1.254,1.057,-0.2057,0,False,Semaglutide
+main,SEMAGLUTIDE,Acute kidney injury,628,75478,5269853,0.9813,0.9066,1.062,0.9814,-0.1584,0,False,Semaglutide
+main,SEMAGLUTIDE,Cholelithiasis / cholecystitis,1241,75478,5269853,8.455,7.968,8.972,8.332,2.817,3,True,Semaglutide
+main,TIRZEPATIDE,Intestinal obstruction / ileus,1074,169472,5269853,1.782,1.676,1.896,1.777,0.6928,2,True,Tirzepatide (GIP/GLP-1)
+main,TIRZEPATIDE,Hypoglycaemia,1896,169472,5269853,3.55,3.384,3.723,3.521,1.627,3,True,Tirzepatide (GIP/GLP-1)
+main,TIRZEPATIDE,Alopecia,2973,169472,5269853,2.363,2.276,2.454,2.339,1.104,3,True,Tirzepatide (GIP/GLP-1)
+main,TIRZEPATIDE,Gastroparesis,1794,169472,5269853,8.789,8.338,9.266,8.707,2.722,3,True,Tirzepatide (GIP/GLP-1)
+main,TIRZEPATIDE,Cholelithiasis / cholecystitis,1190,169472,5269853,3.494,3.29,3.711,3.477,1.59,3,True,Tirzepatide (GIP/GLP-1)
+main,TIRZEPATIDE,Pancreatitis,1822,169472,5269853,3.536,3.368,3.713,3.509,1.621,3,True,Tirzepatide (GIP/GLP-1)
+main,TIRZEPATIDE,NAION / optic ischaemic neuropathy,185,169472,5269853,3.509,3.013,4.086,3.506,1.446,3,True,Tirzepatide (GIP/GLP-1)
+main,TIRZEPATIDE,Pulmonary aspiration,84,169472,5269853,0.2857,0.2305,0.3542,0.2861,-2.128,0,False,Tirzepatide (GIP/GLP-1)
+main,TIRZEPATIDE,Suicidal ideation / behaviour,568,169472,5269853,0.3809,0.3506,0.4139,0.383,-1.493,0,False,Tirzepatide (GIP/GLP-1)
+main,TIRZEPATIDE,Thyroid cancer / neoplasm,228,169472,5269853,3.269,2.851,3.748,3.266,1.381,3,True,Tirzepatide (GIP/GLP-1)
+main,TIRZEPATIDE,Acute kidney injury,496,169472,5269853,0.336,0.3075,0.3672,0.338,-1.681,0,False,Tirzepatide (GIP/GLP-1)
+main,LIRAGLUTIDE,Intestinal obstruction / ileus,144,6324,5269853,6.392,5.415,7.545,6.269,2.338,3,True,Liraglutide
+main,LIRAGLUTIDE,Hypoglycaemia,158,6324,5269853,7.491,6.392,8.778,7.329,2.571,3,True,Liraglutide
+main,LIRAGLUTIDE,NAION / optic ischaemic neuropathy,24,6324,5269853,11.46,7.655,17.16,11.42,2.538,3,True,Liraglutide
+main,LIRAGLUTIDE,Alopecia,29,6324,5269853,0.584,0.4054,0.8412,0.5859,-1.38,0,False,Liraglutide
+main,LIRAGLUTIDE,Cholelithiasis / cholecystitis,186,6324,5269853,14.08,12.15,16.31,13.69,3.464,3,True,Liraglutide
+main,LIRAGLUTIDE,Gastroparesis,498,6324,5269853,59.93,54.54,65.85,55.29,5.478,3,True,Liraglutide
+main,LIRAGLUTIDE,Pulmonary aspiration,10,6324,5269853,0.9339,0.5021,1.737,0.934,-1.171,0,False,Liraglutide
+main,LIRAGLUTIDE,Pancreatitis,167,6324,5269853,8.234,7.056,9.609,8.043,2.71,3,True,Liraglutide
+main,LIRAGLUTIDE,Suicidal ideation / behaviour,83,6324,5269853,1.538,1.239,1.911,1.531,0.2454,2,True,Liraglutide
+main,LIRAGLUTIDE,Acute kidney injury,87,6324,5269853,1.633,1.321,2.018,1.624,0.3384,2,True,Liraglutide
+main,LIRAGLUTIDE,Thyroid cancer / neoplasm,47,6324,5269853,17.26,12.92,23.07,17.14,3.365,3,True,Liraglutide
+main,DULAGLUTIDE,Suicidal ideation / behaviour,53,21821,5269853,0.2806,0.2143,0.3675,0.2824,-2.267,0,False,Dulaglutide
+main,DULAGLUTIDE,Alopecia,76,21821,5269853,0.4423,0.353,0.5541,0.4442,-1.542,0,False,Dulaglutide
+main,DULAGLUTIDE,NAION / optic ischaemic neuropathy,40,21821,5269853,5.56,4.062,7.608,5.551,1.842,3,True,Dulaglutide
+main,DULAGLUTIDE,Pulmonary aspiration,42,21821,5269853,1.138,0.8401,1.541,1.138,-0.3305,0,False,Dulaglutide
+main,DULAGLUTIDE,Pancreatitis,318,21821,5269853,4.516,4.039,5.05,4.465,1.945,3,True,Dulaglutide
+main,DULAGLUTIDE,Thyroid cancer / neoplasm,38,21821,5269853,3.994,2.898,5.505,3.989,1.384,3,True,Dulaglutide
+main,DULAGLUTIDE,Intestinal obstruction / ileus,421,21821,5269853,5.46,4.953,6.02,5.374,2.232,3,True,Dulaglutide
+main,DULAGLUTIDE,Hypoglycaemia,468,21821,5269853,6.501,5.925,7.133,6.383,2.482,3,True,Dulaglutide
+main,DULAGLUTIDE,Cholelithiasis / cholecystitis,192,21821,5269853,4.114,3.565,4.748,4.087,1.763,3,True,Dulaglutide
+main,DULAGLUTIDE,Gastroparesis,1699,21821,5269853,70.3,66.51,74.3,64.9,5.58,3,True,Dulaglutide
+main,DULAGLUTIDE,Acute kidney injury,155,21821,5269853,0.8364,0.7139,0.9798,0.8375,-0.5197,0,False,Dulaglutide
+main,EXENATIDE,Thyroid cancer / neoplasm,7,2775,5269853,5.734,2.728,12.05,5.722,0.8168,3,True,Exenatide
+main,EXENATIDE,Acute kidney injury,4,2775,5269853,0.1688,0.0633,0.4501,0.17,-4.181,0,False,Exenatide
+main,EXENATIDE,Cholelithiasis / cholecystitis,7,2775,5269853,1.157,0.5511,2.43,1.157,-1.107,0,False,Exenatide
+main,EXENATIDE,Pulmonary aspiration,2,2775,5269853,0.4252,0.1063,1.701,0.4256,-3.649,0,False,Exenatide
+main,EXENATIDE,Pancreatitis,9,2775,5269853,0.9795,0.509,1.885,0.9796,-1.167,0,False,Exenatide
+main,EXENATIDE,Alopecia,6,2775,5269853,0.2747,0.1233,0.6121,0.2763,-3.188,0,False,Exenatide
+main,EXENATIDE,Gastroparesis,22,2775,5269853,5.271,3.463,8.023,5.237,1.542,3,True,Exenatide
+main,EXENATIDE,Suicidal ideation / behaviour,5,2775,5269853,0.2086,0.08674,0.5015,0.21,-3.706,0,False,Exenatide
+main,EXENATIDE,Hypoglycaemia,45,2775,5269853,4.792,3.568,6.435,4.73,1.685,3,True,Exenatide
+main,EXENATIDE,Intestinal obstruction / ileus,6,2775,5269853,0.5906,0.265,1.316,0.5914,-2.126,0,False,Exenatide
+main,LIXISENATIDE,Gastroparesis,6,1546,5269853,2.565,1.15,5.721,2.559,-0.2233,2,True,Lixisenatide
+main,LIXISENATIDE,Hypoglycaemia,48,1546,5269853,9.318,6.988,12.43,9.06,2.581,3,True,Lixisenatide
+main,LIXISENATIDE,Intestinal obstruction / ileus,4,1546,5269853,0.7071,0.265,1.887,0.7078,-2.216,0,False,Lixisenatide
+main,LIXISENATIDE,Pancreatitis,8,1546,5269853,1.566,0.7817,3.138,1.563,-0.6154,0,False,Lixisenatide
+main,LIXISENATIDE,Cholelithiasis / cholecystitis,2,1546,5269853,0.5927,0.1481,2.372,0.5932,-3.224,0,False,Lixisenatide
+main,LIXISENATIDE,Alopecia,1,1546,5269853,0.08207,0.01155,0.583,0.08266,-6.853,0,False,Lixisenatide
+main,GLP-1 RA (class),Gastroparesis,6108,273278,5269853,60.51,57.46,63.73,59.18,3.837,3,True,GLP-1 RA class
+main,GLP-1 RA (class),Pancreatitis,3814,273278,5269853,5.173,4.99,5.363,5.115,2.022,3,True,GLP-1 RA class
+main,GLP-1 RA (class),Alopecia,3871,273278,5269853,1.908,1.845,1.972,1.895,0.8034,2,True,GLP-1 RA class
+main,GLP-1 RA (class),Suicidal ideation / behaviour,1546,273278,5269853,0.6455,0.6135,0.6792,0.6475,-0.6841,0,False,GLP-1 RA class
+main,GLP-1 RA (class),Pulmonary aspiration,257,273278,5269853,0.5419,0.4787,0.6135,0.5424,-1.053,0,False,GLP-1 RA class
+main,GLP-1 RA (class),Hypoglycaemia,3943,273278,5269853,5.152,4.972,5.338,5.092,2.017,3,True,GLP-1 RA class
+main,GLP-1 RA (class),Intestinal obstruction / ileus,3006,273278,5269853,3.408,3.277,3.544,3.381,1.529,3,True,GLP-1 RA class
+main,GLP-1 RA (class),NAION / optic ischaemic neuropathy,1327,273278,5269853,54.66,49.1,60.86,54.4,3.753,3,True,GLP-1 RA class
+main,GLP-1 RA (class),Thyroid cancer / neoplasm,533,273278,5269853,5.435,4.934,5.987,5.426,1.994,3,True,GLP-1 RA class
+main,GLP-1 RA (class),Acute kidney injury,1301,273278,5269853,0.5464,0.517,0.5774,0.5485,-0.9234,0,False,GLP-1 RA class
+main,GLP-1 RA (class),Cholelithiasis / cholecystitis,2590,273278,5269853,5.362,5.131,5.602,5.32,2.054,3,True,GLP-1 RA class
+hcp_only,SEMAGLUTIDE,Alopecia,124,18039,2429586,1.08,0.9044,1.289,1.079,-0.1884,0,False,Semaglutide
+hcp_only,SEMAGLUTIDE,Cholelithiasis / cholecystitis,482,18039,2429586,13.35,12.14,14.68,13.02,3.413,3,True,Semaglutide
+hcp_only,SEMAGLUTIDE,Pancreatitis,984,18039,2429586,14.13,13.21,15.11,13.41,3.505,3,True,Semaglutide
+hcp_only,SEMAGLUTIDE,Gastroparesis,283,18039,2429586,44.57,38.94,51.02,43.89,4.781,3,True,Semaglutide
+hcp_only,SEMAGLUTIDE,Pulmonary aspiration,58,18039,2429586,1.29,0.9956,1.671,1.289,-0.07622,0,False,Semaglutide
+hcp_only,SEMAGLUTIDE,NAION / optic ischaemic neuropathy,482,18039,2429586,158,138.5,180.2,153.8,5.918,3,True,Semaglutide
+hcp_only,SEMAGLUTIDE,Hypoglycaemia,358,18039,2429586,6.518,5.856,7.255,6.409,2.438,3,True,Semaglutide
+hcp_only,SEMAGLUTIDE,Intestinal obstruction / ileus,385,18039,2429586,6.162,5.558,6.832,6.052,2.367,3,True,Semaglutide
+hcp_only,SEMAGLUTIDE,Acute kidney injury,440,18039,2429586,1.625,1.477,1.787,1.609,0.5216,2,True,Semaglutide
+hcp_only,SEMAGLUTIDE,Thyroid cancer / neoplasm,141,18039,2429586,21.98,18.39,26.28,21.82,3.873,3,True,Semaglutide
+hcp_only,SEMAGLUTIDE,Suicidal ideation / behaviour,401,18039,2429586,1.85,1.674,2.044,1.831,0.6973,2,True,Semaglutide
+hcp_only,TIRZEPATIDE,NAION / optic ischaemic neuropathy,64,10315,2429586,18.04,13.98,23.28,17.93,3.484,3,True,Tirzepatide (GIP/GLP-1)
+hcp_only,TIRZEPATIDE,Pulmonary aspiration,21,10315,2429586,0.8135,0.5297,1.249,0.8138,-1.022,0,False,Tirzepatide (GIP/GLP-1)
+hcp_only,TIRZEPATIDE,Pancreatitis,277,10315,2429586,6.323,5.603,7.135,6.18,2.385,3,True,Tirzepatide (GIP/GLP-1)
+hcp_only,TIRZEPATIDE,Alopecia,99,10315,2429586,1.514,1.242,1.847,1.509,0.2543,2,True,Tirzepatide (GIP/GLP-1)
+hcp_only,TIRZEPATIDE,Suicidal ideation / behaviour,123,10315,2429586,0.9758,0.8165,1.166,0.9761,-0.3331,0,False,Tirzepatide (GIP/GLP-1)
+hcp_only,TIRZEPATIDE,Gastroparesis,88,10315,2429586,19.69,15.82,24.49,19.53,3.692,3,True,Tirzepatide (GIP/GLP-1)
+hcp_only,TIRZEPATIDE,Intestinal obstruction / ileus,158,10315,2429586,4.294,3.665,5.032,4.244,1.788,3,True,Tirzepatide (GIP/GLP-1)
+hcp_only,TIRZEPATIDE,Hypoglycaemia,202,10315,2429586,6.318,5.487,7.276,6.214,2.353,3,True,Tirzepatide (GIP/GLP-1)
+hcp_only,TIRZEPATIDE,Acute kidney injury,170,10315,2429586,1.084,0.9315,1.262,1.083,-0.1395,0,False,Tirzepatide (GIP/GLP-1)
+hcp_only,TIRZEPATIDE,Thyroid cancer / neoplasm,55,10315,2429586,13.65,10.39,17.92,13.58,3.094,3,True,Tirzepatide (GIP/GLP-1)
+hcp_only,TIRZEPATIDE,Cholelithiasis / cholecystitis,227,10315,2429586,10.44,9.126,11.94,10.23,3.052,3,True,Tirzepatide (GIP/GLP-1)
+hcp_only,LIRAGLUTIDE,Acute kidney injury,69,1737,2429586,2.679,2.105,3.409,2.612,0.9678,3,True,Liraglutide
+hcp_only,LIRAGLUTIDE,Suicidal ideation / behaviour,48,1737,2429586,2.3,1.726,3.065,2.264,0.6793,3,True,Liraglutide
+hcp_only,LIRAGLUTIDE,Pancreatitis,86,1737,2429586,11.76,9.462,14.62,11.23,3.039,3,True,Liraglutide
+hcp_only,LIRAGLUTIDE,Alopecia,7,1737,2429586,0.6307,0.3002,1.325,0.6322,-1.928,0,False,Liraglutide
+hcp_only,LIRAGLUTIDE,Cholelithiasis / cholecystitis,59,1737,2429586,15.86,12.21,20.58,15.35,3.331,3,True,Liraglutide
+hcp_only,LIRAGLUTIDE,Thyroid cancer / neoplasm,23,1737,2429586,33.16,21.87,50.28,32.74,3.571,3,True,Liraglutide
+hcp_only,LIRAGLUTIDE,Gastroparesis,9,1737,2429586,11.13,5.764,21.48,11.07,1.71,3,True,Liraglutide
+hcp_only,LIRAGLUTIDE,Hypoglycaemia,55,1737,2429586,10.18,7.778,13.33,9.893,2.739,3,True,Liraglutide
+hcp_only,LIRAGLUTIDE,Intestinal obstruction / ileus,33,1737,2429586,5.289,3.746,7.469,5.208,1.708,3,True,Liraglutide
+hcp_only,LIRAGLUTIDE,Pulmonary aspiration,6,1737,2429586,1.384,0.6205,3.085,1.382,-0.9902,0,False,Liraglutide
+hcp_only,LIRAGLUTIDE,NAION / optic ischaemic neuropathy,14,1737,2429586,22.23,13.09,37.77,22.06,2.761,3,True,Liraglutide
+hcp_only,DULAGLUTIDE,Suicidal ideation / behaviour,10,1822,2429586,0.4461,0.2396,0.8306,0.4491,-2.193,0,False,Dulaglutide
+hcp_only,DULAGLUTIDE,NAION / optic ischaemic neuropathy,9,1822,2429586,13.51,6.993,26.09,13.44,1.875,3,True,Dulaglutide
+hcp_only,DULAGLUTIDE,Gastroparesis,15,1822,2429586,17.83,10.69,29.73,17.69,2.641,3,True,Dulaglutide
+hcp_only,DULAGLUTIDE,Pancreatitis,90,1822,2429586,11.74,9.489,14.52,11.21,3.048,3,True,Dulaglutide
+hcp_only,DULAGLUTIDE,Alopecia,3,1822,2429586,0.257,0.0828,0.7977,0.2582,-3.86,0,False,Dulaglutide
+hcp_only,DULAGLUTIDE,Hypoglycaemia,60,1822,2429586,10.61,8.196,13.74,10.29,2.819,3,True,Dulaglutide
+hcp_only,DULAGLUTIDE,Intestinal obstruction / ileus,19,1822,2429586,2.873,1.828,4.518,2.854,0.6735,3,True,Dulaglutide
+hcp_only,DULAGLUTIDE,Cholelithiasis / cholecystitis,13,1822,2429586,3.213,1.861,5.548,3.197,0.6233,3,True,Dulaglutide
+hcp_only,DULAGLUTIDE,Thyroid cancer / neoplasm,5,1822,2429586,6.678,2.77,16.1,6.662,0.5711,3,True,Dulaglutide
+hcp_only,DULAGLUTIDE,Acute kidney injury,74,1822,2429586,2.742,2.172,3.461,2.671,1.014,3,True,Dulaglutide
+hcp_only,DULAGLUTIDE,Pulmonary aspiration,23,1822,2429586,5.118,3.389,7.727,5.066,1.519,3,True,Dulaglutide
+hcp_only,EXENATIDE,Hypoglycaemia,7,274,2429586,8.119,3.832,17.2,7.937,1.137,3,True,Exenatide
+hcp_only,EXENATIDE,Alopecia,2,274,2429586,1.146,0.2852,4.608,1.145,-2.439,0,False,Exenatide
+hcp_only,EXENATIDE,Thyroid cancer / neoplasm,6,274,2429586,54.42,24.17,122.5,53.25,1.991,3,True,Exenatide
+hcp_only,EXENATIDE,Suicidal ideation / behaviour,1,274,2429586,0.2962,0.04157,2.11,0.2987,-5.142,0,False,Exenatide
+hcp_only,EXENATIDE,Acute kidney injury,3,274,2429586,0.7161,0.2295,2.234,0.7192,-2.486,0,False,Exenatide
+hcp_only,EXENATIDE,Gastroparesis,1,274,2429586,7.775,1.09,55.44,7.75,-2.53,0,False,Exenatide
+hcp_only,EXENATIDE,Pancreatitis,2,274,2429586,1.648,0.4101,6.626,1.644,-2.051,0,False,Exenatide
+hcp_only,EXENATIDE,Pulmonary aspiration,1,274,2429586,1.462,0.2051,10.42,1.46,-3.443,0,False,Exenatide
+hcp_only,EXENATIDE,Cholelithiasis / cholecystitis,2,274,2429586,3.283,0.8166,13.2,3.266,-1.425,0,False,Exenatide
+hcp_only,LIXISENATIDE,Pancreatitis,4,330,2429586,2.751,1.026,7.376,2.73,-0.5702,1,False,Lixisenatide
+hcp_only,LIXISENATIDE,Intestinal obstruction / ileus,1,330,2429586,0.8276,0.1162,5.894,0.8281,-3.97,0,False,Lixisenatide
+hcp_only,LIXISENATIDE,Hypoglycaemia,13,330,2429586,12.71,7.296,22.14,12.25,2.172,3,True,Lixisenatide
+hcp_only,LIXISENATIDE,Gastroparesis,2,330,2429586,12.95,3.222,52.08,12.88,-0.6619,0,False,Lixisenatide
+hcp_only,GLP-1 RA (class),Pancreatitis,1426,32279,2429586,11.79,11.14,12.48,11.31,3.222,3,True,GLP-1 RA class
+hcp_only,GLP-1 RA (class),Alopecia,234,32279,2429586,1.141,1.002,1.298,1.14,-0.03054,1,False,GLP-1 RA class
+hcp_only,GLP-1 RA (class),NAION / optic ischaemic neuropathy,564,32279,2429586,126.5,110.5,144.8,124.3,5.361,3,True,GLP-1 RA class
+hcp_only,GLP-1 RA (class),Gastroparesis,386,32279,2429586,38.22,33.79,43.22,37.77,4.452,3,True,GLP-1 RA class
+hcp_only,GLP-1 RA (class),Cholelithiasis / cholecystitis,775,32279,2429586,12.64,11.71,13.65,12.36,3.297,3,True,GLP-1 RA class
+hcp_only,GLP-1 RA (class),Thyroid cancer / neoplasm,218,32279,2429586,20.71,17.81,24.07,20.57,3.756,3,True,GLP-1 RA class
+hcp_only,GLP-1 RA (class),Pulmonary aspiration,109,32279,2429586,1.359,1.124,1.642,1.357,0.1145,2,True,GLP-1 RA class
+hcp_only,GLP-1 RA (class),Suicidal ideation / behaviour,579,32279,2429586,1.486,1.368,1.615,1.478,0.4164,2,True,GLP-1 RA class
+hcp_only,GLP-1 RA (class),Acute kidney injury,748,32279,2429586,1.546,1.436,1.663,1.533,0.4849,2,True,GLP-1 RA class
+hcp_only,GLP-1 RA (class),Intestinal obstruction / ileus,592,32279,2429586,5.379,4.945,5.851,5.298,2.185,3,True,GLP-1 RA class
+hcp_only,GLP-1 RA (class),Hypoglycaemia,688,32279,2429586,7.293,6.738,7.892,7.158,2.594,3,True,GLP-1 RA class
+exclude_lawyer,SEMAGLUTIDE,Thyroid cancer / neoplasm,233,74525,5221829,7.773,6.787,8.902,7.752,2.587,3,True,Semaglutide
+exclude_lawyer,SEMAGLUTIDE,Gastroparesis,3703,74525,5221829,93.04,88.57,97.73,88.47,5.237,3,True,Semaglutide
+exclude_lawyer,SEMAGLUTIDE,Hypoglycaemia,1378,74525,5221829,5.786,5.474,6.116,5.697,2.326,3,True,Semaglutide
+exclude_lawyer,SEMAGLUTIDE,Intestinal obstruction / ileus,1753,74525,5221829,7.243,6.892,7.612,7.096,2.626,3,True,Semaglutide
+exclude_lawyer,SEMAGLUTIDE,Acute kidney injury,609,74525,5221829,0.9948,0.918,1.078,0.9948,-0.1412,0,False,Semaglutide
+exclude_lawyer,SEMAGLUTIDE,NAION / optic ischaemic neuropathy,1095,74525,5221829,126.2,114.3,139.4,124.4,5.365,3,True,Semaglutide
+exclude_lawyer,SEMAGLUTIDE,Pancreatitis,1596,74525,5221829,7.114,6.753,7.494,6.983,2.601,3,True,Semaglutide
+exclude_lawyer,SEMAGLUTIDE,Pulmonary aspiration,130,74525,5221829,1.023,0.8601,1.217,1.023,-0.2582,0,False,Semaglutide
+exclude_lawyer,SEMAGLUTIDE,Alopecia,808,74525,5221829,1.397,1.302,1.498,1.392,0.353,2,True,Semaglutide
+exclude_lawyer,SEMAGLUTIDE,Suicidal ideation / behaviour,857,74525,5221829,1.347,1.258,1.442,1.343,0.3053,2,True,Semaglutide
+exclude_lawyer,SEMAGLUTIDE,Cholelithiasis / cholecystitis,1179,74525,5221829,8.094,7.617,8.601,7.982,2.76,3,True,Semaglutide
+exclude_lawyer,TIRZEPATIDE,Gastroparesis,1167,168542,5221829,6.485,6.087,6.91,6.447,2.356,3,True,Tirzepatide (GIP/GLP-1)
+exclude_lawyer,TIRZEPATIDE,Cholelithiasis / cholecystitis,1157,168542,5221829,3.409,3.208,3.624,3.393,1.557,3,True,Tirzepatide (GIP/GLP-1)
+exclude_lawyer,TIRZEPATIDE,Intestinal obstruction / ileus,810,168542,5221829,1.35,1.258,1.449,1.349,0.2992,2,True,Tirzepatide (GIP/GLP-1)
+exclude_lawyer,TIRZEPATIDE,Hypoglycaemia,1894,168542,5221829,3.536,3.371,3.71,3.508,1.622,3,True,Tirzepatide (GIP/GLP-1)
+exclude_lawyer,TIRZEPATIDE,NAION / optic ischaemic neuropathy,151,168542,5221829,2.919,2.47,3.45,2.917,1.18,3,True,Tirzepatide (GIP/GLP-1)
+exclude_lawyer,TIRZEPATIDE,Pancreatitis,1796,168542,5221829,3.481,3.315,3.657,3.455,1.6,3,True,Tirzepatide (GIP/GLP-1)
+exclude_lawyer,TIRZEPATIDE,Suicidal ideation / behaviour,567,168542,5221829,0.3811,0.3508,0.4141,0.3832,-1.493,0,False,Tirzepatide (GIP/GLP-1)
+exclude_lawyer,TIRZEPATIDE,Pulmonary aspiration,81,168542,5221829,0.2748,0.2208,0.342,0.2751,-2.19,0,False,Tirzepatide (GIP/GLP-1)
+exclude_lawyer,TIRZEPATIDE,Thyroid cancer / neoplasm,228,168542,5221829,3.288,2.868,3.77,3.285,1.388,3,True,Tirzepatide (GIP/GLP-1)
+exclude_lawyer,TIRZEPATIDE,Alopecia,2972,168542,5221829,2.374,2.287,2.465,2.35,1.11,3,True,Tirzepatide (GIP/GLP-1)
+exclude_lawyer,TIRZEPATIDE,Acute kidney injury,479,168542,5221829,0.3367,0.3077,0.3685,0.3386,-1.681,0,False,Tirzepatide (GIP/GLP-1)
+exclude_lawyer,LIRAGLUTIDE,Gastroparesis,370,6173,5221829,53.37,47.9,59.45,50.23,5.309,3,True,Liraglutide
+exclude_lawyer,LIRAGLUTIDE,Cholelithiasis / cholecystitis,168,6173,5221829,12.99,11.13,15.15,12.66,3.339,3,True,Liraglutide
+exclude_lawyer,LIRAGLUTIDE,Acute kidney injury,84,6173,5221829,1.667,1.344,2.068,1.658,0.3612,2,True,Liraglutide
+exclude_lawyer,LIRAGLUTIDE,Alopecia,29,6173,5221829,0.5978,0.415,0.8611,0.5997,-1.347,0,False,Liraglutide
+exclude_lawyer,LIRAGLUTIDE,Pancreatitis,161,6173,5221829,8.084,6.908,9.46,7.899,2.679,3,True,Liraglutide
+exclude_lawyer,LIRAGLUTIDE,Hypoglycaemia,158,6173,5221829,7.617,6.499,8.926,7.448,2.594,3,True,Liraglutide
+exclude_lawyer,LIRAGLUTIDE,Intestinal obstruction / ileus,113,6173,5221829,5.181,4.299,6.245,5.105,2.008,3,True,Liraglutide
+exclude_lawyer,LIRAGLUTIDE,NAION / optic ischaemic neuropathy,24,6173,5221829,12.12,8.095,18.15,12.08,2.602,3,True,Liraglutide
+exclude_lawyer,LIRAGLUTIDE,Pulmonary aspiration,9,6173,5221829,0.8543,0.4441,1.643,0.8545,-1.354,0,False,Liraglutide
+exclude_lawyer,LIRAGLUTIDE,Suicidal ideation / behaviour,81,6173,5221829,1.533,1.231,1.909,1.526,0.2359,2,True,Liraglutide
+exclude_lawyer,LIRAGLUTIDE,Thyroid cancer / neoplasm,46,6173,5221829,17.3,12.9,23.18,17.17,3.358,3,True,Liraglutide
+exclude_lawyer,DULAGLUTIDE,Thyroid cancer / neoplasm,37,20650,5221829,4.107,2.967,5.685,4.102,1.414,3,True,Dulaglutide
+exclude_lawyer,DULAGLUTIDE,Pancreatitis,284,20650,5221829,4.228,3.757,4.758,4.184,1.843,3,True,Dulaglutide
+exclude_lawyer,DULAGLUTIDE,Pulmonary aspiration,37,20650,5221829,1.051,0.7605,1.451,1.051,-0.4777,0,False,Dulaglutide
+exclude_lawyer,DULAGLUTIDE,Suicidal ideation / behaviour,48,20650,5221829,0.2677,0.2016,0.3553,0.2694,-2.357,0,False,Dulaglutide
+exclude_lawyer,DULAGLUTIDE,Acute kidney injury,130,20650,5221829,0.7643,0.643,0.9083,0.7658,-0.6726,0,False,Dulaglutide
+exclude_lawyer,DULAGLUTIDE,Gastroparesis,757,20650,5221829,33.87,31.36,36.58,32.67,4.713,3,True,Dulaglutide
+exclude_lawyer,DULAGLUTIDE,Intestinal obstruction / ileus,210,20650,5221829,2.862,2.496,3.281,2.843,1.263,3,True,Dulaglutide
+exclude_lawyer,DULAGLUTIDE,Hypoglycaemia,465,20650,5221829,6.778,6.175,7.439,6.648,2.539,3,True,Dulaglutide
+exclude_lawyer,DULAGLUTIDE,Alopecia,74,20650,5221829,0.4547,0.3618,0.5714,0.4567,-1.508,0,False,Dulaglutide
+exclude_lawyer,DULAGLUTIDE,NAION / optic ischaemic neuropathy,25,20650,5221829,3.756,2.53,5.576,3.753,1.148,3,True,Dulaglutide
+exclude_lawyer,DULAGLUTIDE,Cholelithiasis / cholecystitis,124,20650,5221829,2.785,2.332,3.326,2.774,1.155,3,True,Dulaglutide
+exclude_lawyer,EXENATIDE,Gastroparesis,15,2765,5221829,4.322,2.6,7.182,4.304,1.086,3,True,Exenatide
+exclude_lawyer,EXENATIDE,Alopecia,6,2765,5221829,0.2754,0.1236,0.6137,0.277,-3.184,0,False,Exenatide
+exclude_lawyer,EXENATIDE,Intestinal obstruction / ileus,3,2765,5221829,0.3002,0.09676,0.9316,0.301,-3.649,0,False,Exenatide
+exclude_lawyer,EXENATIDE,Hypoglycaemia,45,2765,5221829,4.77,3.552,6.407,4.709,1.679,3,True,Exenatide
+exclude_lawyer,EXENATIDE,Pulmonary aspiration,2,2765,5221829,0.4235,0.1058,1.694,0.4239,-3.654,0,False,Exenatide
+exclude_lawyer,EXENATIDE,Suicidal ideation / behaviour,5,2765,5221829,0.2086,0.08677,0.5017,0.2101,-3.705,0,False,Exenatide
+exclude_lawyer,EXENATIDE,Thyroid cancer / neoplasm,7,2765,5221829,5.752,2.736,12.09,5.74,0.8199,3,True,Exenatide
+exclude_lawyer,EXENATIDE,Pancreatitis,8,2765,5221829,0.8688,0.434,1.739,0.8691,-1.404,0,False,Exenatide
+exclude_lawyer,EXENATIDE,Cholelithiasis / cholecystitis,6,2765,5221829,0.9956,0.4468,2.219,0.9956,-1.421,0,False,Exenatide
+exclude_lawyer,EXENATIDE,Acute kidney injury,3,2765,5221829,0.1311,0.04225,0.4067,0.132,-4.799,0,False,Exenatide
+exclude_lawyer,LIXISENATIDE,Gastroparesis,5,1544,5221829,2.571,1.068,6.187,2.566,-0.3954,1,False,Lixisenatide
+exclude_lawyer,LIXISENATIDE,Pancreatitis,8,1544,5221829,1.56,0.7785,3.125,1.557,-0.6207,0,False,Lixisenatide
+exclude_lawyer,LIXISENATIDE,Alopecia,1,1544,5221829,0.0821,0.01156,0.5832,0.08269,-6.852,0,False,Lixisenatide
+exclude_lawyer,LIXISENATIDE,Cholelithiasis / cholecystitis,2,1544,5221829,0.5937,0.1483,2.376,0.5943,-3.222,0,False,Lixisenatide
+exclude_lawyer,LIXISENATIDE,Intestinal obstruction / ileus,3,1544,5221829,0.5383,0.1734,1.671,0.5392,-2.862,0,False,Lixisenatide
+exclude_lawyer,LIXISENATIDE,Hypoglycaemia,48,1544,5221829,9.255,6.941,12.34,8.999,2.572,3,True,Lixisenatide
+exclude_lawyer,GLP-1 RA (class),Pancreatitis,3765,271346,5221829,5.101,4.919,5.29,5.044,2.005,3,True,GLP-1 RA class
+exclude_lawyer,GLP-1 RA (class),Thyroid cancer / neoplasm,531,271346,5221829,5.457,4.953,6.013,5.449,1.998,3,True,GLP-1 RA class
+exclude_lawyer,GLP-1 RA (class),Intestinal obstruction / ileus,2573,271346,5221829,2.908,2.789,3.032,2.89,1.33,3,True,GLP-1 RA class
+exclude_lawyer,GLP-1 RA (class),Hypoglycaemia,3937,271346,5221829,5.138,4.958,5.323,5.078,2.014,3,True,GLP-1 RA class
+exclude_lawyer,GLP-1 RA (class),Alopecia,3867,271346,5221829,1.919,1.856,1.984,1.906,0.8107,2,True,GLP-1 RA class
+exclude_lawyer,GLP-1 RA (class),NAION / optic ischaemic neuropathy,1264,271346,5221829,52.77,47.34,58.83,52.53,3.736,3,True,GLP-1 RA class
+exclude_lawyer,GLP-1 RA (class),Suicidal ideation / behaviour,1540,271346,5221829,0.6455,0.6134,0.6792,0.6475,-0.6843,0,False,GLP-1 RA class
+exclude_lawyer,GLP-1 RA (class),Gastroparesis,4709,271346,5221829,46.36,43.95,48.91,45.58,3.731,3,True,GLP-1 RA class
+exclude_lawyer,GLP-1 RA (class),Cholelithiasis / cholecystitis,2503,271346,5221829,5.182,4.957,5.418,5.144,2.015,3,True,GLP-1 RA class
+exclude_lawyer,GLP-1 RA (class),Pulmonary aspiration,249,271346,5221829,0.5242,0.4621,0.5946,0.5246,-1.103,0,False,GLP-1 RA class
+exclude_lawyer,GLP-1 RA (class),Acute kidney injury,1264,271346,5221829,0.5519,0.5218,0.5838,0.554,-0.9108,0,False,GLP-1 RA class
+us_only,SEMAGLUTIDE,Cholelithiasis / cholecystitis,837,61314,3563515,13.22,12.26,14.26,13.06,3.312,3,True,Semaglutide
+us_only,SEMAGLUTIDE,NAION / optic ischaemic neuropathy,634,61314,3563515,134,116.3,154.5,132.7,5.169,3,True,Semaglutide
+us_only,SEMAGLUTIDE,Thyroid cancer / neoplasm,141,61314,3563515,7.336,6.155,8.744,7.322,2.416,3,True,Semaglutide
+us_only,SEMAGLUTIDE,Pancreatitis,1190,61314,3563515,10.46,9.832,11.14,10.28,3.048,3,True,Semaglutide
+us_only,SEMAGLUTIDE,Alopecia,728,61314,3563515,1.593,1.479,1.715,1.586,0.5278,2,True,Semaglutide
+us_only,SEMAGLUTIDE,Acute kidney injury,342,61314,3563515,1.287,1.156,1.433,1.286,0.1762,2,True,Semaglutide
+us_only,SEMAGLUTIDE,Pulmonary aspiration,90,61314,3563515,1.869,1.514,2.305,1.867,0.5237,2,True,Semaglutide
+us_only,SEMAGLUTIDE,Suicidal ideation / behaviour,423,61314,3563515,1.088,0.9879,1.198,1.087,-0.04199,0,False,Semaglutide
+us_only,SEMAGLUTIDE,Hypoglycaemia,1013,61314,3563515,6.451,6.043,6.887,6.361,2.435,3,True,Semaglutide
+us_only,SEMAGLUTIDE,Intestinal obstruction / ileus,1753,61314,3563515,13.47,12.78,14.19,13.11,3.357,3,True,Semaglutide
+us_only,SEMAGLUTIDE,Gastroparesis,4327,61314,3563515,92.77,88.43,97.33,86.3,5.072,3,True,Semaglutide
+us_only,TIRZEPATIDE,Acute kidney injury,282,154445,3563515,0.407,0.3617,0.4579,0.408,-1.451,0,False,Tirzepatide (GIP/GLP-1)
+us_only,TIRZEPATIDE,Alopecia,2847,154445,3563515,2.637,2.536,2.743,2.607,1.223,3,True,Tirzepatide (GIP/GLP-1)
+us_only,TIRZEPATIDE,NAION / optic ischaemic neuropathy,117,154445,3563515,3.271,2.693,3.972,3.269,1.255,3,True,Tirzepatide (GIP/GLP-1)
+us_only,TIRZEPATIDE,Intestinal obstruction / ileus,888,154445,3563515,2.313,2.158,2.479,2.305,1.014,3,True,Tirzepatide (GIP/GLP-1)
+us_only,TIRZEPATIDE,Hypoglycaemia,1544,154445,3563515,4.009,3.797,4.233,3.979,1.732,3,True,Tirzepatide (GIP/GLP-1)
+us_only,TIRZEPATIDE,Cholelithiasis / cholecystitis,582,154445,3563515,3.288,3.014,3.588,3.28,1.438,3,True,Tirzepatide (GIP/GLP-1)
+us_only,TIRZEPATIDE,Thyroid cancer / neoplasm,149,154445,3563515,3.014,2.539,3.577,3.012,1.191,3,True,Tirzepatide (GIP/GLP-1)
+us_only,TIRZEPATIDE,Pulmonary aspiration,44,154445,3563515,0.3468,0.2575,0.4671,0.347,-1.977,0,False,Tirzepatide (GIP/GLP-1)
+us_only,TIRZEPATIDE,Gastroparesis,1708,154445,3563515,6.942,6.573,7.331,6.876,2.372,3,True,Tirzepatide (GIP/GLP-1)
+us_only,TIRZEPATIDE,Suicidal ideation / behaviour,282,154445,3563515,0.2771,0.2463,0.3116,0.2784,-1.994,0,False,Tirzepatide (GIP/GLP-1)
+us_only,TIRZEPATIDE,Pancreatitis,1316,154445,3563515,4.508,4.248,4.785,4.479,1.868,3,True,Tirzepatide (GIP/GLP-1)
+us_only,LIRAGLUTIDE,Pancreatitis,82,3869,3563515,9.962,7.996,12.41,9.772,2.835,3,True,Liraglutide
+us_only,LIRAGLUTIDE,Hypoglycaemia,54,3869,3563515,4.997,3.817,6.541,4.941,1.796,3,True,Liraglutide
+us_only,LIRAGLUTIDE,Intestinal obstruction / ileus,116,3869,3563515,11.83,9.825,14.25,11.51,3.138,3,True,Liraglutide
+us_only,LIRAGLUTIDE,Thyroid cancer / neoplasm,13,3869,3563515,9.769,5.651,16.89,9.74,1.931,3,True,Liraglutide
+us_only,LIRAGLUTIDE,NAION / optic ischaemic neuropathy,9,3869,3563515,9.24,4.788,17.83,9.221,1.539,3,True,Liraglutide
+us_only,LIRAGLUTIDE,Alopecia,19,3869,3563515,0.6474,0.4124,1.016,0.6491,-1.38,0,False,Liraglutide
+us_only,LIRAGLUTIDE,Acute kidney injury,21,3869,3563515,1.247,0.8116,1.915,1.245,-0.4239,0,False,Liraglutide
+us_only,LIRAGLUTIDE,Suicidal ideation / behaviour,27,3869,3563515,1.099,0.7526,1.605,1.098,-0.5104,0,False,Liraglutide
+us_only,LIRAGLUTIDE,Gastroparesis,487,3869,3563515,76.31,69.19,84.17,66.83,5.725,3,True,Liraglutide
+us_only,LIRAGLUTIDE,Pulmonary aspiration,4,3869,3563515,1.297,0.486,3.459,1.296,-1.438,0,False,Liraglutide
+us_only,LIRAGLUTIDE,Cholelithiasis / cholecystitis,83,3869,3563515,17.65,14.17,21.98,17.29,3.591,3,True,Liraglutide
+us_only,DULAGLUTIDE,Alopecia,73,20378,3563515,0.4703,0.3737,0.5921,0.4722,-1.461,0,False,Dulaglutide
+us_only,DULAGLUTIDE,NAION / optic ischaemic neuropathy,22,20378,3563515,4.326,2.833,6.605,4.322,1.27,3,True,Dulaglutide
+us_only,DULAGLUTIDE,Hypoglycaemia,394,20378,3563515,7.171,6.477,7.938,7.051,2.592,3,True,Dulaglutide
+us_only,DULAGLUTIDE,Intestinal obstruction / ileus,389,20378,3563515,7.641,6.897,8.465,7.514,2.678,3,True,Dulaglutide
+us_only,DULAGLUTIDE,Thyroid cancer / neoplasm,29,20378,3563515,4.165,2.881,6.021,4.16,1.337,3,True,Dulaglutide
+us_only,DULAGLUTIDE,Gastroparesis,1690,20378,3563515,58.16,54.97,61.53,53.42,5.264,3,True,Dulaglutide
+us_only,DULAGLUTIDE,Pancreatitis,238,20378,3563515,5.524,4.851,6.289,5.471,2.188,3,True,Dulaglutide
+us_only,DULAGLUTIDE,Pulmonary aspiration,14,20378,3563515,0.8603,0.5088,1.455,0.8604,-1.112,0,False,Dulaglutide
+us_only,DULAGLUTIDE,Acute kidney injury,76,20378,3563515,0.8541,0.6815,1.071,0.8547,-0.6043,0,False,Dulaglutide
+us_only,DULAGLUTIDE,Suicidal ideation / behaviour,24,20378,3563515,0.1835,0.123,0.2739,0.1845,-3.091,0,False,Dulaglutide
+us_only,DULAGLUTIDE,Cholelithiasis / cholecystitis,154,20378,3563515,6.202,5.278,7.287,6.163,2.292,3,True,Dulaglutide
+us_only,EXENATIDE,Gastroparesis,22,2708,3563515,4.06,2.667,6.181,4.035,1.201,3,True,Exenatide
+us_only,EXENATIDE,Intestinal obstruction / ileus,5,2708,3563515,0.7,0.291,1.684,0.7005,-2.036,0,False,Exenatide
+us_only,EXENATIDE,Hypoglycaemia,41,2708,3563515,5.422,3.98,7.385,5.355,1.823,3,True,Exenatide
+us_only,EXENATIDE,Pulmonary aspiration,2,2708,3563515,0.9256,0.2313,3.705,0.9257,-2.683,0,False,Exenatide
+us_only,EXENATIDE,Suicidal ideation / behaviour,2,2708,3563515,0.1155,0.02887,0.4621,0.1162,-5.417,0,False,Exenatide
+us_only,EXENATIDE,Cholelithiasis / cholecystitis,6,2708,3563515,1.758,0.7885,3.918,1.756,-0.6851,0,False,Exenatide
+us_only,EXENATIDE,Thyroid cancer / neoplasm,5,2708,3563515,5.327,2.212,12.83,5.319,0.3681,3,True,Exenatide
+us_only,EXENATIDE,Alopecia,5,2708,3563515,0.2426,0.1009,0.5834,0.244,-3.494,0,False,Exenatide
+us_only,EXENATIDE,Pancreatitis,6,2708,3563515,1.012,0.4541,2.255,1.012,-1.399,0,False,Exenatide
+us_only,EXENATIDE,Acute kidney injury,2,2708,3563515,0.1687,0.04216,0.6748,0.1693,-4.893,0,False,Exenatide
+us_only,LIXISENATIDE,Intestinal obstruction / ileus,3,1403,3563515,0.811,0.2612,2.518,0.8114,-2.331,0,False,Lixisenatide
+us_only,LIXISENATIDE,Hypoglycaemia,36,1403,3563515,9.287,6.666,12.94,9.074,2.471,3,True,Lixisenatide
+us_only,LIXISENATIDE,Pancreatitis,3,1403,3563515,0.9766,0.3145,3.032,0.9766,-2.099,0,False,Lixisenatide
+us_only,LIXISENATIDE,Alopecia,1,1403,3563515,0.09357,0.01317,0.6647,0.09421,-6.672,0,False,Lixisenatide
+us_only,LIXISENATIDE,Gastroparesis,4,1403,3563515,1.414,0.5299,3.775,1.413,-1.331,0,False,Lixisenatide
+us_only,GLP-1 RA (class),NAION / optic ischaemic neuropathy,739,240209,3563515,61.04,51.62,72.18,60.86,3.463,3,True,GLP-1 RA class
+us_only,GLP-1 RA (class),Suicidal ideation / behaviour,747,240209,3563515,0.4704,0.4372,0.506,0.472,-1.151,0,False,GLP-1 RA class
+us_only,GLP-1 RA (class),Pancreatitis,2716,240209,3563515,7.461,7.12,7.818,7.388,2.304,3,True,GLP-1 RA class
+us_only,GLP-1 RA (class),Pulmonary aspiration,138,240209,3563515,0.7056,0.5947,0.8373,0.7058,-0.7539,0,False,GLP-1 RA class
+us_only,GLP-1 RA (class),Gastroparesis,5906,240209,3563515,65.17,61.34,69.23,63.59,3.563,3,True,GLP-1 RA class
+us_only,GLP-1 RA (class),Alopecia,3648,240209,3563515,2.184,2.108,2.262,2.166,0.951,3,True,GLP-1 RA class
+us_only,GLP-1 RA (class),Intestinal obstruction / ileus,2538,240209,3563515,5.169,4.938,5.41,5.125,1.937,3,True,GLP-1 RA class
+us_only,GLP-1 RA (class),Hypoglycaemia,3034,240209,3563515,5.996,5.745,6.258,5.933,2.094,3,True,GLP-1 RA class
+us_only,GLP-1 RA (class),Thyroid cancer / neoplasm,322,240209,3563515,4.853,4.274,5.51,4.848,1.754,3,True,GLP-1 RA class
+us_only,GLP-1 RA (class),Cholelithiasis / cholecystitis,1450,240209,3563515,6.613,6.212,7.041,6.579,2.169,3,True,GLP-1 RA class
+us_only,GLP-1 RA (class),Acute kidney injury,661,240209,3563515,0.6137,0.5676,0.6635,0.6147,-0.792,0,False,GLP-1 RA class
+active_comparator,SEMAGLUTIDE,Pancreatitis,1623,75478,129517,1.717,1.569,1.879,1.701,0.1903,2,True,Semaglutide
+active_comparator,SEMAGLUTIDE,Thyroid cancer / neoplasm,235,75478,129517,15.34,8.379,28.08,15.3,0.4955,3,True,Semaglutide
+active_comparator,SEMAGLUTIDE,NAION / optic ischaemic neuropathy,1125,75478,129517,116.8,55.54,245.6,115.1,0.6712,3,True,Semaglutide
+active_comparator,SEMAGLUTIDE,Pulmonary aspiration,135,75478,129517,1.224,0.927,1.616,1.223,-0.1708,0,False,Semaglutide
+active_comparator,SEMAGLUTIDE,Acute kidney injury,628,75478,129517,0.2232,0.2038,0.2443,0.2296,-1.394,0,False,Semaglutide
+active_comparator,SEMAGLUTIDE,Cholelithiasis / cholecystitis,1241,75478,129517,6.775,5.664,8.105,6.68,0.5381,3,True,Semaglutide
+active_comparator,SEMAGLUTIDE,Gastroparesis,4429,75478,129517,187.1,117.7,297.3,176.2,0.7235,3,True,Semaglutide
+active_comparator,SEMAGLUTIDE,Alopecia,811,75478,129517,1.177,1.052,1.317,1.175,-0.02325,1,False,Semaglutide
+active_comparator,SEMAGLUTIDE,Intestinal obstruction / ileus,1973,75478,129517,12.16,10.1,14.64,11.87,0.62,3,True,Semaglutide
+active_comparator,SEMAGLUTIDE,Hypoglycaemia,1382,75478,129517,0.8647,0.7989,0.936,0.8672,-0.1781,0,False,Semaglutide
+active_comparator,SEMAGLUTIDE,Suicidal ideation / behaviour,860,75478,129517,2.639,2.283,3.05,2.62,0.3176,3,True,Semaglutide
+active_comparator,TIRZEPATIDE,NAION / optic ischaemic neuropathy,185,169472,223511,8.435,3.966,17.94,8.427,0.1016,3,True,Tirzepatide (GIP/GLP-1)
+active_comparator,TIRZEPATIDE,Gastroparesis,1794,169472,223511,32.11,20.18,51.09,31.78,0.3068,3,True,Tirzepatide (GIP/GLP-1)
+active_comparator,TIRZEPATIDE,Suicidal ideation / behaviour,568,169472,223511,0.7699,0.6611,0.8966,0.7707,-0.2387,0,False,Tirzepatide (GIP/GLP-1)
+active_comparator,TIRZEPATIDE,Intestinal obstruction / ileus,1074,169472,223511,2.89,2.391,3.493,2.878,0.1468,3,True,Tirzepatide (GIP/GLP-1)
+active_comparator,TIRZEPATIDE,Hypoglycaemia,1896,169472,223511,0.5245,0.4871,0.5649,0.5299,-0.3561,0,False,Tirzepatide (GIP/GLP-1)
+active_comparator,TIRZEPATIDE,Acute kidney injury,496,169472,223511,0.07808,0.07072,0.0862,0.08078,-2.055,0,False,Tirzepatide (GIP/GLP-1)
+active_comparator,TIRZEPATIDE,Cholelithiasis / cholecystitis,1190,169472,223511,2.866,2.395,3.43,2.853,0.1506,3,True,Tirzepatide (GIP/GLP-1)
+active_comparator,TIRZEPATIDE,Thyroid cancer / neoplasm,228,169472,223511,6.617,3.613,12.12,6.609,0.1116,3,True,Tirzepatide (GIP/GLP-1)
+active_comparator,TIRZEPATIDE,Pancreatitis,1822,169472,223511,0.849,0.7771,0.9275,0.8506,-0.1373,0,False,Tirzepatide (GIP/GLP-1)
+active_comparator,TIRZEPATIDE,Alopecia,2973,169472,223511,1.935,1.759,2.13,1.919,0.117,2,True,Tirzepatide (GIP/GLP-1)
+active_comparator,TIRZEPATIDE,Pulmonary aspiration,84,169472,223511,0.3387,0.2491,0.4606,0.339,-0.9159,0,False,Tirzepatide (GIP/GLP-1)
+active_comparator,LIRAGLUTIDE,Hypoglycaemia,158,6324,60363,1.188,1.004,1.406,1.183,-0.0485,1,False,Liraglutide
+active_comparator,LIRAGLUTIDE,Intestinal obstruction / ileus,144,6324,60363,10.56,8.27,13.48,10.34,2.089,3,True,Liraglutide
+active_comparator,LIRAGLUTIDE,Pancreatitis,167,6324,60363,2.119,1.785,2.515,2.089,0.6475,3,True,Liraglutide
+active_comparator,LIRAGLUTIDE,Gastroparesis,498,6324,60363,256.5,160.2,410.9,236.4,3.044,3,True,Liraglutide
+active_comparator,LIRAGLUTIDE,Alopecia,29,6324,60363,0.4993,0.3431,0.7268,0.5016,-1.526,0,False,Liraglutide
+active_comparator,LIRAGLUTIDE,Pulmonary aspiration,10,6324,60363,1.082,0.56,2.09,1.082,-0.9812,0,False,Liraglutide
+active_comparator,LIRAGLUTIDE,NAION / optic ischaemic neuropathy,24,6324,60363,29.41,12.66,68.27,29.3,2.025,3,True,Liraglutide
+active_comparator,LIRAGLUTIDE,Acute kidney injury,87,6324,60363,0.371,0.2988,0.4606,0.3797,-1.651,0,False,Liraglutide
+active_comparator,LIRAGLUTIDE,Cholelithiasis / cholecystitis,186,6324,60363,12.28,9.816,15.37,11.95,2.217,3,True,Liraglutide
+active_comparator,LIRAGLUTIDE,Thyroid cancer / neoplasm,47,6324,60363,36.78,19.07,70.94,36.51,2.368,3,True,Liraglutide
+active_comparator,LIRAGLUTIDE,Suicidal ideation / behaviour,83,6324,60363,3.045,2.367,3.916,3.018,0.9403,3,True,Liraglutide
+active_comparator,DULAGLUTIDE,Thyroid cancer / neoplasm,38,21821,75860,8.568,4.379,16.77,8.555,0.8592,3,True,Dulaglutide
+active_comparator,DULAGLUTIDE,Hypoglycaemia,468,21821,75860,1.016,0.9114,1.133,1.016,-0.1366,0,False,Dulaglutide
+active_comparator,DULAGLUTIDE,Intestinal obstruction / ileus,421,21821,75860,8.914,7.268,10.93,8.761,1.275,3,True,Dulaglutide
+active_comparator,DULAGLUTIDE,Alopecia,76,21821,75860,0.3788,0.2974,0.4826,0.381,-1.484,0,False,Dulaglutide
+active_comparator,DULAGLUTIDE,Pancreatitis,318,21821,75860,1.155,1.01,1.321,1.153,-0.04222,1,False,Dulaglutide
+active_comparator,DULAGLUTIDE,Pulmonary aspiration,42,21821,75860,1.317,0.9056,1.916,1.317,-0.2458,0,False,Dulaglutide
+active_comparator,DULAGLUTIDE,Gastroparesis,1699,21821,75860,253.4,159.2,403.3,233.8,1.701,3,True,Dulaglutide
+active_comparator,DULAGLUTIDE,NAION / optic ischaemic neuropathy,40,21821,75860,14.18,6.349,31.65,14.15,1.004,3,True,Dulaglutide
+active_comparator,DULAGLUTIDE,Acute kidney injury,155,21821,75860,0.1903,0.1615,0.2243,0.196,-2.234,0,False,Dulaglutide
+active_comparator,DULAGLUTIDE,Cholelithiasis / cholecystitis,192,21821,75860,3.598,2.883,4.491,3.575,0.7957,3,True,Dulaglutide
+active_comparator,DULAGLUTIDE,Suicidal ideation / behaviour,53,21821,75860,0.5574,0.4136,0.7513,0.5585,-1.096,0,False,Dulaglutide
+active_comparator,EXENATIDE,Pancreatitis,9,2775,56814,0.2542,0.1315,0.4912,0.2566,-2.991,0,False,Exenatide
+active_comparator,EXENATIDE,Gastroparesis,22,2775,56814,23.98,12.85,44.77,23.8,2.482,3,True,Exenatide
+active_comparator,EXENATIDE,Thyroid cancer / neoplasm,7,2775,56814,12.42,4.811,32.07,12.39,1.141,3,True,Exenatide
+active_comparator,EXENATIDE,Hypoglycaemia,45,2775,56814,0.7642,0.5659,1.032,0.768,-0.8565,0,False,Exenatide
+active_comparator,EXENATIDE,Intestinal obstruction / ileus,6,2775,56814,0.9818,0.432,2.231,0.9819,-1.438,0,False,Exenatide
+active_comparator,EXENATIDE,Suicidal ideation / behaviour,5,2775,56814,0.4133,0.1703,1.003,0.4143,-2.714,0,False,Exenatide
+active_comparator,EXENATIDE,Cholelithiasis / cholecystitis,7,2775,56814,1.025,0.4789,2.194,1.025,-1.271,0,False,Exenatide
+active_comparator,EXENATIDE,Alopecia,6,2775,56814,0.2349,0.1049,0.5258,0.2365,-3.354,0,False,Exenatide
+active_comparator,EXENATIDE,Acute kidney injury,4,2775,56814,0.0384,0.01439,0.1025,0.03978,-6.185,0,False,Exenatide
+active_comparator,EXENATIDE,Pulmonary aspiration,2,2775,56814,0.4926,0.121,2.006,0.493,-3.427,0,False,Exenatide
+active_comparator,LIXISENATIDE,Hypoglycaemia,48,1546,55585,1.486,1.108,1.992,1.47,0.05104,2,True,Lixisenatide
+active_comparator,LIXISENATIDE,Intestinal obstruction / ileus,4,1546,55585,1.175,0.4334,3.187,1.175,-1.566,0,False,Lixisenatide
+active_comparator,LIXISENATIDE,Alopecia,1,1546,55585,0.07016,0.009856,0.4994,0.07076,-7.033,0,False,Lixisenatide
+active_comparator,LIXISENATIDE,Cholelithiasis / cholecystitis,2,1546,55585,0.525,0.1298,2.123,0.5256,-3.36,0,False,Lixisenatide
+active_comparator,LIXISENATIDE,Pancreatitis,8,1546,55585,0.4063,0.202,0.8173,0.4094,-2.427,0,False,Lixisenatide
+active_comparator,LIXISENATIDE,Gastroparesis,6,1546,55585,11.69,4.635,29.5,11.65,1.062,3,True,Lixisenatide
+active_comparator,GLP-1 RA (class),Pulmonary aspiration,257,273278,327317,0.643,0.4996,0.8275,0.6433,-0.3323,0,False,GLP-1 RA class
+active_comparator,GLP-1 RA (class),Gastroparesis,6108,273278,327317,68.61,43.19,109,67.1,0.2138,3,True,GLP-1 RA class
+active_comparator,GLP-1 RA (class),NAION / optic ischaemic neuropathy,1327,273278,327317,37.66,17.92,79.17,37.49,0.162,3,True,GLP-1 RA class
+active_comparator,GLP-1 RA (class),Cholelithiasis / cholecystitis,2590,273278,327317,3.878,3.257,4.617,3.851,0.1232,3,True,GLP-1 RA class
+active_comparator,GLP-1 RA (class),Intestinal obstruction / ileus,3006,273278,327317,5.04,4.195,6.054,4.995,0.1441,3,True,GLP-1 RA class
+active_comparator,GLP-1 RA (class),Hypoglycaemia,3943,273278,327317,0.6787,0.635,0.7254,0.6834,-0.1589,0,False,GLP-1 RA class
+active_comparator,GLP-1 RA (class),Alopecia,3871,273278,327317,1.557,1.418,1.711,1.55,0.03399,2,True,GLP-1 RA class
+active_comparator,GLP-1 RA (class),Acute kidney injury,1301,273278,327317,0.1272,0.1185,0.1366,0.1314,-1.156,0,False,GLP-1 RA class
+active_comparator,GLP-1 RA (class),Pancreatitis,3814,273278,327317,1.106,1.019,1.2,1.104,-0.03078,1,False,GLP-1 RA class
+active_comparator,GLP-1 RA (class),Suicidal ideation / behaviour,1546,273278,327317,1.303,1.135,1.495,1.301,-0.02779,1,False,GLP-1 RA class
+active_comparator,GLP-1 RA (class),Thyroid cancer / neoplasm,533,273278,327317,9.598,5.283,17.44,9.582,0.08758,3,True,GLP-1 RA class

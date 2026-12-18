@@ -1,0 +1,40 @@
+drug,analysis,main_signals,retained,pct_retained
+DULAGLUTIDE,hcp_only,190,87,45.8
+DULAGLUTIDE,exclude_lawyer,190,181,95.3
+DULAGLUTIDE,us_only,190,147,77.4
+DULAGLUTIDE,active_comparator,190,118,62.1
+DULAGLUTIDE,survives_all,190,38,20.0
+EXENATIDE,hcp_only,88,31,35.2
+EXENATIDE,exclude_lawyer,88,88,100.0
+EXENATIDE,us_only,88,83,94.3
+EXENATIDE,active_comparator,88,71,80.7
+EXENATIDE,survives_all,88,25,28.4
+GLP-1 RA (class),hcp_only,466,337,72.3
+GLP-1 RA (class),exclude_lawyer,466,461,98.9
+GLP-1 RA (class),us_only,466,319,68.5
+GLP-1 RA (class),active_comparator,466,174,37.3
+GLP-1 RA (class),survives_all,466,128,27.5
+LIRAGLUTIDE,hcp_only,326,173,53.1
+LIRAGLUTIDE,exclude_lawyer,326,316,96.9
+LIRAGLUTIDE,us_only,326,131,40.2
+LIRAGLUTIDE,active_comparator,326,241,73.9
+LIRAGLUTIDE,survives_all,326,46,14.1
+LIXISENATIDE,hcp_only,19,8,42.1
+LIXISENATIDE,exclude_lawyer,19,18,94.7
+LIXISENATIDE,us_only,19,16,84.2
+LIXISENATIDE,active_comparator,19,10,52.6
+LIXISENATIDE,survives_all,19,4,21.1
+SEMAGLUTIDE,hcp_only,662,383,57.9
+SEMAGLUTIDE,exclude_lawyer,662,657,99.2
+SEMAGLUTIDE,us_only,662,520,78.5
+SEMAGLUTIDE,active_comparator,662,289,43.7
+SEMAGLUTIDE,survives_all,662,181,27.3
+TIRZEPATIDE,hcp_only,237,150,63.3
+TIRZEPATIDE,exclude_lawyer,237,236,99.6
+TIRZEPATIDE,us_only,237,183,77.2
+TIRZEPATIDE,active_comparator,237,112,47.3
+TIRZEPATIDE,survives_all,237,86,36.3
+ESI groups (all drugs),hcp_only,46,42,91.3
+ESI groups (all drugs),exclude_lawyer,46,45,97.8
+ESI groups (all drugs),us_only,46,42,91.3
+ESI groups (all drugs),active_comparator,46,35,76.1
