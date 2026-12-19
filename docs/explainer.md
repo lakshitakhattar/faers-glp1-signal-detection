@@ -413,3 +413,58 @@ suspect drug and an adverse event. The flag checks for all four.
 of the case reports were flagged (recall). Many case reports describe a GLP-1 drug without the
 model extracting a clean drug-AE pair, or are about other drugs. A human would still screen
 the rest; the flag only helps prioritise.
+
+---
+
+# Phase 3: Putting the two sources together
+
+## 17. Triangulation (`scripts/17_triangulate.py`)
+
+**What it does.** For every (drug, MedDRA PT) pair it asks three questions:
+1. Is it a FAERS signal?
+2. How many PubMed abstracts mention it?
+3. Is it already in the US label?
+
+**Why.** A signal seen in two independent sources is more convincing. Spontaneous reports and
+published papers have different biases. A signal that is already in the label is "known", so
+it needs routine monitoring, not a new evaluation.
+
+**How the label check works.**
+- The openFDA API returns the current label text for each brand (Ozempic, Mounjaro, and so on).
+- We search the safety sections for the PT, converting UK spelling to US spelling first
+  ("oedema" becomes "edema").
+- We skip mentions that are precautions about a pre-existing condition. "Not recommended in
+  patients with severe gastroparesis" does not mean gastroparesis is a labeled side effect.
+- The matched sentence snippet is saved, so a human can check it.
+
+**What would go wrong without the precaution rule.** At first every drug showed gastroparesis
+as "labeled", because the labels say the drug "delays gastric emptying" (mechanism) and is "not
+recommended in patients with severe gastroparesis" (precaution). Neither is an adverse
+reaction statement.
+
+**Numbers** (individual drugs):
+
+| Class | Pairs |
+|---|---:|
+| Both sources | 281 |
+| FAERS only | 1,241 |
+| Literature only (in FAERS but not disproportionate) | 532 |
+| Literature only (no FAERS case) | 176 |
+
+- 115 of the 281 both-source pairs are in the label.
+- 29 unlabeled pairs are robust in every sensitivity analysis and appear in at least
+  2 abstracts.
+
+## 18. The memo (`reports/signal_assessment_memo.md`)
+
+A drug-safety memo has a fixed shape: background, data, methods, results, limitations, then
+a recommendation for each signal:
+- **Evaluate further:** open a formal review.
+- **Monitor:** keep watching.
+- **Close:** no action beyond routine monitoring.
+
+Ours recommends evaluating NAION, gastroparesis and excessive weight or muscle loss. It
+recommends monitoring ischaemic colitis, ketoacidosis and suicidality, and closing
+hypoglycaemia, acute kidney injury and aspiration as FAERS signals.
+
+These are hypotheses for review, not proof that the drug causes the event.

@@ -159,6 +159,36 @@ The HCP-only analysis therefore uses MD, PH, HP and OT.
 - **Copyright:** full evidence sentences from abstracts are written only to `data/` (not
   committed). The public `outputs/lit_pairs.csv` keeps PMID, title, spans and mappings.
 
+## Phase 3 (triangulation)
+- **Join key:** (ingredient, MedDRA PT). FAERS side: non-noise PTs flagged by at least 2 of
+  3 methods. Literature side: high-confidence pairs only (embedding cosine >= 0.80 or
+  exact/fuzzy/abbreviation).
+- **Class-level literature:** includes every GLP-1 RA mention plus class mentions.
+- **"Already labeled" source:** openFDA drug label API (current SPL text), because it is free,
+  scriptable and versioned (`effective_time` saved in `outputs/phase3/label_sources.csv`).
+  - Rybelsus, Bydureon BCise and Adlyxin were not returned; ingredients still have other brand
+    labels.
+  - Sections searched: boxed warning, warnings and precautions, adverse reactions (which
+    include postmarketing).
+  - The pregnancy and pharmacology sections are not searched, so "diabetic ketoacidosis" in the
+    pregnancy text does not count.
+- **Precaution exclusion:** a match is skipped if, within 130 characters before it, the text
+  says "not recommended", "patients with", "history of", "pre-existing" or "avoid use in".
+  "Delayed gastric emptying" is not treated as a synonym of the PT Impaired gastric emptying
+  because labels use "delays gastric emptying" for mechanism.
+- **The label check is automated and conservative.** It is reported with snippets, and the
+  memo asks for manual confirmation of every "not labeled" priority signal.
+- **Memo candidate rule:**
+  - Both sources, not labeled, not an intended effect or indication term.
+  - Signal in all four sensitivity analyses.
+  - At least 2 abstracts.
+  - This gave 29 pairs, grouped clinically in the memo.
+- **Ketoacidosis context:** the claim about co-medication is backed by a keyword count over the
+  26 tirzepatide abstracts with any ketoacidosis term (9 mention SGLT2 inhibitors; 10 mention
+  fasting, low intake or surgery). It was not a full manual review.
+- **PDF export:** Markdown to HTML (python-markdown) to headless Chrome/Edge print. No LaTeX or
+  pandoc dependency.
+
 ## Things noticed in the data
 - For tirzepatide, "Incorrect dose administered" (31,421 cases) is the most frequent PT.
   It is excluded from ranking as a medication error, but it is worth a separate look (vial

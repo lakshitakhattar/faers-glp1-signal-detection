@@ -8,3 +8,4 @@ __pycache__/
 models/
 outputs/nlp/lit_pairs_raw.csv
 outputs/nlp/lit_pairs_normalized.csv
+reports/*.html

@@ -1,0 +1,13 @@
+ingredient,brand,found,effective_time,set_id,sections
+SEMAGLUTIDE,Ozempic,True,20260730,42bdd912-2393-44c4-b7e0-47672ca28991,"boxed_warning, warnings_and_cautions, adverse_reactions"
+SEMAGLUTIDE,Wegovy,True,20240423,f5e548d0-cc79-4c34-a3f5-e20a5b8b6564,"boxed_warning, warnings_and_cautions, adverse_reactions"
+SEMAGLUTIDE,Rybelsus,False,,,
+TIRZEPATIDE,Mounjaro,True,20260729,0818426a-53eb-4db7-9609-bbae1e7a3964,"boxed_warning, warnings_and_cautions, adverse_reactions"
+TIRZEPATIDE,Zepbound,True,20261209,487cd7e7-434c-4925-99fa-aa80b1cc776b,"boxed_warning, warnings_and_cautions, adverse_reactions"
+LIRAGLUTIDE,Victoza,True,20251014,5a9ef4ea-c76a-4d34-a604-27c5b505f5a4,"boxed_warning, warnings_and_cautions, adverse_reactions"
+LIRAGLUTIDE,Saxenda,True,20260225,3946d389-0926-4f77-a708-0acb8153b143,"boxed_warning, warnings_and_cautions, adverse_reactions"
+DULAGLUTIDE,Trulicity,True,20230805,0a4716d0-9c9c-4bc3-a8f1-6784599aae89,"boxed_warning, warnings_and_cautions, adverse_reactions"
+EXENATIDE,Bydureon BCise,False,,,
+EXENATIDE,Byetta,True,20250902,53d03c03-ebf7-418d-88a8-533eabd2ee4f,"warnings_and_cautions, adverse_reactions"
+LIXISENATIDE,Soliqua,True,20260318,4bba538b-cf7c-4310-ae8f-cb711ed21bcc,"warnings_and_cautions, adverse_reactions"
+LIXISENATIDE,Adlyxin,False,,,

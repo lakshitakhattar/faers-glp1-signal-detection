@@ -32,4 +32,9 @@ if __name__ == "__main__":
     run("14_extract_pairs.py")
     run("15_normalize_ae.py")
     run("16_summarize.py")
+    # Phase 3: triangulation with FAERS signals and US labels, then the memo PDF
+    for s in ("17_triangulate.py", "18_memo_pdf.py"):
+        r = subprocess.run([sys.executable, str(ROOT / "scripts" / s)], cwd=ROOT)
+        if r.returncode:
+            sys.exit(r.returncode)
     sys.exit(subprocess.run([sys.executable, "-m", "pytest", "-q", "tests"], cwd=ROOT).returncode)

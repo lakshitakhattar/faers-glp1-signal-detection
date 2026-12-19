@@ -8,7 +8,7 @@ This is Phase 1 of a three-part project:
 1. FAERS signal detection.
 2. Literature NLP: a fine-tuned biomedical language model extracting drug and adverse event
    pairs from PubMed (see "Phase 2" below).
-3. Triangulation of both evidence streams in a signal assessment memo.
+3. Triangulation of both evidence streams with US labels, and a signal assessment memo (see "Phase 3" below).
 
 > Signals in this project mean **disproportionate reporting**, not causation.
 
@@ -224,6 +224,38 @@ reports were flagged.
 - The PT vocabulary only includes terms that appear in FAERS.
 - Normalisation accuracy comes from a 50-item spot-check.
 
+## Phase 3: Triangulation and signal assessment
+
+`scripts/17_triangulate.py` joins FAERS signals and high-confidence literature pairs at
+(ingredient, MedDRA PT). It then checks each pair against current US labels from the
+openFDA drug label API: boxed warning, warnings and precautions, and adverse reactions. Mentions
+that describe a precaution ("not recommended in patients with severe gastroparesis") are not
+counted as labeled.
+
+| Evidence class (individual drugs) | Drug-PT pairs |
+|---|---:|
+| FAERS signal and literature | 281 (115 found in the US label) |
+| FAERS signal only | 1,241 |
+| Literature only, in FAERS but not disproportionate | 532 |
+| Literature only, no FAERS case | 176 |
+
+![FAERS vs literature for events of special interest](outputs/figures/07_triangulation_esi.png)
+
+The memo lists 29 unlabeled pairs that are supported by both sources, robust in all four
+sensitivity analyses and described in at least 2 abstracts.
+
+**Highlights:**
+- **NAION with semaglutide.** The strongest FAERS signal (ROR 121) and the most-published pair
+  (51 abstracts). It appears on the tirzepatide (Zepbound) label but was not found in the
+  retrieved semaglutide labels.
+- **Gastroparesis and impaired gastric emptying.** The labels describe delayed gastric emptying
+  as a mechanism, not as an adverse reaction.
+- **Excess weight loss and muscle atrophy with semaglutide.**
+
+The 2 to 3 page memo with recommendations (evaluate further / monitor / close) is
+[`reports/signal_assessment_memo.md`](reports/signal_assessment_memo.md)
+([PDF](reports/signal_assessment_memo.pdf)).
+
 ## Phase 1 limitations
 
 - **No denominator.** FAERS has no exposure data, so these are reporting ratios, not incidence
@@ -242,7 +274,8 @@ reports were flagged.
 
 ## Reproduce
 
-Phase 2: `python run_phase2.py` (needs Phase 1's database; CPU training about 2 hours,
+Phase 2 and 3: `python run_phase2.py` (needs Phase 1's database; it also runs the Phase 3
+triangulation and memo export; CPU training about 2 hours,
 extraction about 5 hours on CPU, so a GPU is recommended).
 
 Requires Python 3.10+ and about 12 GB of free disk space (6.3 GB of raw files and a 3.8 GB database).
@@ -272,6 +305,9 @@ files already in `data/`. A full run takes about 6 minutes after download.
 | `outputs/nlp/model_comparison.csv`, `metrics_*.json` | NLP test metrics, baseline vs model |
 | `outputs/nlp/normalization_spotcheck.csv` | 50 spot-checked AE-to-PT mappings |
 | `outputs/nlp/icsr_flags.csv` | ICSR screening flag per abstract |
+| `outputs/triangulation.csv` | Every drug-PT pair: FAERS signal, literature abstracts, US label match and snippet |
+| `outputs/phase3/esi_triangulation.csv` | Events of special interest across all three sources |
+| `reports/signal_assessment_memo.md` / `.pdf` | Signal assessment memo |
 
 ## Repository layout
 
@@ -284,6 +320,9 @@ scripts/05_report.py     figures, dashboard, Tableau extracts
 scripts/nlp/10-16_*.py   ADE corpus prep, baselines, training, PubMed fetch, extraction,
                          normalisation, summaries
 notebooks/train_colab.ipynb   GPU training path
+scripts/17_triangulate.py     FAERS x literature x US label triangulation
+scripts/18_memo_pdf.py        memo export to PDF
+reports/                      signal assessment memo
 tests/                   unit tests (signal math, dedup, case-level counting)
 docs/                    decisions log, explainer, interview prep
 run_all.py / .bat        one-command rebuild
