@@ -1,0 +1,4 @@
+split,sentences,documents,ade_sentences,pct_ade,drug_mentions,ae_mentions
+train,14577,2080,2930,20.1,3573,4001
+dev,3103,446,661,21.3,786,918
+test,3280,446,681,20.8,847,917

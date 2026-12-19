@@ -5,3 +5,6 @@ data/
 __pycache__/
 .pytest_cache/
 *.part
+models/
+outputs/nlp/lit_pairs_raw.csv
+outputs/nlp/lit_pairs_normalized.csv

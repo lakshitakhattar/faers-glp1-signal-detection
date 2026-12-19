@@ -1,0 +1,4 @@
+(semaglutide[tiab] OR tirzepatide[tiab] OR liraglutide[tiab] OR dulaglutide[tiab] OR exenatide[tiab] OR lixisenatide[tiab] OR Ozempic[tiab] OR Wegovy[tiab] OR Rybelsus[tiab] OR Mounjaro[tiab] OR Zepbound[tiab] OR Victoza[tiab] OR Saxenda[tiab] OR Trulicity[tiab] OR Byetta[tiab] OR Bydureon[tiab] OR Adlyxin[tiab] OR Soliqua[tiab] OR Xultophy[tiab]) AND ("adverse effects"[Subheading] OR "Drug-Related Side Effects and Adverse Reactions"[MeSH] OR "case reports"[Publication Type] OR "adverse event"[tiab] OR "adverse events"[tiab] OR "adverse reaction"[tiab] OR "adverse reactions"[tiab] OR "side effect"[tiab] OR "side effects"[tiab] OR toxicity[tiab] OR "case report"[tiab]) AND ("2015/01/01"[dp] : "3000"[dp]) AND hasabstract AND english[lang]
+
+hits: 4072
+with abstract: 4058

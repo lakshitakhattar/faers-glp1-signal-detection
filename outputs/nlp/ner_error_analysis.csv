@@ -1,0 +1,5 @@
+error_type,count,pct
+boundary,115,36.3
+type_confusion,0,0.0
+missed_entirely,71,22.4
+spurious_entirely,131,41.3

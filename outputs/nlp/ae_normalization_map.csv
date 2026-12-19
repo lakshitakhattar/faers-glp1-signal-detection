@@ -1,0 +1,1838 @@
+ae_text,pt,method,confidence
+gastrointestinal adverse effects,,generic,0.0
+gastrointestinal adverse events,,generic,0.0
+WE,,junk_span,0.0
+AF,,junk_span,0.0
+weight loss,Weight decreased,abbreviation,1.0
+GI AEs,,generic,0.0
+GI AE,,junk_span,0.0
+gastrointestinal symptoms,,generic,0.0
+-related adverse-event reporting,,junk_span,0.0
+DKA,Diabetic ketoacidosis,abbreviation,1.0
+PE,,junk_span,0.0
+Nonarteritic anterior ischemic optic neuropathy,Optic ischaemic neuropathy,abbreviation,1.0
+Weight Loss,Weight decreased,abbreviation,1.0
+Toxicity,,generic,0.0
+toxicity,,generic,0.0
+gastrointestinal intolerance,,generic,0.0
+AEs,,generic,0.0
+GI,,junk_span,0.0
+non-arteritic anterior ischemic optic neuropathy,Optic ischaemic neuropathy,abbreviation,1.0
+NAION,Optic ischaemic neuropathy,abbreviation,1.0
+-,,junk_span,0.0
+3,,junk_span,0.0
+-CoA synthetase,,junk_span,0.0
+-chain,,junk_span,0.0
+-6-glucuronide,,junk_span,0.0
+nonarteritic anterior ischemic optic neuropathy,Optic ischaemic neuropathy,abbreviation,1.0
+(,,junk_span,0.0
+Gastrointestinal symptoms,,generic,0.0
+Severe Gastrointestinal Intolerance,,generic,0.0
+Nonarteritic Anterior Ischemic Optic Neuropathy,Optic ischaemic neuropathy,abbreviation,1.0
+Gastrointestinal Intolerance,,generic,0.0
+intolerance,,generic,0.0
+side effects,,generic,0.0
+Gastrointestinal intolerance,,generic,0.0
+adverse events,,generic,0.0
+Non-arteritic anterior ischemic optic neuropathy,Optic ischaemic neuropathy,abbreviation,1.0
+DR,,junk_span,0.0
+AKI,Acute kidney injury,abbreviation,1.0
+gastrointestinal events,,generic,0.0
+-stimulating hormone,,junk_span,0.0
+Severe gastrointestinal intolerance,,generic,0.0
+T2D,,junk_span,0.0
+gastrointestinal side effects,,generic,0.0
+Gastrointestinal adverse events,,generic,0.0
+-responsive,,junk_span,0.0
+gastrointestinal disorders,,generic,0.0
+Non-Arteritic Anterior Ischemic Optic Neuropathy,Optic ischaemic neuropathy,abbreviation,1.0
+severe gastrointestinal symptoms,,generic,0.0
+be,,junk_span,0.0
+GI side effects,,generic,0.0
+SAEs,,generic,0.0
+gastrointestinal AEs,,generic,0.0
+serious adverse events,,generic,0.0
+disorders,,generic,0.0
+gastrointestinal complications,,generic,0.0
+severe gastrointestinal events,,generic,0.0
+SI,,junk_span,0.0
+Gastrointestinal Side Effects,,generic,0.0
+ED,,junk_span,0.0
+Gastrointestinal disorders,,generic,0.0
+LE,,junk_span,0.0
+PV,,junk_span,0.0
+AC,,junk_span,0.0
+N/,,junk_span,0.0
+AP,,junk_span,0.0
+OA,,junk_span,0.0
+Gastrointestinal AEs,,generic,0.0
+AE,,junk_span,0.0
+events,,generic,0.0
+HG,,junk_span,0.0
+gastrointestinal adverse reactions,,generic,0.0
+BP,,junk_span,0.0
+50,,junk_span,0.0
+severe gastrointestinal adverse events,,generic,0.0
+-cause deaths,,junk_span,0.0
+GP,,junk_span,0.0
+Gastrointestinal adverse reactions,,generic,0.0
+SL,,junk_span,0.0
+GI disorders,,generic,0.0
+adverse effects,,generic,0.0
+Gastrointestinal events,,generic,0.0
+WL,,junk_span,0.0
+GI TEAEs,,generic,0.0
+gastrointestinal adverse event,,generic,0.0
+of,,junk_span,0.0
+on,,junk_span,0.0
+EU,,junk_span,0.0
+T2DM,,junk_span,0.0
+-glucose confirmed,,junk_span,0.0
+-time heart rate,,junk_span,0.0
+GI intolerance,,generic,0.0
+-cell,,junk_span,0.0
+CP,,junk_span,0.0
+Starvation Ketoacidosis,Starvation ketoacidosis,exact,1.0
+starvation ketoacidosis,Starvation ketoacidosis,exact,1.0
+Wernicke's encephalopathy,Wernicke's encephalopathy,exact,1.0
+optic neuritis,Optic neuritis,exact,1.0
+nausea,Nausea,exact,1.0
+vomiting,Vomiting,exact,1.0
+diarrhoea,Diarrhoea,exact,1.0
+pancreatitis,Pancreatitis,exact,1.0
+Atrial Fibrillation,Atrial fibrillation,exact,1.0
+heart rate,Heart rate,exact,1.0
+atrial fibrillation,Atrial fibrillation,exact,1.0
+diarrhea,Diarrhoea,exact,1.0
+constipation,Constipation,exact,1.0
+stomatitis,Stomatitis,exact,1.0
+Sarcopenia,Sarcopenia,exact,1.0
+muscle atrophy,Muscle atrophy,exact,1.0
+disability,Disability,exact,1.0
+osteoporosis,Osteoporosis,exact,1.0
+abdominal pain,Abdominal pain,exact,1.0
+hypersensitivity,Hypersensitivity,exact,1.0
+Alopecia,Alopecia,exact,1.0
+non-scarring alopecia,Non-scarring alopecia,exact,1.0
+hepatotoxicity,Hepatotoxicity,exact,1.0
+injury,Injury,exact,1.0
+sensory loss,Sensory loss,exact,1.0
+chills,Chills,exact,1.0
+hypertensive crisis,Hypertensive crisis,exact,1.0
+Hypercalcemia,Hypercalcaemia,exact,1.0
+ventricular extrasystoles,Ventricular extrasystoles,exact,1.0
+diabetic ketoacidosis,Diabetic ketoacidosis,exact,1.0
+Pulmonary Embolism,Pulmonary embolism,exact,1.0
+alopecia,Alopecia,exact,1.0
+Amyloidosis,Amyloidosis,exact,1.0
+Thoracic Radiculopathy,Thoracic radiculopathy,exact,1.0
+impaired gastric emptying,Impaired gastric emptying,exact,1.0
+acute kidney injury,Acute kidney injury,exact,1.0
+optic ischaemic neuropathy,Optic ischaemic neuropathy,exact,1.0
+starvation,Starvation,exact,1.0
+panic attack,Panic attack,exact,1.0
+cholelithiasis,Cholelithiasis,exact,1.0
+cholecystitis,Cholecystitis,exact,1.0
+cholangitis,Cholangitis,exact,1.0
+cholecystectomy,Cholecystectomy,exact,1.0
+hypotension,Hypotension,exact,1.0
+colitis,Colitis,exact,1.0
+dry mouth,Dry mouth,exact,1.0
+regurgitation,Regurgitation,exact,1.0
+dysgeusia,Dysgeusia,exact,1.0
+erythema,Erythema,exact,1.0
+pruritus,Pruritus,exact,1.0
+hemorrhage,Haemorrhage,exact,1.0
+angioedema,Angioedema,exact,1.0
+vasculitis,Vasculitis,exact,1.0
+depression,Depression,exact,1.0
+obesity,Obesity,exact,1.0
+back pain,Back pain,exact,1.0
+muscle spasms,Muscle spasms,exact,1.0
+neck pain,Neck pain,exact,1.0
+osteoarthritis,Osteoarthritis,exact,1.0
+Duodenal Ulcer Perforation,Duodenal ulcer perforation,exact,1.0
+duodenal perforation,Duodenal perforation,exact,1.0
+hypoglycemia,Hypoglycaemia,exact,1.0
+anosmia,Anosmia,exact,1.0
+optic ischemic neuropathy,Optic ischaemic neuropathy,exact,1.0
+suicidal ideation,Suicidal ideation,exact,1.0
+liver injury,Liver injury,exact,1.0
+pneumatosis intestinalis,Pneumatosis intestinalis,exact,1.0
+Abdominal Distension,Abdominal distension,exact,1.0
+inferior vena cava compression,Inferior vena cava compression,exact,1.0
+solar urticaria,Solar urticaria,exact,1.0
+cutaneous sarcoidosis,Cutaneous sarcoidosis,exact,1.0
+respiratory failure,Respiratory failure,exact,1.0
+hemoconcentration,Haemoconcentration,exact,1.0
+metabolic acidosis,Metabolic acidosis,exact,1.0
+ketonuria,Ketonuria,exact,1.0
+dehydration,Dehydration,exact,1.0
+optic neuropathy,Optic neuropathy,exact,1.0
+Diabetic ketoacidosis,Diabetic ketoacidosis,exact,1.0
+hypoglycaemia,Hypoglycaemia,exact,1.0
+ketoacidosis,Ketoacidosis,exact,1.0
+Graves' disease,Graves' disease,exact,1.0
+hyperthyroidism,Hyperthyroidism,exact,1.0
+fatigue,Fatigue,exact,1.0
+palpitations,Palpitations,exact,1.0
+Injury,Injury,exact,1.0
+poisoning,Poisoning,exact,1.0
+abortion,Abortion,exact,1.0
+Ketoacidosis,Ketoacidosis,exact,1.0
+agranulocytosis,Agranulocytosis,exact,1.0
+Suicidal ideation,Suicidal ideation,exact,1.0
+Depression,Depression,exact,1.0
+Dementia,Dementia,exact,1.0
+dementia,Dementia,exact,1.0
+major depression,Major depression,exact,1.0
+malnutrition,Malnutrition,exact,1.0
+dysphagia,Dysphagia,exact,1.0
+sarcopenia,Sarcopenia,exact,1.0
+diabetic retinopathy,Diabetic retinopathy,exact,1.0
+hypercalcemia,Hypercalcaemia,exact,1.0
+cyclic vomiting syndrome,Cyclic vomiting syndrome,exact,1.0
+gallbladder injury,Gallbladder injury,exact,1.0
+medullary thyroid cancer,Medullary thyroid cancer,exact,1.0
+nasopharyngitis,Nasopharyngitis,exact,1.0
+anxiety disorder,Anxiety disorder,exact,1.0
+obstruction,Obstruction,exact,1.0
+Wernicke's Encephalopathy,Wernicke's encephalopathy,exact,1.0
+dyspnea,Dyspnoea,exact,1.0
+Wernicke-Korsakoff syndrome,Wernicke-Korsakoff syndrome,exact,1.0
+dyspnoea,Dyspnoea,exact,1.0
+bronchospasm,Bronchospasm,exact,1.0
+pneumonia,Pneumonia,exact,1.0
+acute respiratory distress syndrome,Acute respiratory distress syndrome,exact,1.0
+eosinophilic pneumonia,Eosinophilic pneumonia,exact,1.0
+hepatocellular injury,Hepatocellular injury,exact,1.0
+renal injury,Renal injury,exact,1.0
+chest pain,Chest pain,exact,1.0
+Brachial Plexopathy,Brachial plexopathy,exact,1.0
+brachial plexopathy,Brachial plexopathy,exact,1.0
+anorexia nervosa,Anorexia nervosa,exact,1.0
+Vomiting,Vomiting,exact,1.0
+Angioedema,Angioedema,exact,1.0
+vitreous hemorrhage,Vitreous haemorrhage,exact,1.0
+retinal detachment,Retinal detachment,exact,1.0
+hyperaesthesia,Hyperaesthesia,exact,1.0
+burning sensation,Burning sensation,exact,1.0
+stress,Stress,exact,1.0
+dilated cardiomyopathy,Dilated cardiomyopathy,exact,1.0
+hyponatremia,Hyponatraemia,exact,1.0
+Lactic Acidosis,Lactic acidosis,exact,1.0
+Pancreatitis,Pancreatitis,exact,1.0
+dizziness,Dizziness,exact,1.0
+tachycardia,Tachycardia,exact,1.0
+allodynia,Allodynia,exact,1.0
+Allodynia,Allodynia,exact,1.0
+urticaria,Urticaria,exact,1.0
+irritability,Irritability,exact,1.0
+aggression,Aggression,exact,1.0
+dysphoria,Dysphoria,exact,1.0
+fibrosis,Fibrosis,exact,1.0
+Euthyroid Sick Syndrome,Euthyroid sick syndrome,exact,1.0
+lethargy,Lethargy,exact,1.0
+rash,Rash,exact,1.0
+hypercapnia,Hypercapnia,exact,1.0
+Depressed mood,Depressed mood,exact,1.0
+Hepatocellular Carcinoma,Hepatocellular carcinoma,exact,1.0
+hepatocellular carcinoma,Hepatocellular carcinoma,exact,1.0
+neovascular age-related macular degeneration,Neovascular age-related macular degeneration,exact,1.0
+hyperglycemia,Hyperglycaemia,exact,1.0
+Liver Injury,Liver injury,exact,1.0
+hepatic failure,Hepatic failure,exact,1.0
+infection,Infection,exact,1.0
+pseudarthrosis,Pseudarthrosis,exact,1.0
+Vitreous hemorrhage,Vitreous haemorrhage,exact,1.0
+sudden visual loss,Sudden visual loss,exact,1.0
+Acute Kidney Injury,Acute kidney injury,exact,1.0
+Immune Thrombocytopenia,Immune thrombocytopenia,exact,1.0
+thrombocytopenia,Thrombocytopenia,exact,1.0
+anxiety,Anxiety,exact,1.0
+decreased appetite,Decreased appetite,exact,1.0
+erectile dysfunction,Erectile dysfunction,exact,1.0
+limbic encephalitis,Limbic encephalitis,exact,1.0
+status epilepticus,Status epilepticus,exact,1.0
+coma,Coma,exact,1.0
+Euglycemic Diabetic Ketoacidosis,Euglycaemic diabetic ketoacidosis,exact,1.0
+Starvation ketoacidosis,Starvation ketoacidosis,exact,1.0
+blindness,Blindness,exact,1.0
+acne,Acne,exact,1.0
+Optic Neuropathy,Optic neuropathy,exact,1.0
+Rhabdomyolysis,Rhabdomyolysis,exact,1.0
+rhabdomyolysis,Rhabdomyolysis,exact,1.0
+myalgia,Myalgia,exact,1.0
+neck mass,Neck mass,exact,1.0
+ketosis,Ketosis,exact,1.0
+faecal vomiting,Faecal vomiting,exact,1.0
+completed suicide,Completed suicide,exact,1.0
+dysuria,Dysuria,exact,1.0
+sexual dysfunction,Sexual dysfunction,exact,1.0
+hematochezia,Haematochezia,exact,1.0
+ischemia,Ischaemia,exact,1.0
+venous thrombosis,Venous thrombosis,exact,1.0
+bile duct cancer,Bile duct cancer,exact,1.0
+Diabetic Ketoacidosis,Diabetic ketoacidosis,exact,1.0
+weight,Weight,exact,1.0
+postmenopausal haemorrhage,Postmenopausal haemorrhage,exact,1.0
+menstrual disorder,Menstrual disorder,exact,1.0
+sleep disorder,Sleep disorder,exact,1.0
+Hepatotoxicity,Hepatotoxicity,exact,1.0
+euglycemic diabetic ketoacidosis,Euglycaemic diabetic ketoacidosis,exact,1.0
+aspiration,Aspiration,exact,1.0
+bezoar,Bezoar,exact,1.0
+cataract,Cataract,exact,1.0
+retinopathy,Retinopathy,exact,1.0
+retinal hemorrhage,Retinal haemorrhage,exact,1.0
+macular degeneration,Macular degeneration,exact,1.0
+eye swelling,Eye swelling,exact,1.0
+atrial flutter,Atrial flutter,exact,1.0
+headache,Headache,exact,1.0
+transient ischemic attack,Transient ischaemic attack,exact,1.0
+diverticulitis,Diverticulitis,exact,1.0
+bacterial translocation,Bacterial translocation,exact,1.0
+pancytopenia,Pancytopenia,exact,1.0
+Insulinoma,Insulinoma,exact,1.0
+Hypoglycemia,Hypoglycaemia,exact,1.0
+fetal macrosomia,Foetal macrosomia,exact,1.0
+Optic disc edema,Optic disc oedema,exact,1.0
+optic disc edema,Optic disc oedema,exact,1.0
+scleritis,Scleritis,exact,1.0
+myocardial infarction,Myocardial infarction,exact,1.0
+renal impairment,Renal impairment,exact,1.0
+renal failure,Renal failure,exact,1.0
+chronic kidney disease,Chronic kidney disease,exact,1.0
+deep vein thrombosis,Deep vein thrombosis,exact,1.0
+Hypoglycaemic coma,Hypoglycaemic coma,exact,1.0
+hypoglycaemic coma,Hypoglycaemic coma,exact,1.0
+ocular toxicity,Ocular toxicity,exact,1.0
+visual impairment,Visual impairment,exact,1.0
+Diabetic retinopathy,Diabetic retinopathy,exact,1.0
+Dysaesthesia,Dysaesthesia,exact,1.0
+dysaesthesia,Dysaesthesia,exact,1.0
+insomnia,Insomnia,exact,1.0
+orthostatic intolerance,Orthostatic intolerance,exact,1.0
+musculoskeletal pain,Musculoskeletal pain,exact,1.0
+Suicidal Behavior,Suicidal behaviour,exact,1.0
+suicidal behavior,Suicidal behaviour,exact,1.0
+Portal vein thrombosis,Portal vein thrombosis,exact,1.0
+thrombosis,Thrombosis,exact,1.0
+Hypokalemia,Hypokalaemia,exact,1.0
+hypokalemia,Hypokalaemia,exact,1.0
+suicide attempt,Suicide attempt,exact,1.0
+apathy,Apathy,exact,1.0
+syncope,Syncope,exact,1.0
+bradycardia,Bradycardia,exact,1.0
+Hypersensitivity,Hypersensitivity,exact,1.0
+chronic obstructive pulmonary disease,Chronic obstructive pulmonary disease,exact,1.0
+hypertension,Hypertension,exact,1.0
+swelling,Swelling,exact,1.0
+restlessness,Restlessness,exact,1.0
+macular edema,Macular oedema,exact,1.0
+pulmonary embolism,Pulmonary embolism,exact,1.0
+ischemic stroke,Ischaemic stroke,exact,1.0
+Ventricular Fibrillation,Ventricular fibrillation,exact,1.0
+agitation,Agitation,exact,1.0
+muscle injury,Muscle injury,exact,1.0
+Systemic Inflammatory Response Syndrome,Systemic inflammatory response syndrome,exact,1.0
+systemic inflammatory response syndrome,Systemic inflammatory response syndrome,exact,1.0
+Hypophagia,Hypophagia,exact,1.0
+steatohepatitis,Steatohepatitis,exact,1.0
+Thyroiditis,Thyroiditis,exact,1.0
+colorectal cancer,Colorectal cancer,exact,1.0
+tremor,Tremor,exact,1.0
+taste disorder,Taste disorder,exact,1.0
+presyncope,Presyncope,exact,1.0
+parosmia,Parosmia,exact,1.0
+hypoglycemic unconsciousness,Hypoglycaemic unconsciousness,exact,1.0
+retinal tear,Retinal tear,exact,1.0
+urinary tract infection,Urinary tract infection,exact,1.0
+cutaneous lupus erythematosus,Cutaneous lupus erythematosus,exact,1.0
+intussusception,Intussusception,exact,1.0
+pemphigus,Pemphigus,exact,1.0
+carnitine deficiency,Carnitine deficiency,exact,1.0
+perforation,Perforation,exact,1.0
+Pulmonary Hemorrhage,Pulmonary haemorrhage,exact,1.0
+pulmonary hemorrhage,Pulmonary haemorrhage,exact,1.0
+hyperhidrosis,Hyperhidrosis,exact,1.0
+herpes zoster,Herpes zoster,exact,1.0
+thyroid cancer,Thyroid cancer,exact,1.0
+optic disc oedema,Optic disc oedema,exact,1.0
+nephrotic syndrome,Nephrotic syndrome,exact,1.0
+ileus,Ileus,exact,1.0
+Intussusception,Intussusception,exact,1.0
+hearing disability,Hearing disability,exact,1.0
+Appendicitis,Appendicitis,exact,1.0
+appendicitis,Appendicitis,exact,1.0
+Migraine,Migraine,exact,1.0
+acidosis,Acidosis,exact,1.0
+dyspepsia,Dyspepsia,exact,1.0
+death,Death,exact,1.0
+Hypocalcemia,Hypocalcaemia,exact,1.0
+hypomagnesemia,Hypomagnesaemia,exact,1.0
+Deep Vein Thrombosis,Deep vein thrombosis,exact,1.0
+Gastric Pneumatosis,Gastric pneumatosis,exact,1.0
+abdominal discomfort,Abdominal discomfort,exact,1.0
+gastric pneumatosis,Gastric pneumatosis,exact,1.0
+pneumatosis,Pneumatosis,exact,1.0
+eustachian tube dysfunction,Eustachian tube dysfunction,exact,1.0
+hepatic pain,Hepatic pain,exact,1.0
+pancreatic failure,Pancreatic failure,exact,1.0
+Dupuytren's contracture,Dupuytren's contracture,exact,1.0
+suicidal behaviour,Suicidal behaviour,exact,1.0
+Death,Death,exact,1.0
+distributive shock,Distributive shock,exact,1.0
+early satiety,Early satiety,exact,1.0
+proteinuria,Proteinuria,exact,1.0
+glomerulonephritis,Glomerulonephritis,exact,1.0
+sudden cardiac death,Sudden cardiac death,exact,1.0
+Dehydration,Dehydration,exact,1.0
+Retinopathy,Retinopathy,exact,1.0
+asthma,Asthma,exact,1.0
+gastrooesophageal reflux disease,Gastrooesophageal reflux disease,exact,1.0
+Steatohepatitis,Steatohepatitis,exact,1.0
+Nausea,Nausea,exact,1.0
+lactose intolerance,Lactose intolerance,exact,1.0
+arrhythmia,Arrhythmia,exact,1.0
+Hyperemesis Gravidarum,Hyperemesis gravidarum,exact,1.0
+hyperemesis gravidarum,Hyperemesis gravidarum,exact,1.0
+anaphylactic reaction,Anaphylactic reaction,exact,1.0
+insulin resistance,Insulin resistance,exact,1.0
+Injection Site Reaction,Injection site reaction,exact,1.0
+injection site rash,Injection site rash,exact,1.0
+injection site reaction,Injection site reaction,exact,1.0
+hyperlipidemia,Hyperlipidaemia,exact,1.0
+Euglycemic diabetic ketoacidosis,Euglycaemic diabetic ketoacidosis,exact,1.0
+sepsis,Sepsis,exact,1.0
+eosinophilic fasciitis,Eosinophilic fasciitis,exact,1.0
+hyperkalaemia,Hyperkalaemia,exact,1.0
+Kidney Fibrosis,Kidney fibrosis,exact,1.0
+Cholelithiasis,Cholelithiasis,exact,1.0
+Biliary Cirrhosis,Biliary cirrhosis,exact,1.0
+jaundice,Jaundice,exact,1.0
+hypoaesthesia oral,Hypoaesthesia oral,exact,1.0
+eructation,Eructation,exact,1.0
+Anaphylactic shock,Anaphylactic shock,exact,1.0
+anaphylactic shock,Anaphylactic shock,exact,1.0
+Angiosarcoma,Angiosarcoma,exact,1.0
+angiosarcoma,Angiosarcoma,exact,1.0
+overdose,Overdose,exact,1.0
+abdominal distension,Abdominal distension,exact,1.0
+breast cancer,Breast cancer,exact,1.0
+panniculitis,Panniculitis,exact,1.0
+Diarrhea,Diarrhoea,exact,1.0
+Hypoglycaemia,Hypoglycaemia,exact,1.0
+sinus tachycardia,Sinus tachycardia,exact,1.0
+Eosinophilic Panniculitis,Eosinophilic panniculitis,exact,1.0
+eosinophilic panniculitis,Eosinophilic panniculitis,exact,1.0
+acute myocardial infarction,Acute myocardial infarction,exact,1.0
+brain oedema,Brain oedema,exact,1.0
+hypocalcemia,Hypocalcaemia,exact,1.0
+amputation,Amputation,exact,1.0
+apoptosis,Apoptosis,exact,1.0
+HYPOTHYROIDISM,Hypothyroidism,exact,1.0
+cardiac dysfunction,Cardiac dysfunction,exact,1.0
+Hyperglucagonemia,Hyperglucagonaemia,exact,1.0
+lactic acidosis,Lactic acidosis,exact,1.0
+cerebral venous thrombosis,Cerebral venous thrombosis,exact,1.0
+Decreased appetite,Decreased appetite,exact,1.0
+coronary artery disease,Coronary artery disease,exact,1.0
+retching,Retching,exact,1.0
+nephropathy,Nephropathy,exact,1.0
+amylase,Amylase,exact,1.0
+pancreatic carcinoma,Pancreatic carcinoma,exact,1.0
+Heart rate increased,Heart rate increased,exact,1.0
+lipase,Lipase,exact,1.0
+cardiogenic shock,Cardiogenic shock,exact,1.0
+ventricular fibrillation,Ventricular fibrillation,exact,1.0
+injection site reactions,Injection site reaction,fuzzy,0.9787234042553191
+perianal abscess,Perineal abscess,fuzzy,0.9375
+injection-site reactions,Injection site reaction,fuzzy,0.9787234042553191
+acute cholecystitis,Cholecystitis acute,fuzzy,1.0
+derealization,Derealisation,fuzzy,0.923076923076923
+panic attacks,Panic attack,fuzzy,0.96
+Ischemic Colitis,Colitis ischaemic,fuzzy,1.0
+ischemic colitis,Colitis ischaemic,fuzzy,1.0
+Dysesthesia,Dysaesthesia,fuzzy,0.9565217391304348
+autoimmune blistering diseases,Autoimmune blistering disease,fuzzy,0.9830508474576272
+drug eruptions,Drug eruption,fuzzy,0.962962962962963
+Panic attacks,Panic attack,fuzzy,0.96
+duodenal ulcer (DU) perforation,Duodenal ulcer perforation,fuzzy,0.9454545454545454
+abdominal distention,Abdominal distension,fuzzy,0.95
+proliferative retinopathy,Retinopathy proliferative,fuzzy,1.0
+Acute pancreatitis,Pancreatitis acute,fuzzy,1.0
+acute pancreatitis,Pancreatitis acute,fuzzy,1.0
+procedural complications,Procedural complication,fuzzy,0.9787234042553191
+Nonscarring Alopecia,Non-scarring alopecia,fuzzy,0.975609756097561
+nonscarring alopecia,Non-scarring alopecia,fuzzy,0.975609756097561
+Eye disorders,Eye disorder,fuzzy,0.96
+eye disorders,Eye disorder,fuzzy,0.96
+upper respiratory tract infections,Upper respiratory tract infection,fuzzy,0.9850746268656717
+blurred vision,Vision blurred,fuzzy,1.0
+Korsakoff syndrome,Korsakoff's syndrome,fuzzy,0.9473684210526316
+Optic ischemic neuropathies,Optic ischaemic neuropathy,fuzzy,0.9259259259259259
+acute eosinophilic pneumonia,Eosinophilic pneumonia acute,fuzzy,1.0
+dysesthesia,Dysaesthesia,fuzzy,0.9565217391304348
+hypoesthesia,Hypoaesthesia,fuzzy,0.96
+oral paraesthesia,Paraesthesia oral,fuzzy,1.0
+suicidal behaviours,Suicidal behaviour,fuzzy,0.972972972972973
+thyroid disorders,Thyroid disorder,fuzzy,0.9696969696969697
+Twiddler syndrome,Twiddler's syndrome,fuzzy,0.9444444444444444
+corneal injury,Injury corneal,fuzzy,1.0
+Acute Pancreatitis,Pancreatitis acute,fuzzy,1.0
+hematologic malignancy,Haematological malignancy,fuzzy,0.9583333333333335
+arrhythmias,Arrhythmia,fuzzy,0.9523809523809522
+visual impairments,Visual impairment,fuzzy,0.9714285714285714
+polycystic ovary syndrome,Polycystic ovarian syndrome,fuzzy,0.923076923076923
+autoimmune encephalitis,Encephalitis autoimmune,fuzzy,1.0
+seizures,Seizure,fuzzy,0.9333333333333332
+decreased libido,Libido decreased,fuzzy,1.0
+infections,Infection,fuzzy,0.9473684210526316
+Ischemic optic neuropathy,Optic ischaemic neuropathy,fuzzy,1.0
+Ischaemic optic neuropathy,Optic ischaemic neuropathy,fuzzy,1.0
+glycated hemoglobin decreased,Glycosylated haemoglobin decreased,fuzzy,0.9375
+acute generalized exanthematous pustulosis,Acute generalised exanthematous pustulosis,fuzzy,0.9761904761904762
+bile-duct cancer,Bile duct cancer,fuzzy,1.0
+ischemic optic neuropathy,Optic ischaemic neuropathy,fuzzy,1.0
+injection-site haemorrhage,Injection site haemorrhage,fuzzy,1.0
+aspiration pneumonia,Pneumonia aspiration,fuzzy,1.0
+gastroesophageal reflux disease,Gastrooesophageal reflux disease,fuzzy,0.9846153846153847
+neonatal hypoglycaemia,Hypoglycaemia neonatal,fuzzy,1.0
+congenital malformations,Congenital nose malformation,fuzzy,0.923076923076923
+end-stage renal disease,End stage renal disease,fuzzy,1.0
+Seizures,Seizure,fuzzy,0.9333333333333332
+dosing errors,Dosing error,fuzzy,0.96
+Wernicke encephalopathy,Wernicke's encephalopathy,fuzzy,0.9583333333333335
+headaches,Headache,fuzzy,0.9411764705882352
+amputations,Amputation,fuzzy,0.9523809523809522
+optic nerve disorders,Optic nerve disorder,fuzzy,0.975609756097561
+gallbladder disorders,Gallbladder disorder,fuzzy,0.975609756097561
+Parkinson disease,Parkinson's disease,fuzzy,0.9444444444444444
+depressive symptoms,Depressive symptom,fuzzy,0.972972972972973
+neurological symptoms,Neurological symptom,fuzzy,0.975609756097561
+generalized tonic-clonic seizures,Generalised tonic-clonic seizure,fuzzy,0.9538461538461537
+psychiatric symptoms,Psychiatric symptom,fuzzy,0.9743589743589743
+eating disorders,Eating disorder,fuzzy,0.967741935483871
+papules,Papule,fuzzy,0.923076923076923
+necrotizing pancreatitis,Pancreatitis necrotising,fuzzy,0.9583333333333335
+", necrotizing pancreatitis",Pancreatitis necrotising,fuzzy,0.9583333333333335
+acute hepatitis,Hepatitis acute,fuzzy,1.0
+pseudoarthrosis,Pseudarthrosis,fuzzy,0.9655172413793103
+hemorrhagic diarrhea,Diarrhoea haemorrhagic,fuzzy,1.0
+abnormal hormone levels,Hormone level abnormal,fuzzy,0.9777777777777777
+suicidal behaviors,Suicidal behaviour,fuzzy,0.972972972972973
+adhesions,Adhesion,fuzzy,0.9411764705882352
+Wernicke Encephalopathy,Wernicke's encephalopathy,fuzzy,0.9583333333333335
+appetite decrease,Decreased appetite,fuzzy,0.9714285714285714
+increase in bone resorption,Resorption bone increased,fuzzy,0.923076923076923
+myalgias,Myalgia,fuzzy,0.9333333333333332
+injection-site reaction,Injection site reaction,fuzzy,1.0
+genital infections,Genital infection,fuzzy,0.9714285714285714
+renal toxicity,Retinal toxicity,fuzzy,0.9333333333333332
+upper abdominal pain,Abdominal pain upper,fuzzy,1.0
+Gastroesophageal Reflux Disease,Gastrooesophageal reflux disease,fuzzy,0.9846153846153847
+nodules,Nodule,fuzzy,0.923076923076923
+Increased heart rate,Heart rate increased,fuzzy,1.0
+injection-site nodules,Injection site nodule,fuzzy,0.9767441860465115
+Malignant neoplasms,Neoplasm malignant,fuzzy,0.972972972972973
+increased heart rate,Heart rate increased,fuzzy,1.0
+ventricular end-diastolic volume,Left ventricular end-diastolic volume,fuzzy,0.927536231884058
+Hemorrhagic Pancreatitis,Pancreatitis haemorrhagic,fuzzy,1.0
+Heart rate increases,Heart rate increased,fuzzy,0.95
+infestations,Infestation,fuzzy,0.9565217391304348
+urinary tract infections,Urinary tract infection,fuzzy,0.9787234042553191
+Gastrointestinal (GI) disorders,Gastrointestinal disorder,fuzzy,0.9259259259259259
+End-stage renal disease,End stage renal disease,fuzzy,1.0
+malignant neoplasm,Neoplasm malignant,fuzzy,1.0
+increased lipase,Lipase increased,fuzzy,1.0
+increases heart rate,Heart rate increased,fuzzy,0.95
+peripheral edema,Oedema peripheral,fuzzy,1.0
+Localized hypopigmentation,Skin hypopigmentation,embedding,0.8942926526069641
+localized hypopigmentation,Skin hypopigmentation,embedding,0.8942926526069641
+cutaneous adverse events,Severe cutaneous adverse reaction,embedding,0.8842401504516602
+progressive localized hypopigmentation,Skin hypopigmentation,embedding,0.8270043134689331
+cutaneous,Therapeutic skin care topical,embedding,0.7917432188987732
+"uncommon inflammatory, hypersensitivity",Atopy,embedding,0.6918096542358398
+infectious,Infection,embedding,0.908295750617981
+alopecic,Alopecia areata,embedding,0.5612015128135681
+psoriasiform,Dermatitis psoriasiform,embedding,0.8632851839065552
+"acneiform, and",Acne,embedding,0.9018416404724121
+pigmentary manifestations,Pigmentation disorder,embedding,0.9282039403915405
+Fatal Case of Wernicke's Encephalopathy,Wernicke's encephalopathy,embedding,0.9290366172790527
+Intractable Emesis,Procedural vomiting,embedding,0.658774733543396
+intractable emesis,Procedural vomiting,embedding,0.658774733543396
+thiamine deficiency,Vitamin B1 deficiency,embedding,0.8205472826957703
+generalized anhedonia,Anhedonia,embedding,0.8236392736434937
+excess,Oversensing,embedding,0.7316895127296448
+hip and pelvic fractures,Pelvic fracture,embedding,0.8823792338371277
+bilateral RV,Double outlet right ventricle,embedding,0.5906566977500916
+occlusive RV,Right ventricle outflow tract obstruction,embedding,0.6299808025360107
+optic nerve inflammation,Optic neuritis,embedding,0.9638049602508545
+marked gestational weight gain,Excessive maternal gestational weight gain,embedding,0.9688754677772522
+gestational weight gain,Excessive maternal gestational weight gain,embedding,0.9517008662223816
+hypertensive disorders of pregnancy,Gestational hypertension,embedding,0.8595477342605591
+gastrointestinal reactions,Gastrointestinal tract irritation,embedding,0.7935959100723267
+increase,Hypertrophy,embedding,0.674013078212738
+stone incidence,Calculus urinary,embedding,0.7501187324523926
+nausea and vomiting,Vomiting,embedding,0.8723973035812378
+ophthalmic AEs,Eye irritation,embedding,0.7681476473808289
+retinopathy-related,Retinopathy,embedding,0.9578040838241577
+ophthalmic events,Eye disorder,embedding,0.7737696170806885
+atrial arrhythmias,Atrial fibrillation,embedding,0.8943926692008972
+Perianal Abscesses,Anal abscess,embedding,0.9375247955322266
+anorectal infectious complications,Anorectal infection,embedding,0.9509444236755371
+perianal abscesses,Anal abscess,embedding,0.9375247955322266
+perianal,Anal fissure,embedding,0.6336989998817444
+anorectal event,Anorectal discomfort,embedding,0.7136428356170654
+INR fluctuations,International normalised ratio fluctuation,embedding,0.6892715692520142
+plasma protein displacement,Plasma protein metabolism disorder,embedding,0.5656573176383972
+appetite suppression,Decreased appetite,embedding,0.945210337638855
+oral mucositis,Stomatitis,embedding,0.8903083801269531
+ostomia,,unmapped,0.5260210633277893
+outcomes,,unmapped,0.5430824756622314
+oral risk,Oral toxicity,embedding,0.656153678894043
+frailty,General physical health deterioration,embedding,0.7443766593933105
+infectious spondylitis,Infective spondylitis,embedding,0.9859998226165771
+MACE,Marasmus,embedding,0.7144646048545837
+Small Bowel Obstruction,Small intestinal obstruction,embedding,0.9863356351852417
+acute small bowel obstruction,Small intestinal obstruction,embedding,0.7494595050811768
+obstructive symptoms,Obstructive airways disorder,embedding,0.6520853042602539
+gastrointestinal dysmotility,Gastrointestinal motility disorder,embedding,0.9201924204826355
+"inflammatory, and autoimmune eruptions",Autoimmune dermatitis,embedding,0.8274660110473633
+Acute Hepatocellular Liver Injury,Hepatocellular injury,embedding,0.908205509185791
+right flank pain,Flank pain,embedding,0.9347084760665894
+hepatocellular liver injury,Hepatocellular injury,embedding,0.9732613563537598
+Acute Colonic Pseudo-obstruction,Intestinal pseudo-obstruction,embedding,0.7953721284866333
+acute colonic pseudo-obstruction,Intestinal pseudo-obstruction,embedding,0.7953721284866333
+anaphylaxis,Anaphylactic reaction,embedding,0.9607788324356079
+depersonalization-derealization syndrome,Depersonalisation/derealisation disorder,embedding,0.9738873243331909
+depersonalization,Depersonalisation/derealisation disorder,embedding,0.8913263082504272
+depersonalization-derealization,Depersonalisation/derealisation disorder,embedding,0.9023354053497314
+optic neuritis reporting,Optic neuritis,embedding,0.8162225484848022
+Painful Non-Diabetic Lumbosacral Radiculoplexus Neuropathy,Lumbosacral radiculoplexus neuropathy,embedding,0.942813515663147
+painful non-diabetic LRPN,,unmapped,0.49107444286346436
+metabolic shift,Metabolic function test abnormal,embedding,0.6747514605522156
+acute left-sided low back pain,Flank pain,embedding,0.5607478618621826
+severe neuropathic pain,Nerve compression,embedding,0.7992258667945862
+distal weakness,Peripheral paralysis,embedding,0.7721474766731262
+non-diabetic lumbosacral radiculoplexus neuropathy,Lumbosacral radiculoplexus neuropathy,embedding,0.9547260999679565
+DR complications,Disease complication,embedding,0.7124350070953369
+multisystem adverse drug events,Multiple drug hypersensitivity,embedding,0.7205930948257446
+severe systemic reactions,Systemic inflammatory response syndrome,embedding,0.7721138000488281
+multisystem complications,Disease complication,embedding,0.690163254737854
+gastrointestinal,Gastrointestinal disorder,embedding,0.7379348874092102
+acute nausea,Nausea,embedding,0.8071088790893555
+severe abdominal pain,Abdominal pain,embedding,0.8112115859985352
+increased calcium absorption,Blood calcium increased,embedding,0.8584316968917847
+Boerhaave Syndrome,Joubert syndrome,embedding,0.7732136845588684
+Boerhaave syndrome,Joubert syndrome,embedding,0.7732136845588684
+Disproportionality,,unmapped,0.5207837820053101
+GADA-positive type 1 diabetes,Type 1 diabetes mellitus,embedding,0.8238965272903442
+autoimmune diabetes,Insulin autoimmune syndrome,embedding,0.9057140946388245
+delay in gastric emptying,Impaired gastric emptying,embedding,0.9403337240219116
+impaired levothyroxine absorption,Tri-iodothyronine uptake decreased,embedding,0.7458701729774475
+Heavy Price,,unmapped,0.3643370270729065
+Thromboembolic events,Embolism,embedding,0.7539766430854797
+severe euvolemic hyponatremia,Hyponatraemic syndrome,embedding,0.834716260433197
+syndrome of inappropriate antidiuretic hormone secretion,Inappropriate antidiuretic hormone secretion,embedding,0.9438419342041016
+severe symptomatic hyponatremia,Hyponatraemic syndrome,embedding,0.8987779021263123
+anorexia,Anorexia nervosa,embedding,0.8458294868469238
+weakness,Muscular weakness,embedding,0.8596351742744446
+drowsiness,Somnolence,embedding,0.9027562141418457
+Non-ST Elevation Myocardial Infarction,Silent myocardial infarction,embedding,0.7137801647186279
+substantial weight loss,Abnormal loss of weight,embedding,0.8527524471282959
+NSTEMI,,unmapped,0.3851271867752075
+artery,Arterial graft,embedding,0.6576678156852722
+al chest pain,Chest pain,embedding,0.8294180631637573
+Cutaneous Adverse Events,Severe cutaneous adverse reaction,embedding,0.8842401504516602
+hair loss,Alopecia,embedding,0.9320049285888672
+reduced oral intake,Inadequate diet,embedding,0.8146729469299316
+volume depletion,Hypovolaemia,embedding,0.8659986257553101
+AGLP1-type amyloidosis,Primary amyloidosis,embedding,0.9131073355674744
+subcutaneous mass,Subcutaneous haematoma,embedding,0.8515651226043701
+Neuropathy,Neuropathy peripheral,embedding,0.9375261068344116
+Abdominal Wall Protrusion,Abdominal wall disorder,embedding,0.8152517080307007
+severe thoracoabdominal neuropathic pain,Intercostal neuralgia,embedding,0.7635807991027832
+abdominal wall protrusion,Abdominal wall disorder,embedding,0.8152517080307007
+intestinal obstruction/ileus,Intestinal obstruction,embedding,0.8349196910858154
+Starvation-associated,Starvation,embedding,0.8927753567695618
+high-anion gap metabolic acidosis,Metabolic acidosis,embedding,0.9228464961051941
+euglycemic ketoacidosis,Euglycaemic diabetic ketoacidosis,embedding,0.9624530076980591
+persistent nausea,Cyclic vomiting syndrome,embedding,0.7279687523841858
+markedly reduced oral intake,Inadequate diet,embedding,0.7805372476577759
+starvation-associated,Starvation,embedding,0.8927753567695618
+intake,Enteral nutrition,embedding,0.6763378977775574
+gastrointestinal intolerance of food,Food intolerance,embedding,0.9432514905929565
+Pancreatic and Gallbladder Adverse Events,Pancreatic toxicity,embedding,0.7626098990440369
+cardiac events,Acute cardiac event,embedding,0.8055344820022583
+acute anxiety,Anxiety,embedding,0.8626373410224915
+severe cramping,Muscle spasms,embedding,0.6756861209869385
+diaphoresis,Diastema,embedding,0.6451162099838257
+chronic constipation,Constipation,embedding,0.792389988899231
+increased,Hypertrophy,embedding,0.6634719371795654
+laxative use,Enema administration,embedding,0.697089672088623
+reflux-related events,Duodenogastric reflux,embedding,0.8257179856300354
+taste disturbances,Taste disorder,embedding,0.9712802171707153
+cutaneous AEs,Skin erosion,embedding,0.7201469540596008
+hypersensitivity reactions,Hypersensitivity,embedding,0.9426863193511963
+severe cutaneous reactions,Severe cutaneous adverse reaction,embedding,0.9174168705940247
+neuropsychiatric adverse events,Neuroleptic-induced deficit syndrome,embedding,0.6811832785606384
+NPAE,,unmapped,0.3670852482318878
+suicidality,Suicidal behaviour,embedding,0.9596171379089355
+type 2 diabetes,Type 2 diabetes mellitus,embedding,0.9786829948425293
+Musculoskeletal Adverse Event Signals,Musculoskeletal discomfort,embedding,0.6987021565437317
+muscle atrophy reporting,Muscle atrophy,embedding,0.8304867744445801
+Severe Gastroparesis-like Syndrome,Diabetic gastroparesis,embedding,0.5999184250831604
+severe slowing of her stomach,Gastric hypomotility,embedding,0.6932401657104492
+gastric motility problems,Gastrointestinal motility disorder,embedding,0.8809351921081543
+colicky abdominal pain,Abdominal pain,embedding,0.8577039837837219
+upper gastrointestinal,Endoscopy upper gastrointestinal tract,embedding,0.7286838889122009
+pathology,Pathology test,embedding,0.8576951622962952
+xerostomia,Dry mouth,embedding,0.7379255294799805
+severe iron deficiency anemia,Iron deficiency anaemia,embedding,0.9451955556869507
+slowed gastrointestinal motility,Gastrointestinal motility disorder,embedding,0.8579678535461426
+psychiatric AEs,Psychiatric symptom,embedding,0.7976828217506409
+acute liver injury,Liver injury,embedding,0.9218688011169434
+DILI,,unmapped,0.48625171184539795
+elevated liver enzymes,Hepatic enzyme increased,embedding,0.904477596282959
+hepatotoxic,Hepatotoxicity,embedding,0.8983741998672485
+early deterioration of diabetic retinopathy,Diabetic retinopathy,embedding,0.8822299242019653
+gastrointestinal and metabolic adverse events,Gastrointestinal toxicity,embedding,0.7407429814338684
+Severe Euglycemic Diabetic Ketoacidosis,Euglycaemic diabetic ketoacidosis,embedding,0.9210712313652039
+Poor Intake,Inadequate diet,embedding,0.9186856746673584
+intermittent vomiting,Cyclic vomiting syndrome,embedding,0.8552570343017578
+minimal oral intake,Inadequate diet,embedding,0.7310456037521362
+carbohydrate depletion,Carbohydrate tolerance decreased,embedding,0.8327034115791321
+EDKA,,unmapped,0.4157163202762604
+muscle cramps,Muscle spasms,embedding,0.8789246678352356
+lumbar disc disease,Intervertebral disc disorder,embedding,0.7945453524589539
+dyspnea on exertion,Dyspnoea exertional,embedding,0.9455722570419312
+cardiac and endothelial effects,Endothelial dysfunction,embedding,0.721220850944519
+increased the JC-1 aggregate/monomer ratio,Complement split products increased,embedding,0.7196434140205383
+decreased 4-hydroxynonenal,Vanillyl mandelic acid decreased,embedding,0.7229194045066833
+member,,unmapped,0.46086496114730835
+increased glutathione peroxidase 4,Glutathione increased,embedding,0.8796374797821045
+ferritin heavy chain 1,Serum ferritin,embedding,0.6687633395195007
+Hemodynamic Compromise,Haemodynamic test abnormal,embedding,0.7341310977935791
+gastric distension,Gastric dilatation,embedding,0.9577491879463196
+low-output shock,Distributive shock,embedding,0.7638857364654541
+cutaneous reactions,Skin reaction,embedding,0.9591861963272095
+multiple tender subcutaneous nodules,Skin mass,embedding,0.6702666282653809
+Non-Arteritic Anterior Ischaemic Optic Neuropathy,Optic ischaemic neuropathy,embedding,0.8785983920097351
+Opioid Toxicity,Local anaesthetic systemic toxicity,embedding,0.6885738968849182
+delayed gastric emptying,Impaired gastric emptying,embedding,0.9128872156143188
+kidney injury impairing,Renal injury,embedding,0.9541499614715576
+gastrointestinal issues,Gastrointestinal disorder,embedding,0.9270673990249634
+rapid weight loss,Abnormal loss of weight,embedding,0.845196008682251
+ocular adverse events,Ocular toxicity,embedding,0.8056568503379822
+acute visual disturbance,Sudden visual loss,embedding,0.9197298884391785
+DR worsening,Disease progression,embedding,0.6491669416427612
+Acute biliary pancreatitis,Pancreatitis acute,embedding,0.8561023473739624
+biliary disease,Biliary tract disorder,embedding,0.9489338397979736
+acute biliary pancreatitis,Pancreatitis acute,embedding,0.8561023473739624
+biliary complications,Biliary tract disorder,embedding,0.9321956038475037
+acquired eye disorder reporting signals,Ophthalmological examination,embedding,0.6698784828186035
+hordeola,Hordeolum,embedding,0.8596917986869812
+chalazia,Biloma,embedding,0.6579262018203735
+multiple,Multiple injuries,embedding,0.59442538022995
+internal hordeola,Chalazion,embedding,0.6813361644744873
+meibomian gland obstruction,Meibomian gland dysfunction,embedding,0.8367574214935303
+Postmenopausal bleeding,Postmenopausal haemorrhage,embedding,0.9785312414169312
+vaginal bleeding,Vaginal haemorrhage,embedding,0.9599242806434631
+adipose loss,Lipoatrophy,embedding,0.877485990524292
+alter peripheral estrogen metabolism,Oestrogenic effect,embedding,0.8219205141067505
+destabilizing the endometrium,Endometrial disorder,embedding,0.8526369333267212
+epigastric pain,Epigastric discomfort,embedding,0.9680202007293701
+suicide- and,Suicide attempt,embedding,0.8304533958435059
+self-injury-related,Intentional self-injury,embedding,0.9219280481338501
+atrial arrhythmia,Atrial fibrillation,embedding,0.8897933959960938
+refractory diabetes mellitus,Insulin resistant diabetes,embedding,0.7922400832176208
+severe,,unmapped,0.5180717706680298
+MALA,,unmapped,0.5012383460998535
+Anaphylaxis,Anaphylactic reaction,embedding,0.9607788324356079
+Patulous Eustachian tube dysfunction,Eustachian tube patulous,embedding,0.9249258637428284
+reflux symptoms,Duodenogastric reflux,embedding,0.7499083280563354
+painless unilateral visual loss,Blindness unilateral,embedding,0.8614710569381714
+Unilateral Graves' Disease,Graves' disease,embedding,0.799489438533783
+thyroid abnormalities,Thyroid disorder,embedding,0.9510637521743774
+unilateral Graves' disease,Graves' disease,embedding,0.799489438533783
+persistent hyperphagia,Hyperphagia,embedding,0.8689004182815552
+pregnancy loss,Aborted pregnancy,embedding,0.8129163384437561
+gallbladder disease,Gallbladder disorder,embedding,0.9800680875778198
+inadvertent pregnancy exposure,Unintended pregnancy,embedding,0.8437003493309021
+nonscarring hair loss,Non-scarring alopecia,embedding,0.8994041681289673
+telogen effluvium,Telangiectasia,embedding,0.659642219543457
+persistent vomiting,Cyclic vomiting syndrome,embedding,0.8388739824295044
+febrile agranulocytosis,Febrile neutropenia,embedding,0.8814411759376526
+delayed oral-cecal transit,Intestinal transit time abnormal,embedding,0.7095978260040283
+severe nausea,Nausea,embedding,0.780307412147522
+Major Adverse Liver Outcomes,Hepatic failure,embedding,0.760436475276947
+manic episode,Manic symptom,embedding,0.915429413318634
+gastroparesis,Gastric hypomotility,embedding,0.803551435470581
+Severe Hepatocellular Injury,Hepatocellular injury,embedding,0.9020272493362427
+severe hepatocellular injury,Hepatocellular injury,embedding,0.9020272493362427
+dark urine,Chromaturia,embedding,0.7686328887939453
+Acute Unilateral NAION,,unmapped,0.4846813678741455
+painless visual loss,Blindness unilateral,embedding,0.6982024312019348
+neuropsychiatric safety,Patient restraint,embedding,0.5907269716262817
+depressive episode,Depressive symptom,embedding,0.8693222999572754
+neuropsychiatric risks,Neuropsychiatric syndrome,embedding,0.6490235924720764
+Acute Nutritional Axonal Neuropathy,Axonal neuropathy,embedding,0.6247930526733398
+severe sensorimotor polyneuropathy,Axonal and demyelinating polyneuropathy,embedding,0.8455604314804077
+acute nutritional axonal neuropathy,Axonal neuropathy,embedding,0.6247930526733398
+ANAN,,unmapped,0.47924453020095825
+thiamine,Vitamin B12,embedding,0.6606063842773438
+deficiencies,Malnutrition,embedding,0.7248420715332031
+profound weakness,Muscular weakness,embedding,0.7947367429733276
+cranial nerve deficits,Cranial nerve paralysis,embedding,0.9399353861808777
+Refractory Hyperglycemia,Hyperglycaemia,embedding,0.7545576095581055
+metabolic disruptions,Metabolic disorder,embedding,0.7905446290969849
+sarcopenic symptoms,Sarcopenia,embedding,0.6578243374824524
+muscle weakness,Muscular weakness,embedding,0.9905960559844971
+reduced mobility,Mobility decreased,embedding,0.979225754737854
+refractory hyperglycemia,Hyperglycaemia,embedding,0.7545576095581055
+acute sarcopenia,Sarcopenia,embedding,0.8099090456962585
+metabolic paradoxes,Metabolic disorder,embedding,0.8131227493286133
+shifts in the gut microbiome,Culture stool positive,embedding,0.7138617634773254
+lactic acid-producing bacteria,Lactobacillus test positive,embedding,0.7167609930038452
+ative taxa,Abulia,embedding,0.6560927629470825
+ophthalmic,Ophthalmologic treatment,embedding,0.8383499979972839
+early worsening of diabetic retinopathy,Diabetic retinopathy,embedding,0.890281081199646
+sudden vision loss,Sudden visual loss,embedding,0.9860596656799316
+gastrointestinal adverse,Gastrointestinal toxicity,embedding,0.8125138282775879
+Gastrointestinal adverse,Gastrointestinal toxicity,embedding,0.8125138282775879
+excess of gallbladder and biliary disease,Gallbladder enlargement,embedding,0.8660359978675842
+Adult Annular Pancreas,Annular pancreas,embedding,0.8963420391082764
+Gastric Outlet Obstruction,Obstruction gastric,embedding,0.8781288862228394
+progressive postprandial vomiting,Cyclic vomiting syndrome,embedding,0.708126425743103
+nine,,unmapped,0.4178383946418762
+kg weight loss,Weight decreased,embedding,0.8359156250953674
+neurobehavioral effect,Neuroleptic-induced deficit syndrome,embedding,0.663880467414856
+reduced motivation,Decreased interest,embedding,0.884422242641449
+"emotional ""flatness",Flat affect,embedding,0.8256763815879822
+loss of interest in exercise,Exercise lack of,embedding,0.8388251066207886
+previously,Residual symptom,embedding,0.5655694603919983
+anhedonia-like symptoms,Anhedonia,embedding,0.8468660712242126
+Severe Hypercalcemia,Hypercalcaemia,embedding,0.9082872867584229
+severe symptomatic hypercalcemia,Hypercalcaemia,embedding,0.8530686497688293
+Hypersensitivity Reaction,Hypersensitivity,embedding,0.9373496174812317
+wheal,,unmapped,0.49095407128334045
+increase in tumoral biomarkers,Tumour marker increased,embedding,0.9473792910575867
+elevation of CA19-9,Cytokeratin 19 increased,embedding,0.6529669165611267
+PS-stable headline,,unmapped,0.34175533056259155
+Respiratory,Respiratory therapy,embedding,0.6764333248138428
+hemorrhagic and pancreatic alterations,Pancreatic haemorrhage,embedding,0.9064538478851318
+Acute Small Bowel Obstruction,Small intestinal obstruction,embedding,0.7494595050811768
+small bowel obstruction,Small intestinal obstruction,embedding,0.9863356351852417
+impaired gastrointestinal motility,Gastrointestinal motility disorder,embedding,0.9474407434463501
+Partially reversible bilateral non-arteritic anterior ischemic optic neuropathy,Optic ischaemic neuropathy,embedding,0.7938092350959778
+branch retinal artery occlusion,Retinal artery occlusion,embedding,0.9384186863899231
+bilateral non-arteritic optic neuropathy,Optic neuropathy,embedding,0.8339637517929077
+NA-AION,,unmapped,0.5120916366577148
+unilateral branch retinal artery occlusion,Retinal artery occlusion,embedding,0.833057701587677
+BRAO,,unmapped,0.49586039781570435
+disc swelling,Intervertebral disc protrusion,embedding,0.8115158081054688
+sudden drop in vision,Sudden visual loss,embedding,0.9581872224807739
+Severe Constipation,Constipation,embedding,0.848831057548523
+severe constipation,Constipation,embedding,0.848831057548523
+facial adipose reduction,Facial cosmetic procedure,embedding,0.8287601470947266
+sagging,Lordosis,embedding,0.5885747075080872
+loss of soft-tissue support,Soft tissue atrophy,embedding,0.8213614225387573
+psychiatric disorders,Mental disorder,embedding,0.9084770679473877
+depressive disorder,Depressive symptom,embedding,0.8951913118362427
+gastrointestinal dysmotility or obstruction,Gastrointestinal motility disorder,embedding,0.8833719491958618
+vision impairment,Visual impairment,embedding,0.9910513162612915
+hepatic impairment,Hepatic failure,embedding,0.9195306897163391
+pancreatobiliary disorder,Pancreatic disorder,embedding,0.9537672996520996
+Functional Small Bowel Obstruction,Small intestinal obstruction,embedding,0.8359177112579346
+functional small bowel obstruction,Small intestinal obstruction,embedding,0.8359177112579346
+neurological sequelae,Neurological procedural complication,embedding,0.7485463619232178
+ruptured acalculous cholecystitis,Gallbladder rupture,embedding,0.7500158548355103
+compromise nutritional intake,Inadequate diet,embedding,0.856610894203186
+muscle loss,Muscle atrophy,embedding,0.8815938234329224
+GI distress,Gastrointestinal tract irritation,embedding,0.8257743120193481
+gastric delay,Gastric hypomotility,embedding,0.7655606865882874
+reduced fatty acid oxidation,Fatty acid oxidation disorder,embedding,0.8392313718795776
+increased glucose metabolism,Blood glucose increased,embedding,0.9243099093437195
+Starvation-Type Euglycemic Ketoacidosis,Starvation ketoacidosis,embedding,0.9280446171760559
+caloric deprivation,Starvation,embedding,0.8144407868385315
+poor intake,Inadequate diet,embedding,0.9186856746673584
+high anion gap metabolic acidosis,Metabolic acidosis,embedding,0.9225641489028931
+Papillary thyroid carcinoma,Papillary thyroid cancer,embedding,0.9754149913787842
+papillary thyroid carcinoma,Papillary thyroid cancer,embedding,0.9754149913787842
+PTC,,unmapped,0.43438291549682617
+Retinal Vascular Events,Retinal vascular disorder,embedding,0.8627463579177856
+retinal vascular events,Retinal vascular disorder,embedding,0.8627463579177856
+retinal arterial occlusions,Retinal artery occlusion,embedding,0.9804801940917969
+neuropathic abdominal pain,Enteric neuropathy,embedding,0.8020631074905396
+inappropriately normal,Medical observation abnormal,embedding,0.5726344585418701
+and,,unmapped,0.4478864073753357
+high proinsulin level,Pancreatic polypeptide level increased,embedding,0.8383340835571289
+respiratory adverse events,Respiratory disorder,embedding,0.7618257403373718
+disproportionate reporting,,unmapped,0.46581313014030457
+asthma-like events,Asthmatic crisis,embedding,0.8167873024940491
+perioperative aspiration pneumonitis,Pneumonitis aspiration,embedding,0.8108705282211304
+ARDS,,unmapped,0.5159302949905396
+spontaneous pneumomediastinum,Pneumomediastinum,embedding,0.9051682949066162
+perioperative aspiration,Therapeutic aspiration,embedding,0.8192525506019592
+bone mass and strength decrease,Bone density decreased,embedding,0.8354350328445435
+Acute Hepatocellular Injury,Hepatocellular injury,embedding,0.9234695434570312
+kidney injury,Renal injury,embedding,0.9927335977554321
+ADRs,,unmapped,0.45326364040374756
+kidney damage,Renal injury,embedding,0.967854380607605
+ketoacidosis reporting,Ketoacidosis,embedding,0.7960613965988159
+ality,Abulia,embedding,0.5510419607162476
+acute disorientation,Disorientation,embedding,0.8888451457023621
+Spontaneous Pneumomediastinum,Pneumomediastinum,embedding,0.9051682949066162
+SPM,,unmapped,0.415604829788208
+Boerhaave's syndrome,Mazabraud's syndrome,embedding,0.7175347805023193
+transmural esophageal rupture,Oesophageal rupture,embedding,0.8925225734710693
+force,,unmapped,0.4634626507759094
+emesis,Vomiting,embedding,0.8326501846313477
+esophageal,Oesophageal anastomosis,embedding,0.6873611211776733
+prolonged drain duration,Drain site complication,embedding,0.817131519317627
+gastrointestinal-related adverse events,Gastrointestinal toxicity,embedding,0.786578893661499
+Rapid Weight Loss,Abnormal loss of weight,embedding,0.845196008682251
+neuromuscular symptoms,Neuromuscular pain,embedding,0.9113969802856445
+changes in mitochondrial and,Mitochondrial cytopathy,embedding,0.8300217390060425
+atrophy-related gene expression,Atrophy,embedding,0.670887291431427
+Prolonged Dysesthesia,Dysaesthesia,embedding,0.6641966104507446
+isolated,Patient isolation,embedding,0.6173083186149597
+choledocholithiasis,Cholelithiasis,embedding,0.8987150192260742
+Starvation ketosis,Starvation ketoacidosis,embedding,0.91340172290802
+starvation ketosis,Starvation ketoacidosis,embedding,0.91340172290802
+eating-disorder psychopathology,Eating disorder,embedding,0.8778420686721802
+Mixed Medullary and Papillary Thyroid Carcinoma,Medullary thyroid cancer,embedding,0.8616236448287964
+medullary and papillary thyroid carcinoma,Medullary thyroid cancer,embedding,0.9146662950515747
+Atypical retrobulbar optic neuropathy,Optic neuropathy,embedding,0.8521000742912292
+asymmetric bilateral visual dysfunction,Heteronymous diplopia,embedding,0.7689897418022156
+retrobulbar optic neuropathy,Optic neuropathy,embedding,0.9071760177612305
+Transient Hyperprolactinemia,Hyperprolactinaemia,embedding,0.8729413747787476
+transient hyperprolactinemia,Hyperprolactinaemia,embedding,0.8729413747787476
+severe angioedema,Angioedema,embedding,0.7271242737770081
+diabetic macular edema,Diabetic retinal oedema,embedding,0.9205814003944397
+DME,,unmapped,0.4132099449634552
+macular hole formation,Macular hole,embedding,0.944470226764679
+progression of diabetic retinopathy,Diabetic retinopathy,embedding,0.9500770568847656
+Glycaemic changes,Blood glucose abnormal,embedding,0.873369574546814
+dysesthesias,Dysaesthesia,embedding,0.9162707328796387
+dermatologic alterations,Dermatologic examination abnormal,embedding,0.8979233503341675
+changes to skin morphology,Skin texture abnormal,embedding,0.8883188962936401
+skin changes,Skin disorder,embedding,0.849988579750061
+associated,,unmapped,0.47904545068740845
+attempts,,unmapped,0.4488152265548706
+intentional self-harm,Intentional self-injury,embedding,0.984351396560669
+suicide,Suicide attempt,embedding,0.8980103731155396
+recurrent hyponatremia,Hyponatraemic syndrome,embedding,0.8181169033050537
+Severe Euglycemic Ketoacidosis,Euglycaemic diabetic ketoacidosis,embedding,0.8986692428588867
+transient neurological deficits,Transient ischaemic attack,embedding,0.7971798777580261
+profound metabolic acidosis,Metabolic acidosis,embedding,0.9216915965080261
+acute renal failure,Acute kidney injury,embedding,0.892198920249939
+altered levels of consciousness,Altered state of consciousness,embedding,0.980064332485199
+thyroid disease,Thyroid disorder,embedding,0.9931750297546387
+Gastrointestinal tract events,Gastrointestinal tract irritation,embedding,0.7552403211593628
+increased muscle uptake of 18F-FDG,Muscle enzyme increased,embedding,0.6459848880767822
+reduces the imaging quality,Imaging procedure abnormal,embedding,0.6979202628135681
+increased muscular 18F-FDG uptake,Muscle enzyme increased,embedding,0.6962684392929077
+Thyroid Dysfunction,Thyroid disorder,embedding,0.9722319841384888
+alter thyroid hormone dynamics,Thyroid hormones increased,embedding,0.8144701719284058
+thyrotoxicosis,Thyrotoxic crisis,embedding,0.9182331562042236
+loss,Death,embedding,0.5764248371124268
+confusion,Confusional state,embedding,0.8941932916641235
+Cutaneous Allodynia,Pain of skin,embedding,0.8107056617736816
+skin pain,Pain of skin,embedding,0.9750093221664429
+mood lability,Affect lability,embedding,0.9054591059684753
+increased impulsivity,Impulsive behaviour,embedding,0.7698280811309814
+HPVG,Human papilloma virus test positive,embedding,0.6355721950531006
+suppression of intestinal,Gastrointestinal decompression,embedding,0.7433348894119263
+elevation of intestinal pressure,Intra-abdominal pressure increased,embedding,0.7780397534370422
+interstitial kidney injury,Renal injury,embedding,0.8581722378730774
+interstitial nephritis,Tubulointerstitial nephritis,embedding,0.8744547367095947
+Serum creatinine,Blood creatinine,embedding,0.9498607516288757
+chronic active tubulointerstitial nephritis,Tubulointerstitial nephritis,embedding,0.8963730931282043
+eosinophilic infiltrates,Eosinophil morphology abnormal,embedding,0.8385276794433594
+adverse renal effect,Renal disorder,embedding,0.8544448614120483
+body odor,Skin odour abnormal,embedding,0.7961304187774658
+odor,Nasal odour,embedding,0.712996244430542
+progressive fatigue,Chronic fatigue syndrome,embedding,0.8437522053718567
+cold intolerance,Cold dysaesthesia,embedding,0.8170972466468811
+arginine vasopressin deficiency,Inappropriate antidiuretic hormone secretion,embedding,0.782602071762085
+severe hyponatremia,Hyponatraemia,embedding,0.9295949935913086
+Non-arteritic anterior ischaemic optic neuropathy,Optic ischaemic neuropathy,embedding,0.8785983920097351
+anesthetic,Anaesthesia,embedding,0.8750621676445007
+emotional lability,Affect lability,embedding,0.9296111464500427
+emergence delirium,Delirium,embedding,0.8186670541763306
+bowel obstruction,Intestinal obstruction,embedding,0.970613956451416
+dermatological,Dermatosis,embedding,0.8429873585700989
+Acute Systemic Complications,Endotoxic shock,embedding,0.701577365398407
+"gastrointestinal, neuropsychiatric, musculoskeletal symptoms",Neuropsychiatric symptoms,embedding,0.6683588624000549
+musculoskeletal and allergic reactions,Arthritis allergic,embedding,0.7498252391815186
+BWL,,unmapped,0.4799557328224182
+excessive daytime sleepiness,Hypersomnia,embedding,0.8972320556640625
+morning headaches,Tension headache,embedding,0.8018310070037842
+central respiratory depression,Respiratory depression,embedding,0.879336953163147
+non-arteritic anterior ischaemic optic neuropathy,Optic ischaemic neuropathy,embedding,0.8785983920097351
+CVD,Cardiovascular disorder,embedding,0.6575546264648438
+Hair loss,Alopecia,embedding,0.9320049285888672
+Euglycemic ketoacidosis,Euglycaemic diabetic ketoacidosis,embedding,0.9624530076980591
+elevated ketone bodies,Blood ketone body increased,embedding,0.954267144203186
+Liver Cirrhosis,Hepatic cirrhosis,embedding,0.9714813232421875
+liver cirrhosis,Hepatic cirrhosis,embedding,0.9714813232421875
+belching,Flatulence,embedding,0.8380326628684998
+reflux,Duodenogastric reflux,embedding,0.775107741355896
+nutritional changes,Nutritional condition abnormal,embedding,0.8980537056922913
+gastrointestinal discomfort,Gastrointestinal pain,embedding,0.9327991008758545
+halitosis,,unmapped,0.5265287756919861
+bad breath,Breath odour,embedding,0.6451957821846008
+enamel erosion,Tooth erosion,embedding,0.9415699243545532
+altered taste,Taste disorder,embedding,0.940913200378418
+Unilateral Transient Osteoporosis of the Hip,Hip deformity,embedding,0.5895201563835144
+unilateral TOH episodes,Agonal rhythm,embedding,0.5575535297393799
+skin breakdown,Skin necrosis,embedding,0.8766924142837524
+disproportionate residual limb volume loss,Limb girth decreased,embedding,0.7095770835876465
+decreased prosthetic use,Prosthesis user,embedding,0.6897466778755188
+increased residual limb pain,Pain in extremity,embedding,0.7455391883850098
+Cardiovascular adverse event reporting,Cardiac monitoring,embedding,0.5761741995811462
+heart failure,Cardiac failure,embedding,0.9816321134567261
+ischemic events,Myocardial infarction,embedding,0.7508818507194519
+haziness,Lethargy,embedding,0.7424996495246887
+distortion of the central part of the left eye,Disorder of globe,embedding,0.6403292417526245
+nAMD,,unmapped,0.4775603413581848
+acute ketoacidosis,Ketoacidosis,embedding,0.8992459774017334
+hyperglycemic ketoacidosis,Euglycaemic diabetic ketoacidosis,embedding,0.906169056892395
+asymptomatic elevation of aminotransferases,Alanine aminotransferase increased,embedding,0.6630378365516663
+disease,Illness,embedding,0.8545046448707581
+acute hepatocellular injury,Hepatocellular injury,embedding,0.9234695434570312
+increased pneumonia,Pneumonia,embedding,0.8144947290420532
+unilateral vitreous hemorrhage,Vitreous haemorrhage,embedding,0.8105873465538025
+alcohol-associated liver disease,Alcoholic liver disease,embedding,0.961296558380127
+ALD,Alpers disease,embedding,0.7099748849868774
+reduced alcohol intake,Blood alcohol decreased,embedding,0.8155855536460876
+SBO,,unmapped,0.437889963388443
+"ecchymotic, petechial rash",Petechiae,embedding,0.8335509300231934
+psychiatric adverse events,Psychosis postoperative,embedding,0.6725844144821167
+injection-site complications,Injection site reaction,embedding,0.8975906372070312
+misuse,Substance use,embedding,0.78819739818573
+ocular AE signals,Oculocardiac reflex,embedding,0.67413729429245
+nsAEs,,unmapped,0.4517289400100708
+gastrointestinal nsAEs,Gastrointestinal pain,embedding,0.6104116439819336
+GIAEs,Giardiasis,embedding,0.624943733215332
+reproductive/hormonal disorders,Ovarian dysfunction,embedding,0.8180809020996094
+menstrual abnormalities,Menstrual disorder,embedding,0.9659744501113892
+progressive drowsiness,Somnolence,embedding,0.7385005950927734
+behavioral changes,Abnormal behaviour,embedding,0.8297216296195984
+aggressive behavior,Aggression,embedding,0.9098681807518005
+psychiatric/behavioral symptoms,Psychiatric symptom,embedding,0.8888135552406311
+SIADH,,unmapped,0.4466158151626587
+orgasmic dysfunction,Orgasm abnormal,embedding,0.9464498162269592
+appetite loss,Decreased appetite,embedding,0.9478192925453186
+progression,Disease progression,embedding,0.8195173144340515
+Severe diabetic ketoacidosis,Diabetic ketoacidosis,embedding,0.9244266748428345
+Simultaneous bilateral NAION,,unmapped,0.47873982787132263
+Visual loss,Visual impairment,embedding,0.951123058795929
+optic nerve event,Optic nerve infarction,embedding,0.7570053339004517
+Immune-mediated necrotising myopathy,Immune-mediated myositis,embedding,0.8414825201034546
+immune-mediated necrotising myopathy,Immune-mediated myositis,embedding,0.8414825201034546
+IMNM,,unmapped,0.4463692009449005
+Euglycemic Ketoacidosis,Euglycaemic diabetic ketoacidosis,embedding,0.9624530076980591
+Non-arteritic Ischemic Optic Neuropathy,Optic ischaemic neuropathy,embedding,0.9164238572120667
+micronutrient deficiencies,Malnutrition,embedding,0.8728398084640503
+muscular disorders,Muscle disorder,embedding,0.9620819091796875
+muscle pain,Muscle discomfort,embedding,0.960525393486023
+reduced,Therapeutic product effect decreased,embedding,0.5987599492073059
+severe gastric stasis,Gastric hypomotility,embedding,0.8097761869430542
+eosinophilic duodenitis,Eosinophilic gastritis,embedding,0.8183486461639404
+high bowel obstruction,Large intestinal obstruction,embedding,0.9304723143577576
+progressive upper gastrointestinal symptoms,Gastric disorder,embedding,0.74052894115448
+eosinophil-driven duodenitis,Eosinophilic gastritis,embedding,0.808173656463623
+mechanical obstruction,Obstruction,embedding,0.8513292074203491
+disproportionality signal,,unmapped,0.5163044929504395
+reproducible urinary frequency,Urodynamics measurement,embedding,0.734893262386322
+penile pruritus,Pruritus genital,embedding,0.9120456576347351
+pelvic/perineal pain,Pelvic pain,embedding,0.9372541904449463
+urologic adverse effects,Urinary tract toxicity,embedding,0.8106983304023743
+atypical urogenital symptoms,Genitourinary symptom,embedding,0.8790667653083801
+gynecological hemorrhagic events,Abnormal uterine bleeding,embedding,0.8550847172737122
+Gynecological hemorrhagic events,Abnormal uterine bleeding,embedding,0.8550847172737122
+rectal bleeding,Rectal haemorrhage,embedding,0.9536846876144409
+Gut microbiota perturbation,Culture stool positive,embedding,0.778754711151123
+systemic inflammation,Systemic infection,embedding,0.8327569961547852
+Pleural and Pericardial Effusions,Pleural effusion,embedding,0.9032837152481079
+pleural and pericardial effusions,Pleural effusion,embedding,0.9032837152481079
+shortness of breath,Dyspnoea,embedding,0.8526588678359985
+lupus,Lupus vulgaris,embedding,0.8530032634735107
+Atypical Pustular Drug Eruption,Drug eruption,embedding,0.7299843430519104
+AGEP,,unmapped,0.5423701405525208
+abnormal gastric retention,Impaired gastric emptying,embedding,0.810508131980896
+"gallbladder, colonic, and renal uptake patterns",Bile output,embedding,0.6719686985015869
+multi-organ side effects,Multi-organ disorder,embedding,0.7483863830566406
+Deep Venous Thrombosis,Deep vein thrombosis,embedding,0.968359112739563
+acute left lower extremity deep venous thrombosis,Deep vein thrombosis,embedding,0.6087250709533691
+DVT,,unmapped,0.5223816633224487
+limb DVT,Peripheral vascular disorder,embedding,0.7832155227661133
+thrombotic complications,Post thrombotic syndrome,embedding,0.8202922344207764
+Delayed gastric emptying,Impaired gastric emptying,embedding,0.9128872156143188
+pulmonary aspiration risk,Pneumonia aspiration,embedding,0.721371054649353
+pancreatic cystic lesions,Pancreatic cyst,embedding,0.9538171291351318
+large distal pancreatic mucinous cystic neoplasms,Pancreatic cystadenoma,embedding,0.847121000289917
+structural pancreatic changes,Pancreatic calcification,embedding,0.8264661431312561
+mucinous cystic neoplasms,Mucinous cystadenocarcinoma ovary,embedding,0.7912306785583496
+activation of brown adipose tissue,Fat redistribution,embedding,0.6638424396514893
+Non-Arteritic Ischaemic Optic Neuropathy,Optic ischaemic neuropathy,embedding,0.9295570850372314
+vision-loss,Visual impairment,embedding,0.9007997512817383
+tumors,Neoplasm,embedding,0.8796277642250061
+insulin,Blood insulin,embedding,0.8917798399925232
+severe hypoglycemia,Hypoglycaemia,embedding,0.8931796550750732
+Recurrent bilateral brachial plexus neuritis,Brachial plexopathy,embedding,0.7521909475326538
+recurrent bilateral upper limb weakness,Useless hand syndrome,embedding,0.6454890966415405
+severe lumbar spinal epidural lipomatosis,Epidural lipomatosis,embedding,0.8709647059440613
+euDKA,,unmapped,0.40590012073516846
+elevated amylase,Amylase increased,embedding,0.958446741104126
+pancreatic stress,Pancreatic failure,embedding,0.7727363705635071
+Bariatric Surgery,Gastroplasty,embedding,0.8089537620544434
+AEs associated with,,unmapped,0.547617495059967
+skin,Therapeutic skin care topical,embedding,0.7573592066764832
+menstruation,Intermenstrual bleeding,embedding,0.8626747131347656
+psychiatric and nervous system,Neuropsychological symptoms,embedding,0.6360929608345032
+Severe Small-Bowel Obstruction,Small intestinal obstruction,embedding,0.770325779914856
+motility changes,Dyskinesia,embedding,0.6964237689971924
+baseline,,unmapped,0.4134688973426819
+obstructive complications,Obstruction,embedding,0.7522561550140381
+vision loss,Visual impairment,embedding,0.9446046352386475
+Acute liver injury,Liver injury,embedding,0.9218688011169434
+acute hepatocellular liver injury,Hepatocellular injury,embedding,0.908205509185791
+ION,,unmapped,0.5122631788253784
+increased menstrual frequency,Heavy menstrual bleeding,embedding,0.8690305948257446
+reduced body mass index,Body mass index decreased,embedding,0.9522268176078796
+lowered luteinizing hormone and free androgen index,Blood luteinising hormone decreased,embedding,0.9194860458374023
+increased sex hormone-binding globulin levels,Sex hormone binding globulin increased,embedding,0.9764033555984497
+WAT browning,Melanosis,embedding,0.6208533048629761
+decreased lipid storage,Lipids decreased,embedding,0.8519222736358643
+Cutaneous AEs,Skin erosion,embedding,0.7201469540596008
+cosmetic,Skin cosmetic procedure,embedding,0.6853694915771484
+aesthetic changes,Skin wrinkling,embedding,0.6555466055870056
+facial volume loss,Face oedema,embedding,0.7503812313079834
+gained,Weight increased,embedding,0.6311638355255127
+acute gallstone pancreatitis,Cholecystitis acute,embedding,0.8090633153915405
+transient intestinal ischemia,Intestinal ischaemia,embedding,0.7945617437362671
+Oral Dysfunction,Oral disorder,embedding,0.9273164868354797
+Oral Adverse Effects,Oral administration complication,embedding,0.8503941893577576
+oral side effects,Oral administration complication,embedding,0.8030613660812378
+alteration in salivary function,Saliva altered,embedding,0.8562957048416138
+sepsis physiology,Sepsis,embedding,0.8375362157821655
+metabolic derangement,Metabolic disorder,embedding,0.8446751832962036
+Major adverse cardiovascular and limb events,Vascular injury,embedding,0.6587832570075989
+hypoxemia,Hypoxia,embedding,0.9760556221008301
+euglycaemic ketoacidosis,Euglycaemic diabetic ketoacidosis,embedding,0.9726482033729553
+slow,Sluggishness,embedding,0.6314287185668945
+acute foot drop,Loss of control of legs,embedding,0.6207271218299866
+Acute Mesenteric Ischemia,Intestinal ischaemia,embedding,0.7995266914367676
+acute mesenteric ischemia,Intestinal ischaemia,embedding,0.7995266914367676
+arrhythmic,Arrhythmia,embedding,0.9793332815170288
+"major CV, and neurological outcomes",Cerebrovascular accident,embedding,0.6830381155014038
+AFL,,unmapped,0.45287004113197327
+Diverticular Stricture,Large intestinal stenosis,embedding,0.8118814826011658
+Hepatic Abscess,Liver abscess,embedding,0.9738268852233887
+hepatic abscesses,Liver abscess,embedding,0.9510807394981384
+reduced colonic motility,Infrequent bowel movements,embedding,0.7927520275115967
+altered bile flow,Bile output abnormal,embedding,0.8950339555740356
+microbiota changes,Microbiology test abnormal,embedding,0.7462109327316284
+exacerbating diverticular disease,Complicated diverticulitis,embedding,0.8371226191520691
+adverse cardiovascular events,Cardiovascular disorder,embedding,0.7533930540084839
+renal adverse events,Renal injury,embedding,0.8196558952331543
+persistent gastrointestinal symptoms,Functional gastrointestinal disorder,embedding,0.7668090462684631
+bilateral lower extremity pain,Pain in extremity,embedding,0.650469183921814
+cramping,Muscle spasms,embedding,0.829992413520813
+profound electrolyte abnormalities,Electrolyte imbalance,embedding,0.8277176022529602
+Ozempic,,unmapped,0.4355989098548889
+severe postprandial hypoglycemia,Postprandial hypoglycaemia,embedding,0.9568122625350952
+acute abdominal pain,Acute abdomen,embedding,0.8857100009918213
+Interstitial Nephritis,Tubulointerstitial nephritis,embedding,0.87445467710495
+acute-to-chronic tubulointerstitial nephritis,Tubulointerstitial nephritis,embedding,0.9387929439544678
+worsening of atypical anorexia nervosa,Anorexia nervosa,embedding,0.7771722078323364
+affect mental health,Mood altered,embedding,0.7729169130325317
+neuro-ophthalmic,Ophthalmological examination,embedding,0.6725603938102722
+gynecologic tumor,Female reproductive neoplasm,embedding,0.9618440866470337
+intra-uterus tumor,Uterine neoplasm,embedding,0.9423311948776245
+intra-uterus neoplasms,Uterine neoplasm,embedding,0.9569123387336731
+Inflammatory optic neuritis,Optic neuritis,embedding,0.9643614292144775
+inflammatory optic neuritis,Optic neuritis,embedding,0.9643614292144775
+inflammatory ocular conditions,Eye inflammation,embedding,0.9502383470535278
+optic neuropathies,Optic neuropathy,embedding,0.9649624824523926
+ocular inflammation,Eye inflammation,embedding,0.9822127819061279
+3P-MACE,,unmapped,0.5402200818061829
+increased severe food preoccupation episodes,Selective eating disorder,embedding,0.7613318562507629
+increased delta-theta frequency,Electrocardiogram delta waves abnormal,embedding,0.710097074508667
+CKD,Renal failure,embedding,0.8215744495391846
+fragility fractures,Traumatic fracture,embedding,0.7172505259513855
+proliferative DR,Retinopathy proliferative,embedding,0.6636953949928284
+PDR,,unmapped,0.44773614406585693
+Acute Deep Vein Thrombosis,Deep vein thrombosis,embedding,0.8531680703163147
+thromboembolic events,Embolism,embedding,0.7539766430854797
+Syndrome of Inappropriate Antidiuretic Hormone Secretion,Inappropriate antidiuretic hormone secretion,embedding,0.9438419342041016
+tonic-clonic seizures,Generalised tonic-clonic seizure,embedding,0.9044132828712463
+Gastrointestinal,Gastrointestinal disorder,embedding,0.7379348874092102
+increase in non-serious adverse events,Adverse event,embedding,0.5569547414779663
+increase any adverse events,Increased dose administered,embedding,0.6390172839164734
+increase in adverse events,Adverse event,embedding,0.6729965806007385
+obstructive sleep apnea,Obstructive sleep apnoea syndrome,embedding,0.9405835866928101
+Perioperative,Postoperative care,embedding,0.802794337272644
+bronchoaspiration,Bronchospasm,embedding,0.7367733716964722
+severe euDKA,,unmapped,0.5057521462440491
+carbohydrate deficiency,Carbohydrate metabolism disorder,embedding,0.8745905160903931
+decreased,Therapeutic product effect decreased,embedding,0.664149820804596
+administration,Drug therapy,embedding,0.6372814178466797
+metabolic decompensation,Physical deconditioning,embedding,0.7569945454597473
+severe hypoglycaemia,Hypoglycaemia,embedding,0.9047585129737854
+gallstones,Cholelithiasis,embedding,0.8366831541061401
+DIL,,unmapped,0.47884243726730347
+Gastroparesis,Gastric hypomotility,embedding,0.803551435470581
+mild pancreatitis,Idiopathic pancreatitis,embedding,0.82289719581604
+mild,,unmapped,0.5083260536193848
+transient liver failure,Acute hepatic failure,embedding,0.8230997920036316
+ocular safety signals,Optometric therapy,embedding,0.611979603767395
+visual impairment/diabetic retinopathy,Diabetic blindness,embedding,0.8624392747879028
+pregnancy outcome,Pregnancy,embedding,0.7633775472640991
+low birth weight,Low birth weight baby,embedding,0.9717103242874146
+Altered Clearance,Drug clearance decreased,embedding,0.6530575752258301
+elevated lithium levels,Antipsychotic drug level increased,embedding,0.6102258563041687
+oral intake,Enteral nutrition,embedding,0.6318767070770264
+colorectal tumors,Colorectal neoplasm,embedding,0.9697085618972778
+increased colorectal tumor rate,Colorectal cancer,embedding,0.8161177039146423
+multisystem adverse reactions,Idiosyncratic drug reaction,embedding,0.7400546073913574
+pathological changes,Histology abnormal,embedding,0.7268213033676147
+worsening palpitations,Systolic dysfunction,embedding,0.7591853141784668
+thyroid dysfunction,Thyroid disorder,embedding,0.9722319841384888
+Exacerbation of Postural Orthostatic Tachycardia Syndrome,Postural orthostatic tachycardia syndrome,embedding,0.9530636072158813
+POTS,,unmapped,0.43451493978500366
+orthostatic intolerance symptoms,Orthostatic intolerance,embedding,0.853954553604126
+increases in resting heart rate,Heart rate increased,embedding,0.8197107911109924
+increase in both,Total lung capacity increased,embedding,0.5595679879188538
+standing heart rate,Heart rate,embedding,0.7472819089889526
+markedly elevated creatine kinase levels,Creatine kinase increased,embedding,0.9262634515762329
+iterative,,unmapped,0.5084385871887207
+reduced food intake,Inadequate diet,embedding,0.9065642952919006
+acute kidney failure,Acute kidney injury,embedding,0.9010378122329712
+increased gastrointestinal,Digestive enzyme increased,embedding,0.7761533260345459
+and gallbladder,Gallbladder disorder,embedding,0.626787543296814
+teratogenic,Teratogenicity,embedding,0.8378766775131226
+Multiorgan Failure,Transplant failure,embedding,0.6441916227340698
+dysphoric,Dysphoria,embedding,0.7741576433181763
+pica behavior,Pica,embedding,0.5708824992179871
+the,,unmapped,0.3594858944416046
+neuromuscular junction degradation,Neuromuscular toxicity,embedding,0.7022430896759033
+decline in muscle strength,Muscular weakness,embedding,0.92127525806427
+physical performance,Physiotherapy,embedding,0.6798243522644043
+neuronal damage,Nervous system injury,embedding,0.8544480800628662
+ocular complications,Eye disorder,embedding,0.9184530973434448
+ischemic optic event,Optic nerve infarction,embedding,0.8410375118255615
+nausea/vomiting,Vomiting,embedding,0.875916600227356
+overall adverse events,Adverse event,embedding,0.744549036026001
+increase genital infections,Genital infection,embedding,0.8579016923904419
+diabetes,Diabetes mellitus,embedding,0.9302433133125305
+Ocular Adverse Events,Ocular toxicity,embedding,0.8056568503379822
+face,Plethoric face,embedding,0.6289546489715576
+aesthetic,Orthokeratology,embedding,0.5604760646820068
+prematurely aged and,Premature ageing,embedding,0.8119324445724487
+fatigued facial appearance,Facial wasting,embedding,0.772598385810852
+increase in nausea,Nausea,embedding,0.8147836923599243
+increased constipation,Constipation,embedding,0.8519546985626221
+non-arteritic ischemic optic neuropathy,Optic ischaemic neuropathy,embedding,0.9164238572120667
+progressive decline in visual acuity,Visual acuity reduced,embedding,0.8133341073989868
+venous thromboembolism,Embolism venous,embedding,0.8920031785964966
+VTE,,unmapped,0.49754005670547485
+lower back pain,Back pain,embedding,0.9103487730026245
+poor oral intake,Inadequate diet,embedding,0.8612511157989502
+Liver,Liver scan,embedding,0.6297919750213623
+Neuropsychiatric side effects,Neuroleptic-induced deficit syndrome,embedding,0.6947333216667175
+and physical symptoms,General symptom,embedding,0.843016505241394
+significant weight loss,Abnormal loss of weight,embedding,0.8708193302154541
+psychiatric side,Psychiatric symptom,embedding,0.6657884120941162
+Diabetic Ketoalkalosis,Diabetic ketoacidosis,embedding,0.9208400249481201
+diabetic ketoalkalosis,Diabetic ketoacidosis,embedding,0.9208400249481201
+Worsening vasomotor symptoms,Vasospasm,embedding,0.7005279064178467
+mood changes,Mood altered,embedding,0.9423123002052307
+worsening of vasomotor symptoms,Vasospasm,embedding,0.7059876918792725
+increased symptoms of menopause,Menopausal symptoms,embedding,0.9124522805213928
+changes in mood,Mood altered,embedding,0.9459060430526733
+increased incidence,Condition aggravated,embedding,0.5881739854812622
+of vasomotor symptoms,Cardiovascular symptom,embedding,0.7160297632217407
+bilateral,,unmapped,0.5243576765060425
+unilateral,,unmapped,0.4915587306022644
+PET,,unmapped,0.4883764386177063
+thyroid tumors,Thyroid neoplasm,embedding,0.9324901103973389
+localized reaction,Local reaction,embedding,0.926590621471405
+maculopapular erythema,Rash maculovesicular,embedding,0.7884848117828369
+joint pain,Arthralgia,embedding,0.9136226177215576
+allergies,Hypersensitivity,embedding,0.8466671705245972
+fever,Pyrexia,embedding,0.8562535643577576
+indigestion,Gastrointestinal pain,embedding,0.7675021886825562
+hives,Urticaria,embedding,0.8292547464370728
+level 1 hypoglycemia,Hypoglycaemia,embedding,0.8014832735061646
+minor adverse events,Adverse event,embedding,0.7223166227340698
+minor,,unmapped,0.42362621426582336
+Diabetic Lumbosacral Radiculoplexus,Lumbosacral radiculoplexus neuropathy,embedding,0.7878785729408264
+Common Fibular Neuropathies,Peroneal nerve palsy,embedding,0.8225472569465637
+nonarteritic ischemic optic neuropathy,Optic ischaemic neuropathy,embedding,0.9208753108978271
+Small Bowel Pseudo-Obstruction,Intestinal pseudo-obstruction,embedding,0.9653764367103577
+Ileitis,Enteritis,embedding,0.9275474548339844
+gastrointestinal problems,Gastrointestinal disorder,embedding,0.9352719783782959
+pleuritic chest pain,Pleuritic pain,embedding,0.957312822341919
+VTEs,,unmapped,0.5115551352500916
+ADR,,unmapped,0.38684529066085815
+", endocrine, liver, and gallbladder systems",Polyglandular disorder,embedding,0.57049560546875
+Neurodegeneration,Neurodegenerative disorder,embedding,0.9540534019470215
+Stroke,Cerebrovascular accident,embedding,0.8291808366775513
+intracerebral hemorrhage,Cerebral haemorrhage,embedding,0.9419090747833252
+mortality,Death,embedding,0.8783746957778931
+pulmonary aspiration,Aspiration,embedding,0.9044976234436035
+acute heart failure,Cardiac failure acute,embedding,0.9637355208396912
+worsening of diabetic retinopathy,Diabetic retinopathy,embedding,0.9475023150444031
+Early worsening of diabetic retinopathy,Diabetic retinopathy,embedding,0.890281081199646
+EWDR,,unmapped,0.45585960149765015
+proliferative diabetic retinopathy,Retinopathy proliferative,embedding,0.9004989862442017
+increased gastric residual content,Gastric residual increased,embedding,0.94588702917099
+GRC,,unmapped,0.4243711829185486
+aborted esophagogastroduodenoscopy,Oesophagogastroduodenoscopy,embedding,0.664177656173706
+functional decline,Performance status decreased,embedding,0.8033599853515625
+muscle decline,Muscle atrophy,embedding,0.9155560731887817
+electrolyte disturbances,Electrolyte imbalance,embedding,0.9513165950775146
+severe electrolyte disturbances,Electrolyte imbalance,embedding,0.8853927254676819
+GI side,,unmapped,0.5012229084968567
+Psychiatric and psychological adverse effects,Mental disorder,embedding,0.6647803783416748
+psychiatric safety profile,Psychiatric evaluation,embedding,0.6679484844207764
+psychiatric ADR,Psychiatric care,embedding,0.7784175872802734
+unconsciousness,Loss of consciousness,embedding,0.9221854209899902
+speech impairment,Speech disorder,embedding,0.9516552686691284
+anti-NMDA receptor autoimmune encephalitis,Autoimmune encephalopathy,embedding,0.8363024592399597
+elevation of creatine kinase,Creatine kinase increased,embedding,0.9552936553955078
+hyperpigmentation,Skin hyperpigmentation,embedding,0.9647465944290161
+bruising,Contusion,embedding,0.9292470216751099
+effect,Adverse reaction,embedding,0.656644880771637
+functioning,General physical condition,embedding,0.5507330298423767
+psychopathological symptoms,Psychiatric symptom,embedding,0.8364830017089844
+SIRS,,unmapped,0.44486355781555176
+body weight loss,Abnormal loss of weight,embedding,0.9234458208084106
+GI adverse,Gastrointestinal toxicity,embedding,0.7406749725341797
+Psychiatric adverse events,Psychosis postoperative,embedding,0.6725844144821167
+dysfunction,Vital functions abnormal,embedding,0.6580551862716675
+insufficient,Underdose,embedding,0.5724936723709106
+painless biphasic thyroiditis,Silent thyroiditis,embedding,0.7750446200370789
+transient hypothyroidism,Decompensated hypothyroidism,embedding,0.841302752494812
+painless thyroiditis,Silent thyroiditis,embedding,0.9099165201187134
+EKA,,unmapped,0.4345724284648895
+caloric restriction,Fluid intake restriction,embedding,0.7542136907577515
+relapse,Disease recurrence,embedding,0.8195825815200806
+violent behavior,Aggression,embedding,0.900736927986145
+increased food intake,Hyperphagia,embedding,0.8773314952850342
+weight regain,Weight control,embedding,0.6985009908676147
+NAE,,unmapped,0.4140406847000122
+Anomic Aphasia,Aphasia,embedding,0.8973106145858765
+Neurocysticercosis Reactivation,Neurocysticercosis,embedding,0.8850572109222412
+facial deflation,Facial operation,embedding,0.7702730298042297
+prematurely aged appearance,Premature ageing,embedding,0.9039230346679688
+optic nerve and retinal AEs,Optic nerve disorder,embedding,0.7219277620315552
+retinal/vitreous detachment,Retinal detachment,embedding,0.9273102283477783
+retinal/vitreous hemorrhage,Retinal haemorrhage,embedding,0.9316180348396301
+ocular AEs,Anterior chamber flare,embedding,0.712409257888794
+poor appetite,Decreased appetite,embedding,0.9881511926651001
+euglycemic DKA,Euglycaemic diabetic ketoacidosis,embedding,0.716063380241394
+acute and chronic renal injury,Acute kidney injury,embedding,0.8952018022537231
+cardiac adverse events,Cardiac dysfunction,embedding,0.7641134262084961
+gastrointestinal (,Gastrointestinal disorder,embedding,0.6340161561965942
+Discoid Lupus Erythematosus,Cutaneous lupus erythematosus,embedding,0.8726712465286255
+pruritic,Rash pruritic,embedding,0.9092330932617188
+irregular,Fluctuance,embedding,0.6633131504058838
+scaly purple-red plaque,Skin plaque,embedding,0.7382206320762634
+transient small bowel intussusception,Intussusception,embedding,0.7708939909934998
+altered gastrointestinal motility,Gastrointestinal motility disorder,embedding,0.9494248628616333
+ADEs,,unmapped,0.5116103291511536
+"Fatal, Fulminant, Necrotizing Pancreatitis",Pancreatitis necrotising,embedding,0.9068499207496643
+fatal,Clinical death,embedding,0.8477859497070312
+Pemphigus Vulgaris,Pemphigus,embedding,0.9085860252380371
+erosive lesions on the palatal,Palatal ulcer,embedding,0.8150397539138794
+Hypoglycemic symptoms,Hypoglycaemia,embedding,0.7845608592033386
+worsen DR,Disease progression,embedding,0.6029157042503357
+Acute Duodenal Ulcer Perforation,Duodenal ulcer perforation,embedding,0.9421194791793823
+worsening gastrointestinal symptoms,Gastrointestinal disorder,embedding,0.8066295385360718
+clinical complications associated with,Disease complication,embedding,0.9166781902313232
+Supra,Caput succedaneum,embedding,0.5850720405578613
+Anti-neutrophil Cytoplasmic Antibody (ANCA)-Associated Vasculitis,Anti-neutrophil cytoplasmic antibody positive vasculitis,embedding,0.9363898038864136
+markedly elevated cytoplasmic anti-neutrophil cytoplasmic antibody,Antineutrophil cytoplasmic antibody increased,embedding,0.912182092666626
+c-ANCA,Antineutrophil cytoplasmic antibody,embedding,0.595514714717865
+autoimmunity,Autoimmune disorder,embedding,0.9167346358299255
+age-related loss of muscle mass and strength,Muscle atrophy,embedding,0.8305906057357788
+muscle mass loss,Muscle atrophy,embedding,0.8361568450927734
+Hypoglycemic events,Hypoglycaemia,embedding,0.8661883473396301
+dependency,Dependence,embedding,0.936680793762207
+eczematous,Eczema,embedding,0.9552274346351624
+gallbladder-related disorders,Gallbladder disorder,embedding,0.9742168188095093
+biliary,Biliary anastomosis,embedding,0.6230112314224243
+increased GI adverse outcomes,Gastrointestinal disorder,embedding,0.754318356513977
+Increased vision impairment,Visual impairment,embedding,0.8686004877090454
+ocular safety,Optometric therapy,embedding,0.6299076080322266
+Non arteritic ischemic optic neuropathy,Optic ischaemic neuropathy,embedding,0.9038110375404358
+ophthalm,Ophthalmologic treatment,embedding,0.7882478833198547
+suicidal ideation and behaviour,Suicidal ideation,embedding,0.9602806568145752
+inadequate visualization,Visuospatial deficit,embedding,0.7490839958190918
+food residues,Food contamination,embedding,0.6301385760307312
+recurrent epigastric pain,Epigastric discomfort,embedding,0.7908225655555725
+Anterior ischemic optic neuropathy,Optic ischaemic neuropathy,embedding,0.9281638860702515
+worsening of retinopathy,Retinopathy,embedding,0.8902971148490906
+peripapillary,Peripapillary pigmentation,embedding,0.6187425851821899
+ation,Andropause,embedding,0.551844596862793
+venous congestion,Venous hypertension,embedding,0.8260583877563477
+Minimal Change Podocytopathy,Eccrine squamous syringometaplasia,embedding,0.5734058022499084
+Thin Glomerular Basement Membrane,Hyaline occlusive glomerular microangiopathy,embedding,0.8140528202056885
+acute tubular injury,Renal tubular injury,embedding,0.933082103729248
+acute interstitial nephritis,Tubulointerstitial nephritis,embedding,0.8142093420028687
+Podocytopathies,Foot deformity,embedding,0.6755692958831787
+bilateral lower extremity edema,Oedema peripheral,embedding,0.5955823659896851
+foamy urine,Urine viscosity abnormal,embedding,0.6826885938644409
+Acute Functional Gastric Outlet Obstruction,Obstruction gastric,embedding,0.6905030608177185
+acute functional gastric outlet obstruction,Obstruction gastric,embedding,0.6905030608177185
+Bowel Obstruction,Intestinal obstruction,embedding,0.970613956451416
+chemical pancreatitis,Pancreatic toxicity,embedding,0.776604950428009
+mental illness,Mental disorder,embedding,0.9517269134521484
+Gallbladder-related disorders,Gallbladder disorder,embedding,0.974216639995575
+otolaryngologic AEs,"Ear, nose and throat disorder",embedding,0.6805788278579712
+gastrointestinal ADRs,Gastrointestinal disorder,embedding,0.578504204750061
+low back pain,Back pain,embedding,0.9177171587944031
+neuropsychiatric AEs,Neuropsychiatric symptoms,embedding,0.7218506336212158
+Ophthalmic Complications,Eye disorder,embedding,0.8632079362869263
+ophthalmic complications,Eye disorder,embedding,0.8632079362869263
+ophthalmic complication,Eye disorder,embedding,0.8423336744308472
+skin tenderness,Pain of skin,embedding,0.8866804242134094
+acute epigastric pain,Epigastric discomfort,embedding,0.8729699850082397
+Mitochondrial Dysfunction,Mitochondrial cytopathy,embedding,0.9078472256660461
+persistent migraines,Migraine prodrome,embedding,0.9142158627510071
+auras,Aura,embedding,0.886350154876709
+recurrent euglycemic ketosis,Euglycaemic diabetic ketoacidosis,embedding,0.7692801356315613
+Severe Hypomagnesemia,Hypomagnesaemia,embedding,0.9333779215812683
+severe hypomagnesemia,Hypomagnesaemia,embedding,0.9333779215812683
+Hypoglycemic Ketoacidosis,Diabetic ketoacidosis,embedding,0.9162379503250122
+hypoglycemic ketoacidosis,Diabetic ketoacidosis,embedding,0.9162379503250122
+ETD,,unmapped,0.4269518256187439
+patulous ETD,,unmapped,0.5386470556259155
+PETD,,unmapped,0.4853750467300415
+Ear complaints,Ear discomfort,embedding,0.9490069150924683
+postoperative complications,Post procedural complication,embedding,0.9610783457756042
+"repetitive, self-sustained arrhythmogenic electrocardiograms",Pacemaker generated arrhythmia,embedding,0.5976300239562988
+casein kinase 2,Creatine kinase BB,embedding,0.5717729330062866
+hyperphosphorylation,Hyperphosphataemia,embedding,0.695826530456543
+AP events,,unmapped,0.5027282238006592
+biliary diseases,Biliary tract disorder,embedding,0.9475836157798767
+gallbladder/biliary diseases,Gallbladder disorder,embedding,0.9123476147651672
+Worsening heart-failure,Cardiac failure chronic,embedding,0.8708937764167786
+severe or serious gastrointestinal events,Intestinal failure,embedding,0.716236412525177
+Impairs Renal Function,Renal impairment,embedding,0.9372801780700684
+female kidney,Pelvic kidney,embedding,0.7452970743179321
+impairing kidney function,Renal impairment,embedding,0.9385775327682495
+increase in thiopurine metabolite levels,Blood uric acid increased,embedding,0.6838324666023254
+Colonic Ischemia,Colitis ischaemic,embedding,0.8765392899513245
+colonic ischemia,Colitis ischaemic,embedding,0.8765392899513245
+increased residual gastric content,Gastric residual increased,embedding,0.9087753891944885
+RGC,,unmapped,0.3823367953300476
+increased RGC,Reticulocyte haemoglobin increased,embedding,0.6617838144302368
+suicidal,Suicidal behaviour,embedding,0.9214786291122437
+severe acute pancreatitis,Pancreatitis acute,embedding,0.8951964378356934
+psychiatric conditions,Mental disorder,embedding,0.8687440156936646
+Pulmonary aspiration,Aspiration,embedding,0.9044976234436035
+gastric food retention,Impaired gastric emptying,embedding,0.7903280258178711
+increased gastrointestinal symptoms,Gastrointestinal tract irritation,embedding,0.8310902118682861
+loss of appetite,Decreased appetite,embedding,0.9441421031951904
+gastric fullness,Gastric dilatation,embedding,0.8405047655105591
+gastrointestinal like bloating,Abdominal distension,embedding,0.7835651636123657
+kidney adverse events,Renal injury,embedding,0.8221951723098755
+AIN,,unmapped,0.40013837814331055
+podocytopathy,Palmoplantar pustulosis,embedding,0.6405559778213501
+podocytopathies,Foot deformity,embedding,0.6755692958831787
+Acute Liver Injury,Liver injury,embedding,0.9218688011169434
+in BMIz,Body mass index,embedding,0.7283095121383667
+moderate gastrointestinal AEs,,unmapped,0.4852539300918579
+CV death,Cardiac death,embedding,0.7893404364585876
+undetermined death,Accidental death,embedding,0.735242486000061
+Reversible bilateral central scotoma,Visual midline shift syndrome,embedding,0.6483386158943176
+"bilateral, incongruent central visual scotoma",Central vision loss,embedding,0.7135077714920044
+round central scotoma,Scintillating scotoma,embedding,0.737553060054779
+suicidal and self-injurious adverse drug reactions,Intentional overdose,embedding,0.7697378396987915
+suicidal and self-injurious ADRs,Self-destructive behaviour,embedding,0.7283018827438354
+suicidal and/or self-injurious ADRs,Self-destructive behaviour,embedding,0.7278837561607361
+smoldering pancreas,Walled-off pancreatic necrosis,embedding,0.8129926919937134
+repeated,,unmapped,0.5396331548690796
+self-injury,Intentional self-injury,embedding,0.9566223621368408
+SIS,,unmapped,0.4240145683288574
+leukocytoclastic vasculitis,Anti-neutrophil cytoplasmic antibody positive vasculitis,embedding,0.8051367998123169
+LCV,,unmapped,0.47233837842941284
+skin-limited LCV,,unmapped,0.5249496698379517
+foot drop,Loss of control of legs,embedding,0.7069706916809082
+peroneal nerve neuropathy,Peroneal nerve palsy,embedding,0.9403287768363953
+slimmer's paralysis,Paralysis,embedding,0.6764739751815796
+bilateral foot drop,Loss of control of legs,embedding,0.6419166922569275
+metabolic and nutritional AEs,Metabolic disorder,embedding,0.696513295173645
+suppressed thyroid stimulating hormone levels,Thyroid stimulating hormone deficiency,embedding,0.9508846998214722
+slurred speech,Poverty of speech,embedding,0.8205328583717346
+word-finding difficulty,Aphasia,embedding,0.7988182902336121
+restricted extraocular movements,Binocular eye movement disorder,embedding,0.8184792995452881
+grade 4 elevated lipase,Lipase increased,embedding,0.869260311126709
+Cutaneous hypersensitivity reaction,Skin sensitisation,embedding,0.9047073125839233
+cutaneous hypersensitivity reactions,Dermatitis allergic,embedding,0.9103138446807861
+Affect Mood,Mood altered,embedding,0.8205021619796753
+Worsened Depression,Depression,embedding,0.7717496752738953
+adverse mood changes,Mood altered,embedding,0.9098721742630005
+respiratory AEs,Respiratory distress,embedding,0.6582253575325012
+Delayed Type Hypersensitivity Reaction,Type IV hypersensitivity reaction,embedding,0.8169563412666321
+skin adverse reactions,Severe cutaneous adverse reaction,embedding,0.8857849836349487
+delayed-type hypersensitivity reaction,Type IV hypersensitivity reaction,embedding,0.8087948560714722
+Acute Kidney and Liver Injury,Acute kidney injury,embedding,0.8784044981002808
+hepatic injury,Hepatocellular injury,embedding,0.9653011560440063
+elevation of hepatic transaminases,Transaminases increased,embedding,0.8253577947616577
+stage III diabetic nephropathy,Diabetic nephropathy,embedding,0.8622949123382568
+paranoid delusions,Delusion,embedding,0.8375928401947021
+serum,Laboratory test,embedding,0.610609233379364
+levels were,Drug level therapeutic,embedding,0.5914973616600037
+elevated,Growth accelerated,embedding,0.5918316841125488
+slowed gastric emptying affecting,Impaired gastric emptying,embedding,0.9356685876846313
+symptomatic nausea,Nausea,embedding,0.853290319442749
+phosphodiesterase type 5 inhibitors,,unmapped,0.4854978919029236
+testosterone deficiency,Testosterone deficiency syndrome,embedding,0.9778850674629211
+elevation of serum CA19-9 and CA242,Cytokeratin 19 increased,embedding,0.6834876537322998
+elevated pancreatic tumour markers,Pancreatic polypeptide level increased,embedding,0.8073270916938782
+Thyroid Carcinogenic Risk,Thyroid cancer,embedding,0.7317408919334412
+symptomatic gastrointestinal symptoms,Gastrointestinal tract irritation,embedding,0.8279613256454468
+progression of motor disability,Motor dysfunction,embedding,0.7438726425170898
+worsened lactose intolerance,Lactose intolerance,embedding,0.9146199822425842
+gluten intolerance,Gluten sensitivity,embedding,0.9672598242759705
+small intestinal bacterial overgrowth,Gastrointestinal bacterial overgrowth,embedding,0.9386191368103027
+Exocrine Pancreatic Insufficiency,Pancreatic failure,embedding,0.9322099685668945
+exocrine pancreatic insufficiency,Pancreatic failure,embedding,0.9322099685668945
+exogenous pancreatic insufficiency,Pancreatic toxicity,embedding,0.8385817408561707
+Lupus Erythematosus,Cutaneous lupus erythematosus,embedding,0.9073058366775513
+petechial rash,Petechiae,embedding,0.940865695476532
+reduced appetite,Decreased appetite,embedding,0.9978556036949158
+Suicide/self-injury,Intentional self-injury,embedding,0.8593372702598572
+"emotional, biological, and psychological responses",Psychological factor affecting medical condition,embedding,0.6024956703186035
+suicidal and self-injurious ideations,Suicidal ideation,embedding,0.909590482711792
+increases in gastrointestinal adverse effects,Gastrointestinal disorder,embedding,0.7554057240486145
+muscular responses,Muscle release,embedding,0.7413467764854431
+alterations in gut microbiota,Culture stool positive,embedding,0.7476648092269897
+increase in the abundance of Akkermansia,Fungal test positive,embedding,0.6683446764945984
+major adverse cardiovascular events,Cardiogenic shock,embedding,0.6821253299713135
+stroke,Cerebrovascular accident,embedding,0.8291808366775513
+nausea and,Nausea,embedding,0.919337809085846
+gastroparoresis,Gastric atony,embedding,0.702840268611908
+premature ventricular contractions,Ventricular arrhythmia,embedding,0.8812847137451172
+increase in ventricular premature beats,Ventricular extrasystoles,embedding,0.8736108541488647
+ventricular premature beats,Ventricular extrasystoles,embedding,0.8911767601966858
+gastrointestinal (GI) symptoms,Gastrointestinal pain,embedding,0.844565212726593
+gastrointestinal-related events,Gastrointestinal disorder,embedding,0.8148524761199951
+Systemic Allergic Reaction,Immune-mediated adverse reaction,embedding,0.7528793215751648
+systemic hypersensitivity,Hypersensitivity,embedding,0.782986044883728
+severe disseminated pruritus,Pruritus allergic,embedding,0.7204126715660095
+generalized urticarial rash,Urticarial dermatitis,embedding,0.8657532334327698
+deaths,Death,embedding,0.9028292298316956
+Pulmonary aspiration of gastric contents,Gastric aspiration procedure,embedding,0.8557711243629456
+regurgitation of gastric contents,Regurgitation,embedding,0.889900803565979
+bitter taste,Product taste abnormal,embedding,0.7972850203514099
+hyposalivation,Hyposplenism,embedding,0.7044021487236023
+elevated creatine kinase,Creatine kinase increased,embedding,0.974298357963562
+Biphasic Anaphylactic Reaction,Anaphylactoid shock,embedding,0.7467621564865112
+Allergic reactions,Hypersensitivity,embedding,0.9043794274330139
+Superior Mesenteric Vein Thrombosis,Mesenteric vein thrombosis,embedding,0.9342979192733765
+mild abdominal pain,Abdominal tenderness,embedding,0.7733638286590576
+tumorigen,,unmapped,0.5257627964019775
+"breast, thyroid, and pancreatic carcinomas",Endocrine neoplasm malignant,embedding,0.7376686930656433
+suicidal thoughts,Suicidal ideation,embedding,0.9709619283676147
+"suicidal""",Suicidal behaviour,embedding,0.9085044860839844
+suicidal attempts,Suicidal behaviour,embedding,0.9331220984458923
+moderate gastrointestinal events,Functional gastrointestinal disorder,embedding,0.6327032446861267
+suicidal and/or self-injurious behaviors,Self-destructive behaviour,embedding,0.8987213373184204
+suicide/self-injury,Intentional self-injury,embedding,0.8593372702598572
+diarrhea rate,Diarrhoea,embedding,0.6637786626815796
+unplanned pregnancies,Unintended pregnancy,embedding,0.8615021109580994
+Gastrointestinal Manifestations,Gastrointestinal disorder,embedding,0.8955923318862915
+gastrointestinal manifestations,Gastrointestinal disorder,embedding,0.8955923318862915
+decreased appetite events,Decreased appetite,embedding,0.9220539331436157
+gastrointestinal-related disorders,Gastrointestinal disorder,embedding,0.9690700769424438
+DILL,,unmapped,0.5035306215286255
+nephrotoxicity,Nephropathy toxic,embedding,0.8650822043418884
+severe allergic reactions,Hypersensitivity,embedding,0.706134557723999
+weight reduction,Weight decreased,embedding,0.8423622846603394
+Bullous pemphigoid,Dermatitis bullous,embedding,0.8714937567710876
+birth defects,Congenital anomaly,embedding,0.8842595815658569
+miscarriages,Abortion spontaneous,embedding,0.7664511203765869
+symptomatic hypotension,Hypotension,embedding,0.8942619562149048
+natri,,unmapped,0.5373087525367737
+reduction in extracellular volume,Volume blood decreased,embedding,0.7759752869606018
+increase in pancreatic inflammation,Pancreatitis,embedding,0.8814265131950378
+gallbladder-related diseases,Gallbladder disorder,embedding,0.9716723561286926
+TE ADA,,unmapped,0.4240782856941223
+gastrointestinal (GI) AEs,Gastrointestinal tract irritation,embedding,0.6176433563232422
+major adverse cardiovascular events-4,Cardiac failure acute,embedding,0.6208134889602661
+MACE-,Marasmus,embedding,0.6900328993797302
+worsening nausea,Nausea,embedding,0.7777631282806396
+s weight loss,Weight decreased,embedding,0.7951847314834595
+oral,Teething,embedding,0.5935835242271423
+positive,,unmapped,0.5456697940826416
+ketone,Blood ketone body,embedding,0.681458055973053
+increase in pulse rate,Heart rate increased,embedding,0.9272991418838501
+mild nausea,Nausea,embedding,0.7700726985931396
+Vaginal Bleed,Vaginal haemorrhage,embedding,0.9592678546905518
+severe vaginal bleeding,Vaginal haemorrhage,embedding,0.9009332656860352
+abnormal vaginal hemorrhage,Vaginal haemorrhage,embedding,0.9648116827011108
+mild elevation of pancreatic enzyme levels,Pancreatic enzymes abnormal,embedding,0.8019354343414307
+Regurgitation under,Regurgitation,embedding,0.8755868673324585
+hypoglycemic events,Hypoglycaemia,embedding,0.8661884069442749
+prosthetic joint infections,Periprosthetic joint infection,embedding,0.938593864440918
+readmissions,,unmapped,0.5395586490631104
+subjective fevers,Feeling of body temperature change,embedding,0.8039581775665283
+dry heaves,Regurgitation,embedding,0.6378512382507324
+mildly reduced oxygen saturation,Oxygen saturation decreased,embedding,0.8318043947219849
+Eosinophil-related diseases,Eosinophilia,embedding,0.8837790489196777
+eosinophilic adverse reactions,Drug reaction with eosinophilia and systemic symptoms,embedding,0.828075110912323
+eosinophilic adverse events,Drug reaction with eosinophilia and systemic symptoms,embedding,0.8206532597541809
+progression of coronary artery fibrous plaque,Arteriosclerosis coronary artery,embedding,0.8316657543182373
+increase in coronary artery fibrous plaque volume,Coronary artery dilatation,embedding,0.7966326475143433
+gut microbiota alterations,Culture stool positive,embedding,0.7459802627563477
+"severe, gastrointestinal adverse events",Intestinal failure,embedding,0.7387117743492126
+discontinuation,Therapy cessation,embedding,0.8310861587524414
+Dermal Hypersensitivity Reaction,Dermatitis allergic,embedding,0.9124125242233276
+dermal hypersensitivity reactions,Dermatitis allergic,embedding,0.9168365597724915
+eruption,Rash,embedding,0.8648545742034912
+Dermal hypersensitivity reaction,Dermatitis allergic,embedding,0.9124125242233276
+intraoperative,Surgery,embedding,0.7123570442199707
+pulmonary aspiration of gastric contents,Gastric aspiration procedure,embedding,0.8557711243629456
+nephr,Nephropathy,embedding,0.6950992941856384
+GISE,,unmapped,0.43448328971862793
+GSEA,,unmapped,0.5400756597518921
+mild hypoglycemia,Hypoglycaemia,embedding,0.8290867805480957
+fatal AEs,,unmapped,0.5072977542877197
+obstipation,Constipation,embedding,0.9515881538391113
+allergy,Hypersensitivity,embedding,0.8724520802497864
+immediate hypersensitivity,Hypersensitivity,embedding,0.8405396342277527
+generalized urticaria,Urticaria,embedding,0.8540717363357544
+Progressive Cholestasis,Cholestasis,embedding,0.8983641266822815
+acute-on-chronic kidney disease,Acute kidney injury,embedding,0.7778713703155518
+gastrointestinal system disorders,Gastrointestinal disorder,embedding,0.9804216623306274
+Acute Interstitial Nephritis,Tubulointerstitial nephritis,embedding,0.8142093420028687
+malignancy,Neoplasm malignant,embedding,0.9506752490997314
+gastrointestinal safety,Gastrointestinal tube insertion,embedding,0.647742748260498
+Mild gastrointestinal reactions,Gastrointestinal tract irritation,embedding,0.6051021218299866
+Starvation Acidosis,Metabolic acidosis,embedding,0.8246184587478638
+HAGMA,,unmapped,0.48719415068626404
+antibody formation,Antibody test,embedding,0.8055144548416138
+immunogenicity,Immunology test,embedding,0.7433714270591736
+allergic reaction,Hypersensitivity,embedding,0.890728235244751
+Severe hypoglycemia,Hypoglycaemia,embedding,0.8931794762611389
+HF hospitalizations,Hospitalisation,embedding,0.6211315989494324
+total arrhythmias,Arrhythmia,embedding,0.782718300819397
+cardiovascular adverse effects,Cardiovascular disorder,embedding,0.7732512354850769
+worsening HF events,Cardiac iron overload,embedding,0.6409726142883301
+alterations in metabolites,Drug metabolising enzyme test abnormal,embedding,0.7627105712890625
+energy metabolism,Oxygen consumption,embedding,0.6120260953903198
+promotion of gluconeogenesis,Gamma-glutamyltransferase increased,embedding,0.6284871101379395
+reflux esophagitis,Gastrooesophageal reflux disease,embedding,0.8805185556411743
+abdominal cramps,Abdominal pain,embedding,0.8221553564071655
+angiosarcoma of the abdominal wall,Hepatic angiosarcoma,embedding,0.7632524967193604
+Mild nausea,Nausea,embedding,0.7700726985931396
+rapidly worsening DR,,unmapped,0.46696776151657104
+Morbilliform Drug Eruption,Rash morbilliform,embedding,0.7833964824676514
+Morbilliform drug eruptions,Rash morbilliform,embedding,0.7843169569969177
+morbilliform drug eruption,Rash morbilliform,embedding,0.7833964824676514
+Remitting Seronegative Symmetrical Synovitis,Synovial sarcoma recurrent,embedding,0.6420921087265015
+Pitting Edema Syndrome,Apocrine miliaria,embedding,0.6863656044006348
+RS3PE syndrome,Elsberg syndrome,embedding,0.7259288430213928
+accelerated,,unmapped,0.4926307201385498
+breast cancer progress,Breast cancer metastatic,embedding,0.8271318674087524
+malignant progression of TNBC,Precursor T-lymphoblastic lymphoma/leukaemia stage IV,embedding,0.632246196269989
+GIARs,,unmapped,0.4741356372833252
+granulomatous panniculitis,Cytophagic histiocytic panniculitis,embedding,0.8277601003646851
+browning of white adipose,Fat necrosis,embedding,0.769559919834137
+fatality,Death,embedding,0.8401443958282471
+PCOS,Polycystic ovarian syndrome,embedding,0.6056670546531677
+pancreatic safety,Pancreatic injury,embedding,0.6555664539337158
+pancreatic cancer,Pancreatic carcinoma,embedding,0.9542785286903381
+gallbladder events,Gallbladder disorder,embedding,0.8566378951072693
+cardiovascular aspects,Cardiovascular evaluation,embedding,0.8063207864761353
+DRP,,unmapped,0.391062468290329
+injection-site and allergic reactions,Injection site hypersensitivity,embedding,0.948566734790802
+transient gastrointestinal disturbances,Gastrointestinal somatic symptom disorder,embedding,0.7278720140457153
+positive chronotropy,Chronotropic incompetence,embedding,0.7741250991821289
+Exacerbation of atrial fibrillation,Atrial fibrillation,embedding,0.8497145175933838
+increased PR interval,Electrocardiogram PR prolongation,embedding,0.86247718334198
+1st degree AV block,Atrioventricular block first degree,embedding,0.8318257927894592
+increases,Hypertrophy,embedding,0.6218705773353577
+and Affective Functioning,Affect lability,embedding,0.6410066485404968
+Depressive Scores,Depression rating scale score increased,embedding,0.6620588302612305
+Increased Perceived Stress,Stress,embedding,0.7865347266197205
+worsening of kidney function,Renal impairment,embedding,0.9286321401596069
+increased proteinuria,Proteinuria,embedding,0.9126026034355164
+died,Death,embedding,0.9066606760025024
+"progressive sharp, nonradiating right upper quadrant pain",Abdominal pain upper,embedding,0.6125173568725586
+Pancreatic Cancer,Pancreatic carcinoma,embedding,0.9542785286903381
+pancreatic ductal adenocarcinoma,Ductal adenocarcinoma of pancreas,embedding,0.9867791533470154
+retinopathy complications,Retinopathy,embedding,0.934785008430481
+serious cardiac conduction disorders,Conduction disorder,embedding,0.8129673004150391
+tumor promoting effects,Tumour flare,embedding,0.7427984476089478
+invasive triple negative,Cancer in remission,embedding,0.5523184537887573
+epithelial-mesenchymal transition,Metaplasia,embedding,0.5581575632095337
+EMT,Muscle electrostimulation therapy,embedding,0.5867743492126465
+angio-oedema,Angioedema,embedding,0.9594337940216064
+acute,Acute cardiac event,embedding,0.5655303597450256
+tongue swelling,Swollen tongue,embedding,0.9846680164337158
+difficulty breathing,Respiratory distress,embedding,0.8591944575309753
+diffuse itching,Rash pruritic,embedding,0.7926084399223328
+deterioration in e',,unmapped,0.5186277627944946
+increase in heart rate,Heart rate increased,embedding,0.9858662486076355
+increased incidence of gastrointestinal adverse events,Gastrointestinal disorder,embedding,0.7221521735191345
+disruption of adequate,Hyposplenism,embedding,0.6096705198287964
+severe diarrhea,Diarrhoea,embedding,0.7996641397476196
+symptomatic hypoglycemia,Hypoglycaemia,embedding,0.8940304517745972
+motor impairment,Motor dysfunction,embedding,0.9557715058326721
+inceas,,unmapped,0.4723338484764099
+serious cardiac adverse events,Cardiogenic shock,embedding,0.7496411800384521
+ventricular ejection fraction,Ejection fraction,embedding,0.8680123686790466
+N-terminal pro-B-type natriuretic peptide,N-terminal prohormone brain natriuretic peptide,embedding,0.8892254829406738
+left ventricular end-,Left ventricular end-diastolic volume,embedding,0.6788046956062317
+volume index,Volume blood,embedding,0.766303539276123
+Pancreas Neogenesis,Hyperechogenic pancreas,embedding,0.7623042464256287
+worsening renal function,Renal impairment,embedding,0.9379379749298096
+WRF,,unmapped,0.5010485649108887
+transient constipation,Constipation,embedding,0.7263089418411255
+Increases in HR,Heart rate increased,embedding,0.7410762906074524
+HR increased,Cardiac output increased,embedding,0.7458955645561218
+increased HR,Heart rate increased,embedding,0.7719284296035767
+cell cycle arrest,Cell death,embedding,0.5970748662948608
+increase in the BMI standard-deviation score,Body mass index abnormal,embedding,0.8014165163040161
+increase in myocardial injury markers,Myocardial necrosis marker increased,embedding,0.7937389612197876
+SUBCUTANEOUS NODULES,Skin mass,embedding,0.8306503295898438
+increase in creatinine,Blood creatinine increased,embedding,0.972490668296814
+decrease in eGFR,Human epidermal growth factor receptor decreased,embedding,0.7341520190238953
+related,,unmapped,0.4224245250225067
+myogenesis,Muscle release,embedding,0.5696216225624084
+energetic starvation,Starvation,embedding,0.8304179310798645
+acute gallbladder or biliary disease,Cholecystitis acute,embedding,0.8676587343215942
+gallbladder,Gallbladder disorder,embedding,0.7362400889396667
+gallbladder- or biliary tract-related events,Gallbladder disorder,embedding,0.8591839671134949
+glucagon secretion,Blood glucagon increased,embedding,0.6739623546600342
+mild-to-moderate nausea,Nausea,embedding,0.725327730178833
+Mild-to-moderate transient gastrointestinal events,Functional gastrointestinal disorder,embedding,0.6275517344474792
+Acute Gastroparesis,Gastroparesis postoperative,embedding,0.7235528826713562
+acute gastroparesis,Gastroparesis postoperative,embedding,0.7235528826713562
+Severe,,unmapped,0.5180717706680298
+glucose-confirmed hypoglycaemic events,Hyperglycaemic crisis,embedding,0.8380460143089294
+weight gain,Weight increased,embedding,0.9728825092315674
+unrelenting nausea,Cyclic vomiting syndrome,embedding,0.682748556137085
+severe dehydration,Dehydration,embedding,0.8987714648246765
+Renal tubular effects,Renal tubular dysfunction,embedding,0.8448028564453125
+"increased absolute and fractional excretions of sodium, chloride",Urine sodium increased,embedding,0.8443018198013306
+and potassium,Blood potassium,embedding,0.5901494026184082
+increased urinary pH,pH urine increased,embedding,0.9493530988693237
+rise in postprandial blood pressure,Blood gastrin increased,embedding,0.7207555174827576
+"changes in the urinary excretion of sodium, potassium",Urine potassium abnormal,embedding,0.819149911403656
+magnesium,Blood magnesium,embedding,0.7917393445968628
+phosphate,Blood phosphorus,embedding,0.7293094396591187
+changes in urinary pH,pH urine abnormal,embedding,0.9338849782943726
+Mild to moderate gastrointestinal events,Gastrointestinal tract irritation,embedding,0.6317808628082275
+hypoglycaemic events,Hypoglycaemia,embedding,0.8857704401016235
+increase of β-catenin,Troponin C increased,embedding,0.5681544542312622
+c-myc,Myeloid leukaemia,embedding,0.6082709431648254
+and cyclin D1,,unmapped,0.33578887581825256
+bleeding,Haemorrhage,embedding,0.8844543099403381
+cutaneous and intra muscular bleeding,Skin haemorrhage,embedding,0.8226494789123535
+Cardiovascular outcomes,Cardiac output,embedding,0.6974477171897888
+localized increase in gastric pH,Gastric pH increased,embedding,0.9103485941886902
+gallbladder-related adverse events,Gallbladder disorder,embedding,0.8024690747261047
+septicemia,Sepsis,embedding,0.9274111986160278
+visceral illness,Visceral pain,embedding,0.7014605402946472
+feeding,Enteral nutrition,embedding,0.7614938020706177
+harmful,Poisoning,embedding,0.6700402498245239
+glucose-confirmed hypoglycemic episodes,Hyperglycaemic crisis,embedding,0.7890092134475708
+reversible,,unmapped,0.4995194673538208
+reduction in gastric and esophageal motility,Oesophageal motility disorder,embedding,0.8741989731788635
+increased systemic absorption,Digestive enzyme increased,embedding,0.6982713937759399
+tachycardic heart rate,Tachycardia,embedding,0.9361761808395386
+pancreatic changes,Pancreatic disorder,embedding,0.8849980235099792
+increase in retinopathy,Retinopathy,embedding,0.8940678834915161
+increased plasma UA,Urine uric acid increased,embedding,0.8095849752426147
+raised absolute-UEUA,Blood uric acid increased,embedding,0.6802810430526733
+increases UEUA,Urine uric acid increased,embedding,0.700049877166748
+DRC,,unmapped,0.45369648933410645
+cardiovascular risk was increased,Hypertensive heart disease,embedding,0.672317385673523
+Elevated serum calcitonin,Blood calcitonin increased,embedding,0.9726004600524902
+progression of retinopathy,Retinopathy,embedding,0.8775533437728882
+Heart rate was increased,Heart rate increased,embedding,0.9813116788864136
+tract,,unmapped,0.4304693639278412
+"Amylase, Lipase, and Acute Pancreatitis",Pancreatitis acute,embedding,0.8465725183486938
+increases in serum lipase,Lipase increased,embedding,0.9373157620429993
+Elevations of amylase,Amylase increased,embedding,0.9547746777534485
+increases in serum lipase and amylase,Lipase increased,embedding,0.8780930042266846
+increased fractional sodium excretion,Urine sodium increased,embedding,0.8551784753799438
+urinary pH,pH urine,embedding,0.9355801343917847
+bodyweight,Weight,embedding,0.8706908822059631
+increased postprandial mean arterial pressure,Intra-abdominal pressure increased,embedding,0.6640013456344604
+imbalance,,unmapped,0.5272567868232727
+diabetic myocardium injury,Diabetic cardiomyopathy,embedding,0.807960569858551
+skin and subcutaneous tissue disorders,Skin disorder,embedding,0.9238746166229248
+Severe hypoglycaemia,Hypoglycaemia,embedding,0.9047585129737854
+C-cell carcinogenicity,Carcinogenicity,embedding,0.7372225522994995
+Minor hypoglycemia,Hypoglycaemia,embedding,0.8882073163986206
+suppression of the duodenal motility index,Intestinal transit time decreased,embedding,0.7482179999351501
+increases mean arterial blood pressure,Mean arterial pressure increased,embedding,0.9375613331794739
+increased 24-hour heart rate,Heart rate increased,embedding,0.7768477201461792
+daytime heart rate,Heart rate,embedding,0.7591347694396973
+"of 1,5-anhydroglucitol",,unmapped,0.5467181205749512
+cause death,Clinical death,embedding,0.8827502727508545
+Serious cardiac events,Acute cardiac event,embedding,0.7833878993988037
+Major and minor hypoglycemia,Hypoglycaemia,embedding,0.8915890455245972
+persistent glycosuria,Glycosuria,embedding,0.8610287308692932
+lower serum fructosamine,Fructosamine decreased,embedding,0.9201815128326416
+Gastrointestinal upset,Gastrointestinal tract irritation,embedding,0.9024630784988403
+increased thirst sensation,Salt craving,embedding,0.7511776089668274
+Nonfatal myocardial infarction,Myocardial infarction,embedding,0.8394944667816162
+nonfatal stroke,Cerebrovascular accident,embedding,0.72216796875
+Impairment of Autophagy Flux,Hypercatabolism,embedding,0.5787729620933533
+Damage Rat Pancreas,Pancreatic injury,embedding,0.7901827692985535
+alteration of autophagy,Apoptosis,embedding,0.6432892680168152
+impair autophagy,,unmapped,0.5425198078155518
+activate apoptosis,Apoptosis,embedding,0.6783660650253296
+damaging rat pancreas,Pancreatic injury,embedding,0.7435489296913147
+hypereosinophilic insulin allergy,Insulin autoimmune syndrome,embedding,0.7039808034896851
+anti-insulin antibodies,Anti-insulin antibody,embedding,0.9592999815940857
+insulin allergy,Insulin autoimmune syndrome,embedding,0.799214243888855
+hypereosinophilia,Hypereosinophilic syndrome,embedding,0.9025188684463501
+antibodies,Antibody test,embedding,0.7977139949798584
+increases in pulse,Pulse pressure increased,embedding,0.877169132232666
+higher gastrointestinal adverse events,Gastrointestinal toxicity,embedding,0.7277041673660278
+Total hypoglycaemia,Hypoglycaemia,embedding,0.8847231864929199
+transient adverse signs,Idiosyncratic drug reaction,embedding,0.6146036386489868
+augmented sympathetic nervous system activation,Paroxysmal sympathetic hyperactivity,embedding,0.7054908871650696
+reflex tachycardia,Tachycardia,embedding,0.658709704875946
+withdrawal,Withdrawal syndrome,embedding,0.7781623601913452
+Transient gastrointestinal adverse events,Reactive gastropathy,embedding,0.6279789209365845
+minor hypoglycaemia,Hypoglycaemia,embedding,0.8837230205535889
+Typical gastrointestinal symptoms,Gastrointestinal pain,embedding,0.7560058236122131
+gastrointestinal motility disturbance,Gastrointestinal motility disorder,embedding,0.9807964563369751
+gastrointestinal complaints,Gastrointestinal tract irritation,embedding,0.8701295256614685
+Increases in pancreatic enzymes,Pancreatic enzymes increased,embedding,0.9827660322189331
+increase in goblet cells,Erythrophagocytosis,embedding,0.672070324420929
+dilation,Gastrointestinal dilation procedure,embedding,0.6394851207733154
+blockage,Obstruction,embedding,0.9069491028785706
+accumulation of mucin in the pancreatic duct,Pancreatic pseudocyst,embedding,0.7363519072532654
+decreased OPG production,Globulins decreased,embedding,0.5604336261749268
+increased ALP activity,Ammonia increased,embedding,0.7383098006248474
+increased osteogenic gene expression,Bone formation increased,embedding,0.8494365811347961
+septicaemia,Sepsis,embedding,0.9323523044586182
+stomach ulcer,Gastric ulcer,embedding,0.9816548228263855
+Gastrointestinal (GI) intolerance,Food intolerance,embedding,0.8522704243659973
+C-cell hyperplasia,Thyroid C-cell hyperplasia,embedding,0.7294923663139343
+neoplasia,Neoplasm,embedding,0.9287798404693604
+cytoplasmic hypertrophy of C cells,Macrocytosis,embedding,0.6626051068305969
+focal C-cell hyperplasia,Thyroid C-cell hyperplasia,embedding,0.7099202871322632
+acute nasopharyngitis,Nasopharyngitis,embedding,0.9074239134788513
+elevated alanine aminotransferase levels,Alanine aminotransferase increased,embedding,0.9531170129776001
+antibody generation,Antibody test,embedding,0.8315077424049377
+pancreas cancer,Pancreatic carcinoma,embedding,0.9426475167274475
+transient nausea,Nausea,embedding,0.7308672666549683
+bone fractures,Fracture,embedding,0.9234753847122192

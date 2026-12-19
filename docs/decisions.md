@@ -125,6 +125,40 @@ The HCP-only analysis therefore uses MD, PH, HP and OT.
 - Signals (non-noise, 2 of 3): semaglutide 662, liraglutide 326, tirzepatide 237,
   dulaglutide 190, exenatide 88, lixisenatide 19, class 466.
 
+## Phase 2 (literature NLP)
+- **Corpus source:** the original ADE Corpus v2 files (GitHub mirror of Gurulingappa et al.
+  2012) instead of the Hugging Face version, because only the original keeps PubMed IDs, which
+  the document-level split needs. 7 negative sentences that also appear as positives were
+  dropped.
+- **Entity spans:** the corpus gives document-level offsets. Spans were located by string
+  search within the sentence (all occurrences tagged). If a drug span sits inside an AE span,
+  DRUG wins for those tokens.
+- **NER training data:** ADE-positive sentences only, because the corpus annotates entities
+  only there. At inference, NER runs only on sentences the classifier calls ADE.
+- **Model weights:** PubMedBERT is published only as a pickle `.bin`, which current PyTorch
+  refuses to load by default. We load the safetensors conversion from Hugging Face's
+  SFconvertbot (`refs/pr/5`), which cannot execute code.
+- **Hyperparameters:**
+  - Classifier: lr 3e-5, batch 16, 2 epochs.
+  - NER: lr 5e-5, batch 16, 4 epochs.
+  - Both: linear warmup 10%, max length 128, class weights for the classifier.
+  - The best epoch on dev was kept, and test was scored once. Chosen for CPU time, not tuned.
+- **Sentence splitting:** a rule-based regex splitter with abbreviation protection (no extra
+  NLP dependency).
+- **PubMed query:** GLP-1 ingredient/brand in title/abstract AND adverse-effect subheading,
+  ADR MeSH, case report type or AE terms; 2015 onward; English; has abstract. The exact query
+  is saved in `outputs/nlp/pubmed_query.txt`. No email is sent to NCBI; the `tool` parameter
+  identifies the client.
+- **Pairing rule:** every DRUG x AE in the same ADE sentence. Drug spans mentioning "GLP-1",
+  "glucagon-like peptide" or "incretin" map to the class.
+- **Normalisation:**
+  - Generic phrases ("adverse events", "side effects") and fragments are not mapped.
+  - "Weight loss" maps to Weight decreased.
+  - Embedding mappings below cosine 0.80 are flagged low-confidence, based on the spot-check
+    (3 of 9 correct below 0.80, 14 of 16 above).
+- **Copyright:** full evidence sentences from abstracts are written only to `data/` (not
+  committed). The public `outputs/lit_pairs.csv` keeps PMID, title, spans and mappings.
+
 ## Things noticed in the data
 - For tirzepatide, "Incorrect dose administered" (31,421 cases) is the most frequent PT.
   It is excluded from ranking as a medication error, but it is worth a separate look (vial

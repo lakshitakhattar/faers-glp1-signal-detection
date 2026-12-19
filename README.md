@@ -5,9 +5,9 @@ receptor agonists, 2023 Q1 to 2026 Q3. The pipeline is reproducible: raw quarter
 signal tables, figures and an interactive dashboard come out.
 
 This is Phase 1 of a three-part project:
-1. FAERS signal detection (this repository).
+1. FAERS signal detection.
 2. Literature NLP: a fine-tuned biomedical language model extracting drug and adverse event
-   pairs from PubMed case reports.
+   pairs from PubMed (see "Phase 2" below).
 3. Triangulation of both evidence streams in a signal assessment memo.
 
 > Signals in this project mean **disproportionate reporting**, not causation.
@@ -150,7 +150,81 @@ The quarterly trend (`outputs/figures/04_quarterly_trend_top5.png`) shows steadi
 tirzepatide reporting. Semaglutide nausea reports spike in 2025 Q3 and 2026 Q2, which suggests
 batch submissions rather than a change in risk.
 
-## Limitations
+## Phase 2: Literature NLP (automated literature surveillance)
+
+Pharmacovigilance teams must screen the published literature for adverse events. Phase 2
+automates part of that screening for GLP-1 RAs with a fine-tuned biomedical language model.
+
+```mermaid
+flowchart LR
+    A[ADE Corpus v2<br/>21k sentences, PMIDs] -->|split by PMID| B[train / dev / test]
+    B --> C[PubMedBERT fine-tuning<br/>sentence classifier + BIO NER]
+    D[PubMed E-utilities<br/>4,058 GLP-1 AE abstracts] --> E[sentence split]
+    C --> F[ADE sentences -> DRUG + AE spans]
+    E --> F
+    F --> G[GLP-1 drug-AE pairs]
+    G -->|exact / fuzzy / BioLORD embedding| H[FAERS MedDRA PTs]
+```
+
+**Training data:** ADE Corpus v2 (Gurulingappa et al. 2012), using the original files with
+PubMed IDs. 4,272 ADE and 16,688 non-ADE sentences.
+- **Split by document (PMID), 70/15/15.** A naive sentence-level split would put 99.8% of test
+  sentences in abstracts already seen in training (`outputs/nlp/leakage_check.csv`).
+- **Class imbalance (about 20% ADE)** is handled with class weights.
+
+**Model:** PubMedBERT (`microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract`) fine-tuned on a
+laptop CPU (NER 29 min, classifier 72 min). `notebooks/train_colab.ipynb` gives the GPU path.
+
+**Held-out test results** (F1; NER is exact-span match):
+
+| Task | Baseline | Fine-tuned PubMedBERT |
+|---|---:|---:|
+| ADE sentence classification | 0.68 (TF-IDF + logistic regression) | **0.87** (P 0.86, R 0.89) |
+| NER: drug | 0.77 (training-set dictionary) | **0.95** |
+| NER: adverse event | 0.46 | **0.82** |
+| NER: micro | 0.60 | **0.88** |
+
+![Model vs baseline](outputs/figures/06_nlp_model_vs_baseline.png)
+
+**Error analysis:** 36% of NER test errors are boundary disagreements (for example "rash" vs
+"Fixed drug rash"), not missed concepts (`outputs/nlp/ner_error_analysis.csv`,
+`errors_ner.csv`).
+
+**Literature corpus and extraction:**
+- **Corpus:** 4,058 PubMed abstracts (2015 to 2026; 617 case reports), split into 50,206
+  sentences. 2,583 were classified as ADE sentences.
+- **Extraction:** 4,615 GLP-1 RA drug-AE mentions from 1,018 abstracts.
+
+**Normalisation without a MedDRA licence:** extracted AE text is mapped to the PTs that occur
+in FAERS, in this order:
+1. Exact match after US to UK spelling conversion.
+2. Abbreviation map (NAION, AKI and others).
+3. Fuzzy match (rapidfuzz).
+4. Embedding similarity (BioLORD-2023).
+
+**Spot-check of 50 mappings: 84% correct.**
+- Exact, abbreviation and fuzzy matches: 100%.
+- Embedding matches with cosine >= 0.80: 88%.
+- Embedding matches below 0.80: 33%. These are kept but flagged low-confidence.
+
+**Result:** 2,524 high-confidence (abstract, drug, PT) pairs and 1,153 distinct drug-PT pairs
+(`outputs/lit_pairs.csv`, `outputs/nlp/lit_pair_summary.csv`). The most reported pair in the
+literature is semaglutide + optic ischaemic neuropathy (NAION, 51 abstracts), which is also
+semaglutide's strongest FAERS signal.
+
+**ICSR screening flag (stretch):** abstracts with an identifiable patient, a suspect GLP-1 RA
+and an extracted AE. 320 were flagged; 89% are PubMed-tagged case reports, and 46% of case
+reports were flagged.
+
+**Phase 2 limitations:**
+- The ADE corpus (pre-2012 case reports) is older than the GLP-1 literature.
+- Exact-span scoring is strict.
+- Pairs are taken from sentence co-occurrence, so a drug and an event in the same ADE sentence
+  are assumed related.
+- The PT vocabulary only includes terms that appear in FAERS.
+- Normalisation accuracy comes from a 50-item spot-check.
+
+## Phase 1 limitations
 
 - **No denominator.** FAERS has no exposure data, so these are reporting ratios, not incidence
   or risk.
@@ -167,6 +241,9 @@ batch submissions rather than a change in risk.
   address this, but SMQs were not available.
 
 ## Reproduce
+
+Phase 2: `python run_phase2.py` (needs Phase 1's database; CPU training about 2 hours,
+extraction about 5 hours on CPU, so a GPU is recommended).
 
 Requires Python 3.10+ and about 12 GB of free disk space (6.3 GB of raw files and a 3.8 GB database).
 
@@ -191,6 +268,10 @@ files already in `data/`. A full run takes about 6 minutes after download.
 | `outputs/figures/*.png` | Top 20 per drug, volcano, ESI forest plot, quarterly trend, sensitivity |
 | `outputs/dashboard.html` | Self-contained interactive Plotly dashboard |
 | `outputs/tableau/*.csv` | Tidy extracts for Tableau Public |
+| `outputs/lit_pairs.csv` | Literature GLP-1 drug-AE pairs mapped to MedDRA PTs, with method and confidence |
+| `outputs/nlp/model_comparison.csv`, `metrics_*.json` | NLP test metrics, baseline vs model |
+| `outputs/nlp/normalization_spotcheck.csv` | 50 spot-checked AE-to-PT mappings |
+| `outputs/nlp/icsr_flags.csv` | ICSR screening flag per abstract |
 
 ## Repository layout
 
@@ -200,6 +281,9 @@ scripts/02_load.py       load raw files into DuckDB
 scripts/03_clean.py      dedup, deletions, drug normalisation, roles, PT flags
 scripts/04_signals.py    PRR/ROR/IC, ESIs, sensitivity analyses, trends
 scripts/05_report.py     figures, dashboard, Tableau extracts
+scripts/nlp/10-16_*.py   ADE corpus prep, baselines, training, PubMed fetch, extraction,
+                         normalisation, summaries
+notebooks/train_colab.ipynb   GPU training path
 tests/                   unit tests (signal math, dedup, case-level counting)
 docs/                    decisions log, explainer, interview prep
 run_all.py / .bat        one-command rebuild

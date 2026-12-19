@@ -1,0 +1,38 @@
+{
+  "task": "cls",
+  "model": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract",
+  "epochs": 2,
+  "lr": 3e-05,
+  "batch_size": 16,
+  "train_size": 14577,
+  "dev_size": 3103,
+  "test_size": 3280,
+  "best_dev": 0.8781575037147102,
+  "test": {
+    "precision": 0.8616262482168331,
+    "recall": 0.8869309838472834,
+    "f1": 0.874095513748191
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "dev": {
+        "precision": 0.9200710479573713,
+        "recall": 0.783661119515885,
+        "f1": 0.8464052287581699
+      },
+      "minutes": 34.8
+    },
+    {
+      "epoch": 2,
+      "dev": {
+        "precision": 0.8627737226277372,
+        "recall": 0.8940998487140696,
+        "f1": 0.8781575037147102
+      },
+      "minutes": 70.5
+    }
+  ],
+  "train_minutes": 72.4,
+  "device": "cpu"
+}

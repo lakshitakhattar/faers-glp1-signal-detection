@@ -1,0 +1,9 @@
+task,system,precision,recall,f1
+ADE sentence classification,TF-IDF + logistic regression,0.666,0.698,0.681
+ADE sentence classification,PubMedBERT fine-tuned,0.862,0.887,0.874
+NER DRUG,Dictionary lookup (train lexicon),0.886,0.681,0.770
+NER DRUG,PubMedBERT fine-tuned,0.941,0.960,0.950
+NER AE,Dictionary lookup (train lexicon),0.492,0.423,0.455
+NER AE,PubMedBERT fine-tuned,0.797,0.834,0.815
+NER micro,Dictionary lookup (train lexicon),0.671,0.547,0.603
+NER micro,PubMedBERT fine-tuned,0.865,0.895,0.880

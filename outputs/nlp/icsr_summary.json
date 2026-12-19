@@ -1,0 +1,7 @@
+{
+  "abstracts": 4058,
+  "icsr_candidates": 320,
+  "pubmed_case_reports": 617,
+  "agreement_precision": 0.890625,
+  "agreement_recall": 0.4619124797406807
+}

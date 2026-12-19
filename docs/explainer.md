@@ -261,3 +261,155 @@ dictionary's `OT` code does not appear at all. Always check the codes in the act
 - **Residual duplicates.** The same patient can be reported by both the company and a doctor
   under different caseids.
 - **Signals are hypotheses, not proof of causation.**
+
+---
+
+# Phase 2: Literature NLP (automated literature surveillance)
+
+Drug companies must screen the medical literature for adverse events about their products
+every week. That is a legal requirement in pharmacovigilance. Phase 2 automates part of that
+screening with a language model.
+
+## 10. Training data: ADE Corpus v2 (`scripts/nlp/10_prepare_ade.py`)
+
+The ADE Corpus v2 contains sentences from PubMed case reports, labelled by experts:
+- whether the sentence describes an adverse drug event (ADE) or not, and
+- where the **drug** and the **adverse effect** are mentioned in the sentence.
+
+**Split by document, not by sentence.** One abstract contributes several similar sentences.
+If some go to training and others to testing, the model has "seen" the test abstract and the
+score looks better than it really is. This is called **leakage**. We split by PubMed ID
+(PMID), so every sentence of an abstract lands in the same split.
+
+**Numbers:**
+- **Corpus size:** 4,272 ADE sentences and 16,688 non-ADE sentences from 2,972 PubMed abstracts.
+- **Split:** train 14,577 sentences (2,080 abstracts), dev 3,103 (446), test 3,280 (446). About
+  20% of sentences are ADE in each split.
+- **Leakage check:** with a naive sentence-level split, **99.8%** of test sentences would come
+  from abstracts that also appear in training. With the PMID split it is 0%.
+
+## 11. Baselines (`scripts/nlp/11_baselines.py`)
+
+A model is only impressive if it beats something simple:
+- **Classification baseline:** TF-IDF (word counts weighted by rarity) + logistic regression.
+- **Extraction baseline:** a dictionary of every drug and effect string seen in training,
+  looked up in the test sentences.
+
+## 12. Fine-tuned model (`scripts/nlp/12_train.py`)
+
+We start from **PubMedBERT** (BiomedBERT), a BERT model pre-trained on PubMed abstracts, so it
+already knows biomedical language. We fine-tune it twice:
+- **(a) Sentence classifier:** "Does this sentence describe an ADE?" The data is unbalanced
+  (about 20% ADE), so **class weights** make mistakes on the rare class cost more.
+- **(b) Named entity recognition (NER):** each word piece gets a tag. B-DRUG = beginning of a
+  drug name, I-DRUG = inside a drug name, and the same for AE; O = neither. These **BIO tags**
+  are turned back into text spans.
+
+Training ran on a laptop CPU (no GPU). `notebooks/train_colab.ipynb` does the same on a free
+Colab GPU.
+
+**Metrics:**
+- **Precision:** of what the model flagged, how much was right?
+- **Recall:** of what was really there, how much did the model find?
+- **F1:** the balance of the two.
+
+Accuracy is not used because 80% of sentences are negative: a model that always says "no ADE"
+would be 80% accurate and useless. For NER we use **exact span match**: "acute pancreatitis"
+vs "pancreatitis" counts as a miss. This is strict.
+
+**Test-set results** (held-out abstracts, scored once at the end):
+
+| Task | Baseline F1 | Fine-tuned PubMedBERT F1 |
+|---|---:|---:|
+| ADE sentence classification | 0.68 (TF-IDF + LR) | **0.87** (precision 0.86, recall 0.89) |
+| NER: drug | 0.77 (dictionary) | **0.95** |
+| NER: adverse event | 0.46 (dictionary) | **0.82** |
+| NER: all entities (micro) | 0.60 (dictionary) | **0.88** |
+
+**Training cost on CPU:** NER took 29 minutes (4 epochs) and the classifier 72 minutes
+(2 epochs).
+
+**Why AE is harder than drug:** adverse event phrases vary in length and wording ("severe
+acute necrotising pancreatitis" vs "pancreatitis"), and exact-match scoring punishes any
+boundary difference. `outputs/nlp/errors_ner.csv` lists every mistake on the test set for
+error analysis.
+
+## 13. PubMed corpus (`scripts/nlp/13_fetch_pubmed.py`)
+
+We search PubMed through NCBI's E-utilities API for any GLP-1 drug or brand name AND adverse
+event or case report terms, from 2015 to today. We request at most 3 calls per second, the
+limit without an API key.
+
+**Numbers:** 4,072 hits and 4,058 abstracts with text, published 2015 to 2026. 617 of them are
+tagged by PubMed as Case Reports. A few have a 2027 date because they are published online
+ahead of their print issue.
+
+## 14. Extraction (`scripts/nlp/14_extract_pairs.py`)
+
+For each abstract:
+1. Split it into sentences.
+2. Classify each sentence.
+3. Run NER on the ADE sentences.
+4. Pair every drug with every adverse effect in the same sentence.
+5. Keep the pairs where the drug is a GLP-1 RA.
+
+**Numbers:**
+- 4,058 abstracts were split into 50,206 sentences.
+- The classifier marked 2,583 of them as describing an ADE.
+- NER then found 4,615 GLP-1 drug + AE pairs in 1,018 abstracts.
+- Running on CPU took about 5 hours. On a GPU it would be minutes.
+
+**Junk and generic spans.** The model sometimes extracts fragments ("-cell", "SI") or generic
+phrases ("adverse events", "side effects"). These are labelled `junk_span` or `generic` and
+not mapped to a PT.
+
+## 15. Normalisation to MedDRA without a licence (`scripts/nlp/15_normalize_ae.py`)
+
+MedDRA needs a paid licence. FAERS reactions are already MedDRA Preferred Terms, so we use the
+PTs that appear in FAERS as our dictionary. Matching is tried in this order:
+1. **Exact match** after converting US to UK spelling (MedDRA uses "hypoglycaemia", not
+   "hypoglycemia").
+2. **Fuzzy match** (rapidfuzz) for small typos or word-order changes.
+3. **Embedding similarity** (BioLORD-2023), which understands that "inflammation of the
+   pancreas" is close to "Pancreatitis".
+
+Each mapping keeps its method and a confidence score. 50 mappings were reviewed by hand.
+
+**Numbers** (1,837 distinct AE strings):
+
+| Method | Strings |
+|---|---:|
+| Embedding | 1,182 |
+| Exact | 354 |
+| Fuzzy | 102 |
+| Abbreviation | 11 |
+| Unmapped | 106 |
+| Generic | 41 |
+| Junk | 41 |
+
+**Spot-check of 50 mappings: 42 correct (84%).**
+- Exact, abbreviation and fuzzy matches: 25 of 25 correct.
+- Embedding matches with similarity >= 0.80: 14 of 16 correct.
+- Embedding matches below 0.80: only 3 of 9 correct.
+
+So pairs below 0.80 are kept but marked low-confidence and left out of the summaries.
+
+Typical errors:
+- "dry heaves" was mapped to Regurgitation (should be Retching).
+- "disc swelling" was mapped to a spinal disc problem. In NAION papers it means the optic disc.
+
+**Result:** 3,050 (abstract, drug, PT) pairs from 930 abstracts. 2,524 are high-confidence,
+giving 1,153 distinct drug-PT pairs. The most frequent is semaglutide + Optic ischaemic
+neuropathy (NAION), in 51 abstracts. That is also the strongest semaglutide signal in FAERS.
+
+## 16. ICSR screening flag (`scripts/nlp/16_summarize.py`)
+
+A published case counts as a reportable **Individual Case Safety Report (ICSR)** when it has
+four things: an identifiable patient, an identifiable reporter (the article's authors), a
+suspect drug and an adverse event. The flag checks for all four.
+
+**Numbers:** 320 of 4,058 abstracts were flagged as ICSR candidates. Compared with PubMed's
+"Case Reports" tag, 89% of the flagged abstracts are case reports (precision). But only 46%
+of the case reports were flagged (recall). Many case reports describe a GLP-1 drug without the
+model extracting a clean drug-AE pair, or are about other drugs. A human would still screen
+the rest; the flag only helps prioritise.

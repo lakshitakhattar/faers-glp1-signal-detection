@@ -1,0 +1,7 @@
+tier,n,correct,accuracy_pct
+abbreviation,3,3,100.0
+embedding<0.80,9,3,33.3
+embedding>=0.80,16,14,87.5
+exact,10,10,100.0
+fuzzy,12,12,100.0
+ALL,50,42,84.0
