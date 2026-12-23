@@ -249,7 +249,7 @@ dictionary's `OT` code does not appear at all. Always check the codes in the act
 
 ---
 
-## 9. Limitations (say these in interviews)
+## 9. Limitations
 
 - **No denominator.** FAERS does not know how many people take each drug, so it cannot give
   incidence or risk.

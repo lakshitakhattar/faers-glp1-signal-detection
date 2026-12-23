@@ -324,7 +324,7 @@ scripts/17_triangulate.py     FAERS x literature x US label triangulation
 scripts/18_memo_pdf.py        memo export to PDF
 reports/                      signal assessment memo
 tests/                   unit tests (signal math, dedup, case-level counting)
-docs/                    decisions log, explainer, interview prep
+docs/                    decisions log, explainer, FAERS data dictionary
 run_all.py / .bat        one-command rebuild
 ```
 
